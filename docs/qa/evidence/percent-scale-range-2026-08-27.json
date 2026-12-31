@@ -1,0 +1,33 @@
+{
+  "дата": "2026-08-27",
+  "диаграмма": "100% гистограмма с накоплением",
+  "правило": "BAR-A071",
+  "результат": "PASS",
+  "проверено": [
+    "автоматический режим",
+    "ручной диапазон 0..100 с шагом 20",
+    "ручной диапазон -25..125 с шагом 25",
+    "общий сброс min, max и step в автоматический режим",
+    "неизменность данных компактного листа",
+    "сохранение ручного и автоматического режимов после полного перезапуска Р-7"
+  ],
+  "runtime_manifest": {
+    "path": "artifacts/100percent-scale-range-1787816013780.json",
+    "sha256": "20D5730D962072795BE2E0BDAA90D5C2265C25E18127B8C9D99E81D1BCB85106"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-scale-range-1787816013780.pptx",
+    "sha256": "78DF83497698277E930592F88913586BB0D67FDB33DADBEB1A2401A687BEF700"
+  },
+  "oracle": "Пользователь видит деления от min до max с заданным шагом; общий сброс возвращает автоматически рассчитанный диапазон. Ни один переход не меняет данные компактного листа.",
+  "source_research": {
+    "socraticode": "TOOL_UNAVAILABLE",
+    "fallback_reason": "persistent MCP transport закрыт после остановки зависшей индексации; one-shot search превысил 15 секунд",
+    "evidence": [
+      "slider-charts-core/src/menus/scale/scaleMenu.ts:setDefaultMinMax",
+      "slider-charts-core/src/menus/scale/scaleMenu.ts:setScaleStep",
+      "slider-charts-core/src/charts/chartjs/hundredPercentChartScalesService.ts:HundredPercentChartScalesService"
+    ]
+  },
+  "дефекты": []
+}

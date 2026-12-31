@@ -1,0 +1,746 @@
+{
+  "schemaVersion": 1,
+  "denominator": "SliderDiagram/R7-Presentations/Windows/user-chart-types",
+  "chartTypeCount": 20,
+  "excludedInternalTypes": [
+    "histogram",
+    "legend",
+    "table"
+  ],
+  "chartTypes": [
+    {
+      "chartType": "bar",
+      "displayName": "Гистограмма с накоплением",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "stacked-segments",
+      "menuProfile": "bar",
+      "researchStatus": "PILOT_COMPLETE",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "CONFIRMED",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "100percent",
+      "displayName": "100% гистограмма с накоплением",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "normalized-stacked-segments",
+      "menuProfile": "percent-bar",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "CONFIRMED",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [
+        "Требуется независимый oracle нормализации 100%."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "waterfall",
+      "displayName": "Каскадная диаграмма",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "increments-and-total",
+      "menuProfile": "waterfall",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [
+        "Итоговый столбец имеет отдельную семантику."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "waterfallDesc",
+      "displayName": "Каскадная диаграмма по убыванию",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "descending-increments-and-total",
+      "menuProfile": "waterfall",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [
+        "Убывающий порядок является частью data oracle."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "groupedBar",
+      "displayName": "Гистограмма с группировкой",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "grouped-independent-bars",
+      "menuProfile": "grouped-bar",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "CONFIRMED",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [
+        "Скругление применяется к Element, а не Stack."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "mekko",
+      "displayName": "Диаграмма Мекко 100%",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "normalized-variable-width-stacks",
+      "menuProfile": "mekko-percent",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [
+        "Скругление применяется к Edge; ширина входит в data oracle."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "mekkoNonPercent",
+      "displayName": "Диаграмма Мекко с единицами",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "variable-width-unit-stacks",
+      "menuProfile": "mekko-unit",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [
+        "Скругление применяется к Edge; ширина входит в data oracle."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "compositeBar",
+      "displayName": "Комбинированная диаграмма",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down"
+      ],
+      "scaleIds": [
+        "x",
+        "y",
+        "y2"
+      ],
+      "dataModel": "stacked-bars-and-lines",
+      "menuProfile": "composite-bar",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "CONFIRMED",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [
+        "Тип серии и y2 требуют отдельного oracle."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "compositeGroupedBar",
+      "displayName": "Комбинированная диаграмма с группировкой",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down"
+      ],
+      "scaleIds": [
+        "x",
+        "y",
+        "y2"
+      ],
+      "dataModel": "grouped-bars-and-lines",
+      "menuProfile": "composite-grouped-bar",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "CONFIRMED"
+      },
+      "constraints": [
+        "Скругление применяется к Element; таблица данных отсутствует в меню."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "butterflyBar",
+      "displayName": "Диаграмма «Бабочка»",
+      "family": "bar-like",
+      "directions": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "scaleIds": [
+        "x",
+        "x2",
+        "y",
+        "y2"
+      ],
+      "dataModel": "dual-sided-stacks",
+      "menuProfile": "butterfly",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "DEFERRED"
+      },
+      "constraints": [
+        "Скругление отложено до решения владельца продукта."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "line",
+      "displayName": "Линейная диаграмма",
+      "family": "line-area",
+      "directions": [
+        "up",
+        "down"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "lines-and-points",
+      "menuProfile": "line",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Точки, линии и сглаживание требуют geometry oracle."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "areaUnstacked",
+      "displayName": "Диаграмма с областями",
+      "family": "line-area",
+      "directions": [
+        "up",
+        "down"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "independent-areas",
+      "menuProfile": "area",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Независимые области не используют oracle накопления."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "area",
+      "displayName": "Диаграмма с областями и накоплением",
+      "family": "line-area",
+      "directions": [
+        "up",
+        "down"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "stacked-areas",
+      "menuProfile": "area",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Накопление входит в data oracle."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "100percentArea",
+      "displayName": "100% диаграмма с областями",
+      "family": "line-area",
+      "directions": [
+        "up",
+        "down"
+      ],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "normalized-stacked-areas",
+      "menuProfile": "percent-area",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "CONFIRMED",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Требуется независимый oracle нормализации 100%."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "bubble",
+      "displayName": "Пузырьковая диаграмма",
+      "family": "xy",
+      "directions": [],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "x-y-radius",
+      "menuProfile": "bubble",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "NOT_APPLICABLE",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Размер пузырька — третий независимый домен."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "scatter",
+      "displayName": "Точечная диаграмма",
+      "family": "xy",
+      "directions": [],
+      "scaleIds": [
+        "x",
+        "y"
+      ],
+      "dataModel": "x-y-points",
+      "menuProfile": "scatter",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "NOT_APPLICABLE",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Порядок точек не заменяет координатный oracle."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "pie",
+      "displayName": "Круговая диаграмма",
+      "family": "circular",
+      "directions": [],
+      "scaleIds": [],
+      "dataModel": "arc-shares",
+      "menuProfile": "pie",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "NOT_APPLICABLE",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "UNKNOWN",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Сумма, вращение и отделение требуют arc oracle."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "doughnut",
+      "displayName": "Кольцевая диаграмма",
+      "family": "circular",
+      "directions": [],
+      "scaleIds": [],
+      "dataModel": "ring-shares",
+      "menuProfile": "doughnut",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "NOT_APPLICABLE",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "UNKNOWN",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Внутренний радиус требует отдельной геометрической границы."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "radar",
+      "displayName": "Диаграмма «Радар»",
+      "family": "radar",
+      "directions": [],
+      "scaleIds": [
+        "r"
+      ],
+      "dataModel": "radial-series",
+      "menuProfile": "radar",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "CONFIRMED",
+        "annotations": "NOT_APPLICABLE",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Радиальная шкала не эквивалентна декартовым осям."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        }
+      ]
+    },
+    {
+      "chartType": "gantt",
+      "displayName": "Диаграмма Ганта",
+      "family": "gantt",
+      "directions": [],
+      "scaleIds": [],
+      "dataModel": "tasks-milestones-dependencies",
+      "menuProfile": "gantt",
+      "researchStatus": "BASELINED",
+      "capabilities": {
+        "axes": "CONFIRMED",
+        "labels": "CONFIRMED",
+        "legend": "NOT_APPLICABLE",
+        "annotations": "UNKNOWN",
+        "dataTable": "NOT_APPLICABLE",
+        "rounding": "NOT_APPLICABLE"
+      },
+      "constraints": [
+        "Недоступна при смене типа; использует временную модель и notes table."
+      ],
+      "evidence": [
+        {
+          "path": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "ChartVariantOptions"
+        },
+        {
+          "path": "src/index.ts",
+          "symbol": "registerDefaultCharts"
+        },
+        {
+          "path": "src/menus/ganttChart/index.ts",
+          "symbol": "GanttChartMenus"
+        }
+      ]
+    }
+  ]
+}

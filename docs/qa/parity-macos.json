@@ -1,0 +1,3567 @@
+{
+  "rows": [
+    [
+      "01607503c6bc3d805608-043108ad3b6063faa8f2",
+      "default",
+      "01607503c6bc3d805608-043108ad3b6063faa8f2",
+      "product-tests/e2e/macos/r7-macos/bar-persistence.spec.ts",
+      "mac",
+      "Mac: bar сохраняет изменённые данные в PPTX и восстанавливает после restart"
+    ],
+    [
+      "0945c15c649ebf407e2b-605d00a311506e79733e",
+      "default",
+      "0945c15c649ebf407e2b-605d00a311506e79733e",
+      "product-tests/e2e/windows/r7-desktop/pivot-range-release.spec.ts",
+      "candidate",
+      "PIVOT-RANGE: single — обновление, PPTX и перезапуск"
+    ],
+    [
+      "0945c15c649ebf407e2b-6ca531b2167b0f166941",
+      "default",
+      "0945c15c649ebf407e2b-6ca531b2167b0f166941",
+      "product-tests/e2e/windows/r7-desktop/pivot-range-release.spec.ts",
+      "candidate",
+      "PIVOT-RANGE: pivot — обновление, PPTX и перезапуск"
+    ],
+    [
+      "0945c15c649ebf407e2b-70143180688b8fc644dd",
+      "default",
+      "0945c15c649ebf407e2b-70143180688b8fc644dd",
+      "product-tests/e2e/windows/r7-desktop/pivot-range-release.spec.ts",
+      "candidate",
+      "PIVOT-RANGE: blank — обновление, PPTX и перезапуск"
+    ],
+    [
+      "0945c15c649ebf407e2b-9e94c723918d7a429be8",
+      "default",
+      "0945c15c649ebf407e2b-9e94c723918d7a429be8",
+      "product-tests/e2e/windows/r7-desktop/pivot-range-release.spec.ts",
+      "candidate",
+      "PIVOT-RANGE: totals — обновление, PPTX и перезапуск"
+    ],
+    [
+      "0945c15c649ebf407e2b-b9b5b7b97f5c736b33e5",
+      "default",
+      "0945c15c649ebf407e2b-b9b5b7b97f5c736b33e5",
+      "product-tests/e2e/windows/r7-desktop/pivot-range-release.spec.ts",
+      "candidate",
+      "PIVOT-RANGE: large — обновление, PPTX и перезапуск"
+    ],
+    [
+      "0b5efaef08a8f858802a-00a12bd79494d5793151",
+      "default",
+      "0b5efaef08a8f858802a-00a12bd79494d5793151",
+      "product-tests/e2e/macos/r7-macos/data-format-import.spec.ts",
+      "mac",
+      "Mac-keyboard-B2-1"
+    ],
+    [
+      "0b5efaef08a8f858802a-2f8cf662129f62a77872",
+      "default",
+      "0b5efaef08a8f858802a-2f8cf662129f62a77872",
+      "product-tests/e2e/macos/r7-macos/data-format-import.spec.ts",
+      "mac",
+      "Mac-format-custom-fill-save-reopen"
+    ],
+    [
+      "0b5efaef08a8f858802a-419edebacaaa869a9e75",
+      "default",
+      "0b5efaef08a8f858802a-419edebacaaa869a9e75",
+      "product-tests/e2e/macos/r7-macos/data-format-import.spec.ts",
+      "mac",
+      "Mac-keyboard-B2-1500.25"
+    ],
+    [
+      "0b5efaef08a8f858802a-ae2f9d78f3633ec299b6",
+      "default",
+      "0b5efaef08a8f858802a-ae2f9d78f3633ec299b6",
+      "product-tests/e2e/macos/r7-macos/data-format-import.spec.ts",
+      "mac",
+      "Mac-keyboard-B2--1"
+    ],
+    [
+      "0b5efaef08a8f858802a-c012b416ab69bd25419a",
+      "default",
+      "0b5efaef08a8f858802a-c012b416ab69bd25419a",
+      "product-tests/e2e/macos/r7-macos/data-format-import.spec.ts",
+      "mac",
+      "Mac-keyboard-B2-0"
+    ],
+    [
+      "0b5efaef08a8f858802a-de106b20a96ab6baedb5",
+      "default",
+      "0b5efaef08a8f858802a-de106b20a96ab6baedb5",
+      "product-tests/component-integration/macos/r7-macos/data-format-import.spec.ts",
+      "mac",
+      "Mac-XLSX-literal-data-format-save-reopen"
+    ],
+    [
+      "13f15dc0309b4289c8dd-7c1204d858f3601d7a11",
+      "default",
+      "13f15dc0309b4289c8dd-7c1204d858f3601d7a11",
+      "product-tests/e2e/windows/r7-desktop/multi-presentation-update-release.spec.ts",
+      "candidate",
+      "29182/B6: обновление привязки при активной второй презентации не перетекает в неё"
+    ],
+    [
+      "29182/B8-2",
+      "save-restart",
+      "3394803e749bd834c01a-0e071f830c80eca5f472",
+      "product-tests/e2e/macos/r7-macos/linked-formula-move.spec.ts",
+      "mac",
+      "29182/B8-2: Mac native перенос привязки, очистка без привязок, формулы, Save/restart"
+    ],
+    [
+      "39effef46f773c64c11d-65ea80d12a69f031c8ac",
+      "default",
+      "39effef46f773c64c11d-65ea80d12a69f031c8ac",
+      "product-tests/ui/macos/r7-macos/selection-modifiers.spec.ts",
+      "mac",
+      "Mac semantic selection bar: single/subset/all"
+    ],
+    [
+      "39effef46f773c64c11d-c0ce7580f906fe17420d",
+      "default",
+      "39effef46f773c64c11d-c0ce7580f906fe17420d",
+      "product-tests/ui/macos/r7-macos/selection-modifiers.spec.ts",
+      "mac",
+      "Mac semantic selection groupedBar: single/subset/all"
+    ],
+    [
+      "589a9f4db0ec18072313-5ac6f5b8a5cbb2115b20",
+      "default",
+      "589a9f4db0ec18072313-5ac6f5b8a5cbb2115b20",
+      "product-tests/e2e/macos/r7-macos/lifecycle-discard.spec.ts",
+      "mac",
+      "Mac-close-discards-only-owned-unsaved-document"
+    ],
+    [
+      "5f563581f4b4f04800c0-ee2d3ffab05360d90abb",
+      "default",
+      "5f563581f4b4f04800c0-ee2d3ffab05360d90abb",
+      "product-tests/e2e/windows/r7-desktop/linked-formula-move-state-release.spec.ts",
+      "candidate",
+      "28604: native состояние привязки occupied"
+    ],
+    [
+      "6e0b500ada4180410c89-3b8b7a56d6dbfc1896b2",
+      "default",
+      "6e0b500ada4180410c89-3b8b7a56d6dbfc1896b2",
+      "product-tests/e2e/macos/r7-macos/legacy-corpus-subset-conversion.spec.ts",
+      "mac",
+      "CORPUS-SUBSET: конвертация, Save и повторное открытие уменьшенного корпуса"
+    ],
+    [
+      "b28274201c65b00134d9-80d46e9472d6a9c820f5",
+      "default",
+      "b28274201c65b00134d9-80d46e9472d6a9c820f5",
+      "product-tests/e2e/macos/r7-macos/legacy-corpus-conversion.spec.ts",
+      "mac",
+      "CORPUS53-roundtrip: штатная конвертация и открытие 53 диаграмм"
+    ],
+    [
+      "b28274201c65b00134d9-b69a222671ca7770696d",
+      "default",
+      "b28274201c65b00134d9-b69a222671ca7770696d",
+      "product-tests/e2e/macos/r7-macos/legacy-corpus-conversion.spec.ts",
+      "mac",
+      "CORPUS53-in-memory: штатная конвертация и открытие 53 диаграмм"
+    ],
+    [
+      "c10c9b50e7b17f53d98b-3acdc3d4991fe51e18fd",
+      "default",
+      "c10c9b50e7b17f53d98b-3acdc3d4991fe51e18fd",
+      "product-tests/e2e/macos/r7-macos/formula-display.spec.ts",
+      "mac",
+      "Mac-formula-display-decimal-native-save-restart"
+    ],
+    [
+      "c10c9b50e7b17f53d98b-6e4b8ea3e6b4d2dc6780",
+      "default",
+      "c10c9b50e7b17f53d98b-6e4b8ea3e6b4d2dc6780",
+      "product-tests/e2e/macos/r7-macos/formula-display.spec.ts",
+      "mac",
+      "Mac-formula-display-zero-native-save-restart"
+    ],
+    [
+      "c10c9b50e7b17f53d98b-8f81ada7a316ac7b1e99",
+      "default",
+      "c10c9b50e7b17f53d98b-8f81ada7a316ac7b1e99",
+      "product-tests/e2e/macos/r7-macos/formula-display.spec.ts",
+      "mac",
+      "Mac-formula-display-ru-sum-native-save-restart"
+    ],
+    [
+      "c10c9b50e7b17f53d98b-99e26f9ae0cbe3b6435a",
+      "default",
+      "c10c9b50e7b17f53d98b-99e26f9ae0cbe3b6435a",
+      "product-tests/e2e/macos/r7-macos/formula-display.spec.ts",
+      "mac",
+      "Mac-formula-display-negative-native-save-restart"
+    ],
+    [
+      "c10c9b50e7b17f53d98b-b1fa25d2cfc8e3ffca35",
+      "default",
+      "c10c9b50e7b17f53d98b-b1fa25d2cfc8e3ffca35",
+      "product-tests/e2e/macos/r7-macos/formula-display.spec.ts",
+      "mac",
+      "Mac-formula-display-arithmetic-native-save-restart"
+    ],
+    [
+      "chart-save-reopen",
+      "100percent",
+      "4b3457e4d61777563cf9-eebfb6317e9b9433753f",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-100percent-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "100percentArea",
+      "4b3457e4d61777563cf9-74435efc3477196da410",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-100percentArea-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "area",
+      "4b3457e4d61777563cf9-a52bf565cd4859e8fc26",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-area-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "areaUnstacked",
+      "4b3457e4d61777563cf9-4bf83312bb42d19affff",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-areaUnstacked-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "bar",
+      "4b3457e4d61777563cf9-54a7dd6db19e019a8c6c",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-bar-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "bubble",
+      "4b3457e4d61777563cf9-1020fd80edc95afc64c4",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-bubble-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "butterflyBar",
+      "4b3457e4d61777563cf9-92860c57c307c2d7148d",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-butterflyBar-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "compositeBar",
+      "4b3457e4d61777563cf9-a0dd2e7cdfe164e6870b",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-compositeBar-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "compositeGroupedBar",
+      "4b3457e4d61777563cf9-ea8f9d0ad0cb23e9575d",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-compositeGroupedBar-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "doughnut",
+      "4b3457e4d61777563cf9-e08357c04a35e1a96867",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-doughnut-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "gantt",
+      "4b3457e4d61777563cf9-9eed994798929a91a6f2",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-gantt-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "groupedBar",
+      "4b3457e4d61777563cf9-3dcb5106c8a37796fa17",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-groupedBar-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "line",
+      "4b3457e4d61777563cf9-43973b02df087b4ada0d",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-line-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "mekko",
+      "4b3457e4d61777563cf9-2ad38eedab98ae219c4b",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-mekko-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "mekkoNonPercent",
+      "4b3457e4d61777563cf9-210afd6b383a44a29eee",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-mekkoNonPercent-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "pie",
+      "4b3457e4d61777563cf9-f9690e725d9dfc1d5674",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-pie-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "radar",
+      "4b3457e4d61777563cf9-905148a45d9495972a89",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-radar-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "scatter",
+      "4b3457e4d61777563cf9-714292b086811b92ea2c",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-scatter-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "waterfall",
+      "4b3457e4d61777563cf9-62c1c52c3f0f2ce80952",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-waterfall-save-reopen"
+    ],
+    [
+      "chart-save-reopen",
+      "waterfallDesc",
+      "4b3457e4d61777563cf9-27cf5411c614ad648812",
+      "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "mac",
+      "Mac-type-waterfallDesc-save-reopen"
+    ],
+    [
+      "de8e6a7fdfba11c9a94c-9164345300ccad52b7e5",
+      "default",
+      "de8e6a7fdfba11c9a94c-9164345300ccad52b7e5",
+      "product-tests/e2e/windows/r7-desktop/empty-datasets-table-release.spec.ts",
+      "candidate",
+      "29182: таблица без значений столбцов показывает категории в обоих layout"
+    ],
+    [
+      "e3ae085d3f9d44fecbcf-5bb58cad0615c4352324",
+      "default",
+      "e3ae085d3f9d44fecbcf-5bb58cad0615c4352324",
+      "product-tests/e2e/macos/r7-macos/native-cell-replacement.spec.ts",
+      "mac",
+      "Mac-native-cell-replacement-formula-zero"
+    ],
+    [
+      "e3ae085d3f9d44fecbcf-c5650ec2d818d47b000c",
+      "default",
+      "e3ae085d3f9d44fecbcf-c5650ec2d818d47b000c",
+      "product-tests/e2e/macos/r7-macos/native-cell-replacement.spec.ts",
+      "mac",
+      "Mac-native-cell-replacement-negative"
+    ],
+    [
+      "e3ae085d3f9d44fecbcf-d077da762eea8dd8b8e1",
+      "default",
+      "e3ae085d3f9d44fecbcf-d077da762eea8dd8b8e1",
+      "product-tests/e2e/macos/r7-macos/native-cell-replacement.spec.ts",
+      "mac",
+      "Mac-native-cell-replacement-literal"
+    ],
+    [
+      "e3ae085d3f9d44fecbcf-f4e380ab5abe3ec016dc",
+      "default",
+      "e3ae085d3f9d44fecbcf-f4e380ab5abe3ec016dc",
+      "product-tests/e2e/macos/r7-macos/native-cell-replacement.spec.ts",
+      "mac",
+      "Mac-native-cell-replacement-literal-keystrokes"
+    ],
+    [
+      "r7-desktop:01f70b369b679aaf2c7b-695ae25da9e8e1bf816b",
+      "default",
+      "01f70b369b679aaf2c7b-695ae25da9e8e1bf816b",
+      "product-tests/e2e/windows/r7-desktop/bar-close-without-save-diagnostic.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: закрытие без сохранения не меняет OLE"
+    ],
+    [
+      "r7-desktop:029588d56b64f83caa5c-09d42d5e0444c08cf87d",
+      "default",
+      "029588d56b64f83caa5c-09d42d5e0444c08cf87d",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-datetime.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: дата со временем сохраняет значение и расчёты"
+    ],
+    [
+      "r7-desktop:03d0a04cde6425dfa5e0-b26f97f584ae657921d7",
+      "default",
+      "03d0a04cde6425dfa5e0-b26f97f584ae657921d7",
+      "product-tests/component-integration/windows/r7-desktop/embedded-font-release.spec.ts",
+      "candidate",
+      " 28812: внедрённый шрифт — none"
+    ],
+    [
+      "r7-desktop:03d0a04cde6425dfa5e0-cfb452cf87210a6066c4",
+      "default",
+      "03d0a04cde6425dfa5e0-cfb452cf87210a6066c4",
+      "product-tests/component-integration/windows/r7-desktop/embedded-font-release.spec.ts",
+      "candidate",
+      " 28812: внедрённый шрифт — broken"
+    ],
+    [
+      "r7-desktop:03d0a04cde6425dfa5e0-e6aa39eb75c3e662ac81",
+      "default",
+      "03d0a04cde6425dfa5e0-e6aa39eb75c3e662ac81",
+      "product-tests/component-integration/windows/r7-desktop/embedded-font-release.spec.ts",
+      "candidate",
+      " 28812: внедрённый шрифт — duplicate"
+    ],
+    [
+      "r7-desktop:03d0a04cde6425dfa5e0-f3067d32ddbf113ffedc",
+      "default",
+      "03d0a04cde6425dfa5e0-f3067d32ddbf113ffedc",
+      "product-tests/component-integration/windows/r7-desktop/embedded-font-release.spec.ts",
+      "candidate",
+      " 28812: внедрённый шрифт — complete"
+    ],
+    [
+      "r7-desktop:0658a3a77a24fb5be723-f1459cae7609a7bf0b0d",
+      "default",
+      "0658a3a77a24fb5be723-f1459cae7609a7bf0b0d",
+      "product-tests/component-integration/windows/r7-desktop/grouped-bar-creation-regression.spec.ts",
+      "candidate",
+      "Гистограмма с группировкой: направления, параметры создания и отмена"
+    ],
+    [
+      "r7-desktop:09325a1a81c6318d4cc2-13ac0de3b31c5a999748",
+      "default",
+      "09325a1a81c6318d4cc2-13ac0de3b31c5a999748",
+      "product-tests/e2e/windows/r7-desktop/bar-formulas-regression.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: формулы вычисляются и сохраняются"
+    ],
+    [
+      "r7-desktop:0a7ffc3bd0204fc9995e-268f1b24f4d0dfba0e14",
+      "default",
+      "0a7ffc3bd0204fc9995e-268f1b24f4d0dfba0e14",
+      "product-tests/e2e/windows/r7-desktop/table-alignment-release.spec.ts",
+      "candidate",
+      "28662: выравнивание 2 ячеек таблицы"
+    ],
+    [
+      "r7-desktop:0a7ffc3bd0204fc9995e-9c0647229437b29f6a45",
+      "default",
+      "0a7ffc3bd0204fc9995e-9c0647229437b29f6a45",
+      "product-tests/e2e/windows/r7-desktop/table-alignment-release.spec.ts",
+      "candidate",
+      "28662: выравнивание 3 ячеек таблицы"
+    ],
+    [
+      "r7-desktop:0a7ffc3bd0204fc9995e-e98cf5a0ece0f2a35f34",
+      "default",
+      "0a7ffc3bd0204fc9995e-e98cf5a0ece0f2a35f34",
+      "product-tests/e2e/windows/r7-desktop/table-alignment-release.spec.ts",
+      "candidate",
+      "28662: выравнивание 1 ячеек таблицы"
+    ],
+    [
+      "r7-desktop:0b25d010fb3bce456b99-260085e682272182b6c0",
+      "default",
+      "0b25d010fb3bce456b99-260085e682272182b6c0",
+      "product-tests/component-integration/windows/r7-desktop/multiline-label-layout-integration-release.spec.ts",
+      "candidate",
+      "TEXT-HEIGHT-001 integration: richmixed4"
+    ],
+    [
+      "r7-desktop:0b25d010fb3bce456b99-50a117cd3dd0c21ac82f",
+      "default",
+      "0b25d010fb3bce456b99-50a117cd3dd0c21ac82f",
+      "product-tests/component-integration/windows/r7-desktop/multiline-label-layout-integration-release.spec.ts",
+      "candidate",
+      "TEXT-HEIGHT-001 integration: plain4"
+    ],
+    [
+      "r7-desktop:0b25d010fb3bce456b99-6e06a1c5c65e1fa4f67f",
+      "default",
+      "0b25d010fb3bce456b99-6e06a1c5c65e1fa4f67f",
+      "product-tests/component-integration/windows/r7-desktop/multiline-label-layout-integration-release.spec.ts",
+      "candidate",
+      "TEXT-HEIGHT-001 integration: richuniform4"
+    ],
+    [
+      "r7-desktop:0b9b65c5f06305cb7345-85fd02b82010637df280",
+      "default",
+      "0b9b65c5f06305cb7345-85fd02b82010637df280",
+      "product-tests/component-integration/windows/r7-desktop/bar-scale-break-decision.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: разрыв шкалы только в допустимой части"
+    ],
+    [
+      "r7-desktop:0cf264d3dfa69cccec24-29291f2a4b1283c77138",
+      "default",
+      "0cf264d3dfa69cccec24-29291f2a4b1283c77138",
+      "product-tests/ui/windows/r7-desktop/slider-ui-smoke.spec.ts",
+      "candidate",
+      "открывает окно создания и выбирает bar"
+    ],
+    [
+      "r7-desktop:115000a57ef9b682c339-22af8f9755861aca1bec",
+      "default",
+      "115000a57ef9b682c339-22af8f9755861aca1bec",
+      "product-tests/ui/windows/r7-desktop/bar-formula-language-matrix.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: матрица языка формул и импорта XLSX"
+    ],
+    [
+      "r7-desktop:11f74930e4c95778818a-217eaf67131fe8c64e2f",
+      "default",
+      "11f74930e4c95778818a-217eaf67131fe8c64e2f",
+      "product-tests/component-integration/windows/r7-desktop/percent-legend-item-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: элемент легенды скрывается без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-253b3da895967fd37d2a",
+      "default",
+      "1214261e4adcd57600b7-253b3da895967fd37d2a",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → bar, 1 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-2e0432641bfd47c5aaba",
+      "default",
+      "1214261e4adcd57600b7-2e0432641bfd47c5aaba",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → groupedBar, 2 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-450cf4542b3ecf563616",
+      "default",
+      "1214261e4adcd57600b7-450cf4542b3ecf563616",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → groupedBar, 3 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-4beba6d0c07dac05d663",
+      "default",
+      "1214261e4adcd57600b7-4beba6d0c07dac05d663",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → bar, 2 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-51fac469d06a24996b2f",
+      "default",
+      "1214261e4adcd57600b7-51fac469d06a24996b2f",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → bar, 3 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-81b5deda6d8c0673474a",
+      "default",
+      "1214261e4adcd57600b7-81b5deda6d8c0673474a",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → line, 2 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-8dece53a1e1abfd313b2",
+      "default",
+      "1214261e4adcd57600b7-8dece53a1e1abfd313b2",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → line, 1 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-adec23aeba39bedba3e5",
+      "default",
+      "1214261e4adcd57600b7-adec23aeba39bedba3e5",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → line, 3 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:1214261e4adcd57600b7-e7e8383cb889d7dc0227",
+      "default",
+      "1214261e4adcd57600b7-e7e8383cb889d7dc0227",
+      "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "candidate",
+      "28180: bar → groupedBar, 1 точки — оформление без изменения данных"
+    ],
+    [
+      "r7-desktop:12b849b3a033957b1926-2f443596870abe3122fd",
+      "default",
+      "12b849b3a033957b1926-2f443596870abe3122fd",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-formulas.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: формулы из XLSX импортируются и сохраняются"
+    ],
+    [
+      "r7-desktop:1403faddc22e6f7a23ed-cd93480afce7417c94d6",
+      "default",
+      "1403faddc22e6f7a23ed-cd93480afce7417c94d6",
+      "product-tests/component-integration/windows/r7-desktop/percent-core-runtime.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: процентные пункты и строка 100%="
+    ],
+    [
+      "r7-desktop:16bae1308e3b463cc5fa-cb491ddbfe90049f265e",
+      "default",
+      "16bae1308e3b463cc5fa-cb491ddbfe90049f265e",
+      "product-tests/component-integration/windows/r7-desktop/percent-legend-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: легенда сохраняет оформление"
+    ],
+    [
+      "r7-desktop:196dfde8b1752387c7c2-3c1d0debb4ca1ca037f8",
+      "default",
+      "196dfde8b1752387c7c2-3c1d0debb4ca1ca037f8",
+      "product-tests/component-integration/windows/r7-desktop/bar-stack-algorithm-rules.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: source-derived правила stack runtime"
+    ],
+    [
+      "r7-desktop:19a39cdb80e05b86d435-61dbf885072bf9610251",
+      "default",
+      "19a39cdb80e05b86d435-61dbf885072bf9610251",
+      "product-tests/e2e/windows/r7-desktop/formula-entry-native-revalidation.spec.ts",
+      "candidate",
+      "28200: native повтор BAR-024-ru-sum"
+    ],
+    [
+      "r7-desktop:19a39cdb80e05b86d435-9f3586031dc6d054f9b8",
+      "default",
+      "19a39cdb80e05b86d435-9f3586031dc6d054f9b8",
+      "product-tests/e2e/windows/r7-desktop/formula-entry-native-revalidation.spec.ts",
+      "candidate",
+      "28200: native повтор BAR-024-arithmetic"
+    ],
+    [
+      "r7-desktop:19a39cdb80e05b86d435-b3cb32c7e34dfdeb8807",
+      "default",
+      "19a39cdb80e05b86d435-b3cb32c7e34dfdeb8807",
+      "product-tests/e2e/windows/r7-desktop/formula-entry-native-revalidation.spec.ts",
+      "candidate",
+      "28200: native повтор BAR-015-unknown"
+    ],
+    [
+      "r7-desktop:1a4b63bf094aae9c50c4-19fb4e3210db5d873b13",
+      "default",
+      "1a4b63bf094aae9c50c4-19fb4e3210db5d873b13",
+      "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts",
+      "candidate",
+      "28234: пипетка #102030, центр, cancel/apply/restart"
+    ],
+    [
+      "r7-desktop:1a4b63bf094aae9c50c4-4238aa7cab7bb3ca68bc",
+      "default",
+      "1a4b63bf094aae9c50c4-4238aa7cab7bb3ca68bc",
+      "product-tests/ui/windows/r7-desktop/eyedropper-release.spec.ts",
+      "candidate",
+      "28234: пипетка #12abef, 2px от края, только sampling/ESC"
+    ],
+    [
+      "r7-desktop:1a4b63bf094aae9c50c4-5c82b809bc51624dd560",
+      "default",
+      "1a4b63bf094aae9c50c4-5c82b809bc51624dd560",
+      "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts",
+      "candidate",
+      "28234: пипетка #efdfcf, центр, cancel/apply/restart"
+    ],
+    [
+      "r7-desktop:1a4b63bf094aae9c50c4-a3f28e836cd21bb7cab2",
+      "default",
+      "1a4b63bf094aae9c50c4-a3f28e836cd21bb7cab2",
+      "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts",
+      "candidate",
+      "28234: пипетка accent1, центр, cancel/apply/restart"
+    ],
+    [
+      "r7-desktop:1a4b63bf094aae9c50c4-b65f6206b7d1a692f49b",
+      "default",
+      "1a4b63bf094aae9c50c4-b65f6206b7d1a692f49b",
+      "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts",
+      "candidate",
+      "28234: пипетка #ffffff, центр, cancel/apply/restart"
+    ],
+    [
+      "r7-desktop:1a4b63bf094aae9c50c4-ef4afd98ca27b80c9e72",
+      "default",
+      "1a4b63bf094aae9c50c4-ef4afd98ca27b80c9e72",
+      "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts",
+      "candidate",
+      "28234: пипетка #000000, центр, cancel/apply/restart"
+    ],
+    [
+      "r7-desktop:1c314191f1fe8cec708a-2e0620fd2572012257f1",
+      "default",
+      "1c314191f1fe8cec708a-2e0620fd2572012257f1",
+      "product-tests/e2e/windows/r7-desktop/bar-license-invalid-key.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: отклонённый ключ сохраняет роль FREE"
+    ],
+    [
+      "r7-desktop:1de0d6b12caa05d522b2-efd11c5d730247ff6171",
+      "default",
+      "1de0d6b12caa05d522b2-efd11c5d730247ff6171",
+      "product-tests/e2e/windows/r7-desktop/bar-license-transitions.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: FREE → ENTERPRISE → FREE"
+    ],
+    [
+      "r7-desktop:1de8d4e120594fc63e2f-26b5bfcc36387e869c48",
+      "default",
+      "1de8d4e120594fc63e2f-26b5bfcc36387e869c48",
+      "product-tests/e2e/windows/r7-desktop/gantt-task-date-selection-release.spec.ts",
+      "candidate",
+      "28486: 2 даты задачи — массовая позиция и формат"
+    ],
+    [
+      "r7-desktop:1de8d4e120594fc63e2f-41ffa46bc3a6bae51077",
+      "default",
+      "1de8d4e120594fc63e2f-41ffa46bc3a6bae51077",
+      "product-tests/e2e/windows/r7-desktop/gantt-task-date-selection-release.spec.ts",
+      "candidate",
+      "28486: 3 даты задачи — массовая позиция и формат"
+    ],
+    [
+      "r7-desktop:1de8d4e120594fc63e2f-d50f78c0f51536aa384c",
+      "default",
+      "1de8d4e120594fc63e2f-d50f78c0f51536aa384c",
+      "product-tests/e2e/windows/r7-desktop/gantt-task-date-selection-release.spec.ts",
+      "candidate",
+      "28486: 1 даты задачи — массовая позиция и формат"
+    ],
+    [
+      "r7-desktop:1de8d4e120594fc63e2f-e651a3fd8e50042c1fc6",
+      "default",
+      "1de8d4e120594fc63e2f-e651a3fd8e50042c1fc6",
+      "product-tests/e2e/windows/r7-desktop/gantt-task-date-selection-release.spec.ts",
+      "candidate",
+      "28486: старые выключенные даты editor 11.0.0 сохраняются"
+    ],
+    [
+      "r7-desktop:1e946b9dcd3ce1bad5b7-33b5f67e4c71008abbdc",
+      "default",
+      "1e946b9dcd3ce1bad5b7-33b5f67e4c71008abbdc",
+      "product-tests/component-integration/windows/r7-desktop/grouped-bar-sorting-annotations.spec.ts",
+      "candidate",
+      "Гистограмма с группировкой: сортировка и аннотации"
+    ],
+    [
+      "r7-desktop:2085bdd53e1e75efde57-59f05d2545ea5fc904a2",
+      "default",
+      "2085bdd53e1e75efde57-59f05d2545ea5fc904a2",
+      "product-tests/component-integration/windows/r7-desktop/bar-data-persistence-transitions.spec.ts",
+      "candidate",
+      "bar: property-переходы на отдельных слайдах"
+    ],
+    [
+      "r7-desktop:215085c143374086b13e-f162351b7935dce00856",
+      "default",
+      "215085c143374086b13e-f162351b7935dce00856",
+      "product-tests/component-integration/windows/r7-desktop/percent-label-layout-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: перемещение, сброс и группы подписей"
+    ],
+    [
+      "r7-desktop:24965ad3401f13095fcc-c0750d83d6e59353b6bb",
+      "default",
+      "24965ad3401f13095fcc-c0750d83d6e59353b6bb",
+      "product-tests/component-integration/windows/r7-desktop/grouped-bar-label-group-visibility.spec.ts",
+      "candidate",
+      "Гистограмма с группировкой: группа подписей скрывается и восстанавливается"
+    ],
+    [
+      "r7-desktop:26435379b2b385469a3e-073d9ed3ffc1900aab52",
+      "default",
+      "26435379b2b385469a3e-073d9ed3ffc1900aab52",
+      "product-tests/component-integration/windows/r7-desktop/percent-visual-baseline.spec.ts",
+      "candidate",
+      "100% гистограмма: граничные данные и подписи FREE после перезапуска"
+    ],
+    [
+      "r7-desktop:26435379b2b385469a3e-2e6dd309309fd93a358f",
+      "default",
+      "26435379b2b385469a3e-2e6dd309309fd93a358f",
+      "product-tests/component-integration/windows/r7-desktop/percent-visual-baseline.spec.ts",
+      "candidate",
+      "100% гистограмма: оси, легенда и таблица FREE после перезапуска"
+    ],
+    [
+      "r7-desktop:26435379b2b385469a3e-a6e9dd2ac0d1a3d00a85",
+      "default",
+      "26435379b2b385469a3e-a6e9dd2ac0d1a3d00a85",
+      "product-tests/component-integration/windows/r7-desktop/percent-visual-baseline.spec.ts",
+      "candidate",
+      "100% гистограмма: канонический вид FREE после перезапуска"
+    ],
+    [
+      "r7-desktop:2cd6dc666aa61fecf472-9026f9efd19c135146a9",
+      "default",
+      "2cd6dc666aa61fecf472-9026f9efd19c135146a9",
+      "product-tests/component-integration/windows/r7-desktop/bar-regression-smoke.spec.ts",
+      "candidate",
+      "сохраняет и повторно открывает многослайдовый bar regression deck"
+    ],
+    [
+      "r7-desktop:30ba71497ec22ed6fe82-eb3d40e8a1e44c0ecefb",
+      "default",
+      "30ba71497ec22ed6fe82-eb3d40e8a1e44c0ecefb",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-matrix.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: сохраняет матрицу форматов Excel после перезапуска"
+    ],
+    [
+      "r7-desktop:387ed52068673508e9b2-8598be2addfcfea3f222",
+      "default",
+      "387ed52068673508e9b2-8598be2addfcfea3f222",
+      "product-tests/component-integration/windows/r7-desktop/bar-annotations-smoke.spec.ts",
+      "candidate",
+      "сохраняет и повторно открывает три сценария аннотаций bar"
+    ],
+    [
+      "r7-desktop:392425c28f4ba62a1515-80fd3afd81a17b357e98",
+      "default",
+      "392425c28f4ba62a1515-80fd3afd81a17b357e98",
+      "product-tests/component-integration/windows/r7-desktop/percent-annotation-lines-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: линии привязаны к шкале и данным"
+    ],
+    [
+      "r7-desktop:3984c3b6067edd4f8526-68e15985ce1a8f9cdb84",
+      "default",
+      "3984c3b6067edd4f8526-68e15985ce1a8f9cdb84",
+      "product-tests/e2e/windows/r7-desktop/copy-style-multiple-release.spec.ts",
+      "candidate",
+      "28180: native два получателя, пустой clipboard, отмена, mixed paste и restart"
+    ],
+    [
+      "r7-desktop:3bdcd3f7a2079e17623a-2b61193a2249f7719b5b",
+      "default",
+      "3bdcd3f7a2079e17623a-2b61193a2249f7719b5b",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-formats.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: сохраняет числовые форматы реальной XLSX-привязки"
+    ],
+    [
+      "r7-desktop:3db3d8f43c442b83e859-47d8868bef970dd5f442",
+      "default",
+      "3db3d8f43c442b83e859-47d8868bef970dd5f442",
+      "product-tests/ui/windows/r7-desktop/bar-style-menu-smoke.spec.ts",
+      "candidate",
+      "открывает меню стилей нативным кликом по сегменту bar"
+    ],
+    [
+      "r7-desktop:3e074a871c4af15d3b0f-de89dca28f59b6be950b",
+      "default",
+      "3e074a871c4af15d3b0f-de89dca28f59b6be950b",
+      "product-tests/component-integration/windows/r7-desktop/percent-grid-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: две сетки независимы"
+    ],
+    [
+      "r7-desktop:429248e62fe9d3215c97-3b1ad79086102bc22e2e",
+      "default",
+      "429248e62fe9d3215c97-3b1ad79086102bc22e2e",
+      "product-tests/component-integration/windows/r7-desktop/percent-data-table-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: таблица отражает серии и форматы"
+    ],
+    [
+      "r7-desktop:43b7040469fda8a846b2-5817a772eeb81036d3e2",
+      "default",
+      "43b7040469fda8a846b2-5817a772eeb81036d3e2",
+      "product-tests/e2e/windows/r7-desktop/partial-label-text-release.spec.ts",
+      "candidate",
+      "28536: table, 1 символа частичного текста"
+    ],
+    [
+      "r7-desktop:43b7040469fda8a846b2-6df4e270c4edff8743ea",
+      "default",
+      "43b7040469fda8a846b2-6df4e270c4edff8743ea",
+      "product-tests/e2e/windows/r7-desktop/partial-label-text-release.spec.ts",
+      "candidate",
+      "28536: bar, 1 символа частичного текста"
+    ],
+    [
+      "r7-desktop:43b7040469fda8a846b2-c7def4d117476deb3f94",
+      "default",
+      "43b7040469fda8a846b2-c7def4d117476deb3f94",
+      "product-tests/e2e/windows/r7-desktop/partial-label-text-release.spec.ts",
+      "candidate",
+      "28536: bar, 2 символа частичного текста"
+    ],
+    [
+      "r7-desktop:43b7040469fda8a846b2-d64bdbf01e089c0dce0d",
+      "default",
+      "43b7040469fda8a846b2-d64bdbf01e089c0dce0d",
+      "product-tests/e2e/windows/r7-desktop/partial-label-text-release.spec.ts",
+      "candidate",
+      "28536: table, 2 символа частичного текста"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-09b01f5875d8eae015ec",
+      "default",
+      "44f7da172f62b2b5ad3f-09b01f5875d8eae015ec",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: computed, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-0abae05bec24da7f76a7",
+      "default",
+      "44f7da172f62b2b5ad3f-0abae05bec24da7f76a7",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: quoted-text, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-1cbb2058fca1f1c6b95c",
+      "default",
+      "44f7da172f62b2b5ad3f-1cbb2058fca1f1c6b95c",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV06: quoted-numeric, problemFirst=false, native reopen двух слайдов"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-2d98cdd5050691fbe6a2",
+      "default",
+      "44f7da172f62b2b5ad3f-2d98cdd5050691fbe6a2",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: forward, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-3727f013855c75deb884",
+      "default",
+      "44f7da172f62b2b5ad3f-3727f013855c75deb884",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: original, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-49cdb85694c4898fd866",
+      "default",
+      "44f7da172f62b2b5ad3f-49cdb85694c4898fd866",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV06: quoted-numeric, problemFirst=true, native reopen двух слайдов"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-4d652a7436029c9f4009",
+      "default",
+      "44f7da172f62b2b5ad3f-4d652a7436029c9f4009",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: backward, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-556e87fa5fb2cc53a0ed",
+      "default",
+      "44f7da172f62b2b5ad3f-556e87fa5fb2cc53a0ed",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV06: original-rules, problemFirst=false, native reopen двух слайдов"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-83f3e2c486c858aa8a57",
+      "default",
+      "44f7da172f62b2b5ad3f-83f3e2c486c858aa8a57",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV06: computed, problemFirst=false, native reopen двух слайдов"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-96c108c75ca3681c1432",
+      "default",
+      "44f7da172f62b2b5ad3f-96c108c75ca3681c1432",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: self, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-9aa7156713bacf559532",
+      "default",
+      "44f7da172f62b2b5ad3f-9aa7156713bacf559532",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: boolean, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-9cbb4aaeeffb8a6736e8",
+      "default",
+      "44f7da172f62b2b5ad3f-9cbb4aaeeffb8a6736e8",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV06: computed, problemFirst=true, native reopen двух слайдов"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-a1865f82f6fb46faf277",
+      "default",
+      "44f7da172f62b2b5ad3f-a1865f82f6fb46faf277",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV06: numeric, problemFirst=true, native reopen двух слайдов"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-a67ee59b19eb826624e0",
+      "default",
+      "44f7da172f62b2b5ad3f-a67ee59b19eb826624e0",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: numeric, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-ce8a818956eaf70a9ce9",
+      "default",
+      "44f7da172f62b2b5ad3f-ce8a818956eaf70a9ce9",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: literal, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-cec82154c3669a80e76a",
+      "default",
+      "44f7da172f62b2b5ad3f-cec82154c3669a80e76a",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: quoted-numeric, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-d3b4a89e3e9fed992345",
+      "default",
+      "44f7da172f62b2b5ad3f-d3b4a89e3e9fed992345",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV06: original-rules, problemFirst=true, native reopen двух слайдов"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-d89667c09f736bc49955",
+      "default",
+      "44f7da172f62b2b5ad3f-d89667c09f736bc49955",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: original-rules, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-f3196ec0933348757db0",
+      "default",
+      "44f7da172f62b2b5ad3f-f3196ec0933348757db0",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV06: numeric, problemFirst=false, native reopen двух слайдов"
+    ],
+    [
+      "r7-desktop:44f7da172f62b2b5ad3f-f379c6c439e9b0bb8ff5",
+      "default",
+      "44f7da172f62b2b5ad3f-f379c6c439e9b0bb8ff5",
+      "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "candidate",
+      "DEV05/06/07: missing, XLSX preview сохраняет типы и независимые листы"
+    ],
+    [
+      "r7-desktop:4bdf64f19aaf85a7f768-03ad14310997afb0a668",
+      "default",
+      "4bdf64f19aaf85a7f768-03ad14310997afb0a668",
+      "product-tests/e2e/windows/r7-desktop/line-legend-color-release.spec.ts",
+      "candidate",
+      "28434: последовательные цвета 4 линий через легенду"
+    ],
+    [
+      "r7-desktop:4bdf64f19aaf85a7f768-2a21edade8c20bdcdabf",
+      "default",
+      "4bdf64f19aaf85a7f768-2a21edade8c20bdcdabf",
+      "product-tests/e2e/windows/r7-desktop/line-legend-color-release.spec.ts",
+      "candidate",
+      "28434: последовательные цвета 5 линий через легенду"
+    ],
+    [
+      "r7-desktop:4bdf64f19aaf85a7f768-edd365f0f49acd8ee535",
+      "default",
+      "4bdf64f19aaf85a7f768-edd365f0f49acd8ee535",
+      "product-tests/e2e/windows/r7-desktop/line-legend-color-release.spec.ts",
+      "candidate",
+      "28434: последовательные цвета 6 линий через легенду"
+    ],
+    [
+      "r7-desktop:4c7fee066c8d7d6866ac-4e70d8878355446c7fbc",
+      "default",
+      "4c7fee066c8d7d6866ac-4e70d8878355446c7fbc",
+      "product-tests/e2e/windows/r7-desktop/line-segment-release.spec.ts",
+      "candidate",
+      "28074: отдельные отрезки и Ctrl, 3 точки"
+    ],
+    [
+      "r7-desktop:4c7fee066c8d7d6866ac-642ab115b4bbcb2810e5",
+      "default",
+      "4c7fee066c8d7d6866ac-642ab115b4bbcb2810e5",
+      "product-tests/e2e/windows/r7-desktop/line-segment-release.spec.ts",
+      "candidate",
+      "28074: отдельные отрезки и Ctrl, 4 точки"
+    ],
+    [
+      "r7-desktop:4c7fee066c8d7d6866ac-8440e8b8f13687b14bda",
+      "default",
+      "4c7fee066c8d7d6866ac-8440e8b8f13687b14bda",
+      "product-tests/e2e/windows/r7-desktop/line-segment-release.spec.ts",
+      "candidate",
+      "28074: существующая диаграмма редактора 11.0.0 сохраняет данные"
+    ],
+    [
+      "r7-desktop:4c7fee066c8d7d6866ac-cb34c7895b2454eb34c5",
+      "default",
+      "4c7fee066c8d7d6866ac-cb34c7895b2454eb34c5",
+      "product-tests/e2e/windows/r7-desktop/line-segment-release.spec.ts",
+      "candidate",
+      "28074: отдельные отрезки и Ctrl, 2 точки"
+    ],
+    [
+      "r7-desktop:4de642793a08a158c557-08e29e426002a3bc756e",
+      "default",
+      "4de642793a08a158c557-08e29e426002a3bc756e",
+      "product-tests/component-integration/windows/r7-desktop/line-cell-fill-release.spec.ts",
+      "candidate",
+      "26926: заливка из файла true — 10,,30"
+    ],
+    [
+      "r7-desktop:4de642793a08a158c557-a4a9a5fa69f9982d8b54",
+      "default",
+      "4de642793a08a158c557-a4a9a5fa69f9982d8b54",
+      "product-tests/component-integration/windows/r7-desktop/line-cell-fill-release.spec.ts",
+      "candidate",
+      "26926: заливка из файла true — 10,20,30"
+    ],
+    [
+      "r7-desktop:4de642793a08a158c557-af85c99afa7e4bf2c439",
+      "default",
+      "4de642793a08a158c557-af85c99afa7e4bf2c439",
+      "product-tests/component-integration/windows/r7-desktop/line-cell-fill-release.spec.ts",
+      "candidate",
+      "26926: заливка из файла true — 10,20"
+    ],
+    [
+      "r7-desktop:4de642793a08a158c557-dc53f15ba53acc3c61b0",
+      "default",
+      "4de642793a08a158c557-dc53f15ba53acc3c61b0",
+      "product-tests/component-integration/windows/r7-desktop/line-cell-fill-release.spec.ts",
+      "candidate",
+      "26926: заливка из файла true — -10,0,20"
+    ],
+    [
+      "r7-desktop:4de642793a08a158c557-eda680d37a4dcebdde3b",
+      "default",
+      "4de642793a08a158c557-eda680d37a4dcebdde3b",
+      "product-tests/component-integration/windows/r7-desktop/line-cell-fill-release.spec.ts",
+      "candidate",
+      "26926: заливка из файла false — 10,20,30"
+    ],
+    [
+      "r7-desktop:4fc95d5b1e55bc54baf1-90638caf184591580b08",
+      "default",
+      "4fc95d5b1e55bc54baf1-90638caf184591580b08",
+      "product-tests/component-integration/windows/r7-desktop/conditional-priority-release.spec.ts",
+      "candidate",
+      "28132: оригинальные конфликтующие правила — priority 1 сохраняет синюю E4"
+    ],
+    [
+      "r7-desktop:55b56c9a74202b9ab6e6-cc67f5efa0b0a4bb47eb",
+      "default",
+      "55b56c9a74202b9ab6e6-cc67f5efa0b0a4bb47eb",
+      "product-tests/component-integration/windows/r7-desktop/percent-xlsx-path-change.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: смена файла сохраняет диапазон и откатывается при ошибке"
+    ],
+    [
+      "r7-desktop:55dc11aa759751cea30e-2bd25bd38576400a8fd4",
+      "default",
+      "55dc11aa759751cea30e-2bd25bd38576400a8fd4",
+      "product-tests/e2e/windows/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+      "candidate",
+      "DEV-04: Ctrl+C/V absolute, без остаточной подсветки зависимостей"
+    ],
+    [
+      "r7-desktop:55dc11aa759751cea30e-69d22117ae3a2c1a900b",
+      "default",
+      "55dc11aa759751cea30e-69d22117ae3a2c1a900b",
+      "product-tests/e2e/windows/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+      "candidate",
+      "DEV-01: шапка размещения, hover и Alt изолированы от диаграммы"
+    ],
+    [
+      "r7-desktop:55dc11aa759751cea30e-8ef6cb8089b0220979cb",
+      "default",
+      "55dc11aa759751cea30e-8ef6cb8089b0220979cb",
+      "product-tests/e2e/windows/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+      "candidate",
+      "DEV-04: Ctrl+C/V scalar, без остаточной подсветки зависимостей"
+    ],
+    [
+      "r7-desktop:55dc11aa759751cea30e-df1b7977aa1af0b884d9",
+      "default",
+      "55dc11aa759751cea30e-df1b7977aa1af0b884d9",
+      "product-tests/e2e/windows/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+      "candidate",
+      "DEV-04: Ctrl+C/V relative, без остаточной подсветки зависимостей"
+    ],
+    [
+      "r7-desktop:5754bc950e3c7f25d944-22c71a8702cb4ba1b25c",
+      "default",
+      "5754bc950e3c7f25d944-22c71a8702cb4ba1b25c",
+      "product-tests/e2e/windows/r7-desktop/bar-arrows-native-release.spec.ts",
+      "candidate",
+      "28306: native groupedBar level single-series first→last"
+    ],
+    [
+      "r7-desktop:5754bc950e3c7f25d944-28337ea8d127fb804799",
+      "default",
+      "5754bc950e3c7f25d944-28337ea8d127fb804799",
+      "product-tests/e2e/windows/r7-desktop/bar-arrows-native-release.spec.ts",
+      "candidate",
+      "28306: native bar total single-series first→last"
+    ],
+    [
+      "r7-desktop:5754bc950e3c7f25d944-4c332704da4dd7d233ae",
+      "default",
+      "5754bc950e3c7f25d944-4c332704da4dd7d233ae",
+      "product-tests/e2e/windows/r7-desktop/bar-arrows-native-release.spec.ts",
+      "candidate",
+      "28306: native bar level single-series first→last"
+    ],
+    [
+      "r7-desktop:5754bc950e3c7f25d944-7ccfe4d90fe68ddd0955",
+      "default",
+      "5754bc950e3c7f25d944-7ccfe4d90fe68ddd0955",
+      "product-tests/e2e/windows/r7-desktop/bar-arrows-native-release.spec.ts",
+      "candidate",
+      "28306: native groupedBar total single-series first→last"
+    ],
+    [
+      "r7-desktop:5f563581f4b4f04800c0-2254b006b5127136e43e",
+      "default",
+      "5f563581f4b4f04800c0-2254b006b5127136e43e",
+      "product-tests/e2e/windows/r7-desktop/linked-formula-move-state-release.spec.ts",
+      "candidate",
+      "28604: native состояние привязки return"
+    ],
+    [
+      "r7-desktop:5f563581f4b4f04800c0-451dc073cf6a94dcb998",
+      "default",
+      "5f563581f4b4f04800c0-451dc073cf6a94dcb998",
+      "product-tests/e2e/windows/r7-desktop/linked-formula-move-state-release.spec.ts",
+      "candidate",
+      "28604: native состояние привязки cancel"
+    ],
+    [
+      "r7-desktop:5f563581f4b4f04800c0-d8c1ba61c2f2eef0e296",
+      "default",
+      "5f563581f4b4f04800c0-d8c1ba61c2f2eef0e296",
+      "product-tests/e2e/windows/r7-desktop/linked-formula-move-state-release.spec.ts",
+      "candidate",
+      "28604: native состояние привязки edited"
+    ],
+    [
+      "r7-desktop:622bef2e680663d01078-8f2a26283440faa89f83",
+      "default",
+      "622bef2e680663d01078-8f2a26283440faa89f83",
+      "product-tests/ui/windows/r7-desktop/bar-license-session-cleanup.spec.ts",
+      "candidate",
+      "аварийно завершает дневную ENTERPRISE-сессию в состоянии FREE"
+    ],
+    [
+      "r7-desktop:63c0fa945cf8a21d5380-58c857615b414d33e4fb",
+      "default",
+      "63c0fa945cf8a21d5380-58c857615b414d33e4fb",
+      "product-tests/e2e/windows/r7-desktop/multiple-charts-native-identity-release.spec.ts",
+      "candidate",
+      "28428: три диаграммы — native действия, SDK identity и точный disk/restart"
+    ],
+    [
+      "r7-desktop:69a80da2c4a22c5e6027-479d26a7d048b791c801",
+      "default",
+      "69a80da2c4a22c5e6027-479d26a7d048b791c801",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-time-calculation.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: расчёт часов из времени XLSX не добавляет сутки"
+    ],
+    [
+      "r7-desktop:69c59b22b1e253fd6a94-d5b49fd6313d5a159f87",
+      "default",
+      "69c59b22b1e253fd6a94-d5b49fd6313d5a159f87",
+      "product-tests/component-integration/windows/r7-desktop/percent-free-watermark.spec.ts",
+      "candidate",
+      "100% гистограмма: FREE добавляет водяной знак в экспорт"
+    ],
+    [
+      "r7-desktop:69e7bb57b46ba3b3680d-379c005987061c120db0",
+      "default",
+      "69e7bb57b46ba3b3680d-379c005987061c120db0",
+      "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts",
+      "candidate",
+      "28132: below, actual chart CF colors и source refresh"
+    ],
+    [
+      "r7-desktop:69e7bb57b46ba3b3680d-47c6985ae6f63e4219b5",
+      "default",
+      "69e7bb57b46ba3b3680d-47c6985ae6f63e4219b5",
+      "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts",
+      "candidate",
+      "28132: original, actual chart CF colors и source refresh"
+    ],
+    [
+      "r7-desktop:69e7bb57b46ba3b3680d-79f0c58bc026728a130d",
+      "default",
+      "69e7bb57b46ba3b3680d-79f0c58bc026728a130d",
+      "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts",
+      "candidate",
+      "28132: on, actual chart CF colors и source refresh"
+    ],
+    [
+      "r7-desktop:69e7bb57b46ba3b3680d-852220bbf3200b3bd64e",
+      "default",
+      "69e7bb57b46ba3b3680d-852220bbf3200b3bd64e",
+      "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts",
+      "candidate",
+      "28132: xml-order, actual chart CF colors и source refresh"
+    ],
+    [
+      "r7-desktop:69e7bb57b46ba3b3680d-f2f92f7f29c75d2e0202",
+      "default",
+      "69e7bb57b46ba3b3680d-f2f92f7f29c75d2e0202",
+      "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts",
+      "candidate",
+      "28132: above, actual chart CF colors и source refresh"
+    ],
+    [
+      "r7-desktop:727a85b3565660a191b4-213f3c46ff3f44c59abd",
+      "default",
+      "727a85b3565660a191b4-213f3c46ff3f44c59abd",
+      "product-tests/e2e/windows/r7-desktop/bar-lifecycle.spec.ts",
+      "candidate",
+      "изменяет bar, выполняет undo/redo и повторно открывает редактор"
+    ],
+    [
+      "r7-desktop:72b57ccdb16ffdab19d9-167318aace7ff04e5e93",
+      "default",
+      "72b57ccdb16ffdab19d9-167318aace7ff04e5e93",
+      "product-tests/component-integration/windows/r7-desktop/percent-annotation-delete-history.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: удаление аннотаций поддерживает отмену и повтор"
+    ],
+    [
+      "r7-desktop:73b66f9aad8b0cb2b3d0-079fe25d18bc6639ca73",
+      "default",
+      "73b66f9aad8b0cb2b3d0-079fe25d18bc6639ca73",
+      "product-tests/component-integration/windows/r7-desktop/percent-gap-connector-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: разрыв и соединитель следуют выбору"
+    ],
+    [
+      "r7-desktop:743fe46599f10c329f50-2263e1646dc0451c0b06",
+      "default",
+      "743fe46599f10c329f50-2263e1646dc0451c0b06",
+      "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts",
+      "candidate",
+      "28234: домен alpha0 native sampling/ESC"
+    ],
+    [
+      "r7-desktop:743fe46599f10c329f50-5cf9538e53aad6f21ea9",
+      "default",
+      "743fe46599f10c329f50-5cf9538e53aad6f21ea9",
+      "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts",
+      "candidate",
+      "28234: домен pattern native sampling/ESC"
+    ],
+    [
+      "r7-desktop:743fe46599f10c329f50-7c00c9d07f0637ecfa97",
+      "default",
+      "743fe46599f10c329f50-7c00c9d07f0637ecfa97",
+      "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts",
+      "candidate",
+      "28234: домен alpha50 native sampling/ESC"
+    ],
+    [
+      "r7-desktop:743fe46599f10c329f50-9b70ba2c9f9208e94389",
+      "default",
+      "743fe46599f10c329f50-9b70ba2c9f9208e94389",
+      "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts",
+      "candidate",
+      "28234: домен gradient native sampling/ESC"
+    ],
+    [
+      "r7-desktop:743fe46599f10c329f50-a19842face83df5b7459",
+      "default",
+      "743fe46599f10c329f50-a19842face83df5b7459",
+      "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts",
+      "candidate",
+      "28234: домен outside native sampling/ESC"
+    ],
+    [
+      "r7-desktop:743fe46599f10c329f50-ccf1f37457efdd2babf7",
+      "default",
+      "743fe46599f10c329f50-ccf1f37457efdd2babf7",
+      "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts",
+      "candidate",
+      "28234: домен background native sampling/ESC"
+    ],
+    [
+      "r7-desktop:77992cb2a1846c265350-27fd11dd02c30f5d77a9",
+      "default",
+      "77992cb2a1846c265350-27fd11dd02c30f5d77a9",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-color-hash.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: фон ячейки участвует в решении об обновлении"
+    ],
+    [
+      "r7-desktop:78bdb1beeb7033e9657e-7e604da5fd5d4b8ad7d5",
+      "default",
+      "78bdb1beeb7033e9657e-7e604da5fd5d4b8ad7d5",
+      "product-tests/component-integration/windows/r7-desktop/grouped-bar-labels-legend-table.spec.ts",
+      "candidate",
+      "Гистограмма с группировкой: подписи, легенда и таблица сохраняются"
+    ],
+    [
+      "r7-desktop:7c5e9aa21f7323f3c1d7-0b402492020f0f23ee61",
+      "default",
+      "7c5e9aa21f7323f3c1d7-0b402492020f0f23ee61",
+      "product-tests/component-integration/windows/r7-desktop/excel-1900-compatibility-release.spec.ts",
+      "candidate",
+      "Excel1900: 1900, calendar, serial calendar и disk/restart"
+    ],
+    [
+      "r7-desktop:7c5e9aa21f7323f3c1d7-48c11f212766703ddd04",
+      "default",
+      "7c5e9aa21f7323f3c1d7-48c11f212766703ddd04",
+      "product-tests/component-integration/windows/r7-desktop/excel-1900-compatibility-release.spec.ts",
+      "candidate",
+      "Excel1900: 1904, calendar, serial calendar и disk/restart"
+    ],
+    [
+      "r7-desktop:7c5e9aa21f7323f3c1d7-8a7b49ba66181e0c652f",
+      "default",
+      "7c5e9aa21f7323f3c1d7-8a7b49ba66181e0c652f",
+      "product-tests/component-integration/windows/r7-desktop/excel-1900-compatibility-release.spec.ts",
+      "candidate",
+      "Excel1900: 1900, fractions, serial calendar и disk/restart"
+    ],
+    [
+      "r7-desktop:7c5e9aa21f7323f3c1d7-c89d01ea3b37e87b6da9",
+      "default",
+      "7c5e9aa21f7323f3c1d7-c89d01ea3b37e87b6da9",
+      "product-tests/component-integration/windows/r7-desktop/excel-1900-compatibility-release.spec.ts",
+      "candidate",
+      "Excel1900: 1904, fractions, serial calendar и disk/restart"
+    ],
+    [
+      "r7-desktop:7c70dccb922849f9a980-c429119694fefb8da75f",
+      "default",
+      "7c70dccb922849f9a980-c429119694fefb8da75f",
+      "product-tests/e2e/windows/r7-desktop/bar-column-style-reuse-regression.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: обводка, тень и ширина сохраняются после перезапуска"
+    ],
+    [
+      "r7-desktop:7ca137ddcf4badc4c9a2-5f7dcaf9106e5e67f4fc",
+      "default",
+      "7ca137ddcf4badc4c9a2-5f7dcaf9106e5e67f4fc",
+      "product-tests/e2e/windows/r7-desktop/linked-formula-move-release.spec.ts",
+      "candidate",
+      "28604: bar, native перенос формульной привязки both"
+    ],
+    [
+      "r7-desktop:81a2f990ec39abf8a305-523d1fef853bc9c29cfa",
+      "default",
+      "81a2f990ec39abf8a305-523d1fef853bc9c29cfa",
+      "product-tests/e2e/windows/r7-desktop/percent-license-deactivation.spec.ts",
+      "candidate",
+      "100% гистограмма: ENTERPRISE → FREE и новый процесс Р-7"
+    ],
+    [
+      "r7-desktop:833128dfc8720e7436e0-db4d4c95e6f34d0c27e3",
+      "default",
+      "833128dfc8720e7436e0-db4d4c95e6f34d0c27e3",
+      "product-tests/ui/windows/r7-desktop/bar-license-role-probe.spec.ts",
+      "candidate",
+      "диагностирует текущую роль без активации и деактивации"
+    ],
+    [
+      "r7-desktop:86ee64325f1428062da6-dbfebf5dd152eafe0956",
+      "default",
+      "86ee64325f1428062da6-dbfebf5dd152eafe0956",
+      "product-tests/e2e/windows/r7-desktop/bar-license-deactivation.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: ENTERPRISE → FREE"
+    ],
+    [
+      "r7-desktop:8740a084e1bb61462137-768c6c5ab5b3cd172938",
+      "default",
+      "8740a084e1bb61462137-768c6c5ab5b3cd172938",
+      "product-tests/e2e/windows/r7-desktop/eyedropper-dom-release.spec.ts",
+      "candidate",
+      "28234: gantt DOM native sampling/cancel/apply/restart"
+    ],
+    [
+      "r7-desktop:8740a084e1bb61462137-d558ef018e8bd590ebc9",
+      "default",
+      "8740a084e1bb61462137-d558ef018e8bd590ebc9",
+      "product-tests/e2e/windows/r7-desktop/eyedropper-dom-release.spec.ts",
+      "candidate",
+      "28234: table DOM native sampling/cancel/apply/restart"
+    ],
+    [
+      "r7-desktop:89e90db9b20164f374d5-08c99ffea3943a6aa393",
+      "default",
+      "89e90db9b20164f374d5-08c99ffea3943a6aa393",
+      "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts",
+      "candidate",
+      "28684/28686: negative slide/already-r7, native converter не меняет документ"
+    ],
+    [
+      "r7-desktop:89e90db9b20164f374d5-39f6b2bbb0f271a17947",
+      "default",
+      "89e90db9b20164f374d5-39f6b2bbb0f271a17947",
+      "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts",
+      "candidate",
+      "28684/28686: negative slide/empty, native converter не меняет документ"
+    ],
+    [
+      "r7-desktop:89e90db9b20164f374d5-3e5fa67f6288cac23c89",
+      "default",
+      "89e90db9b20164f374d5-3e5fa67f6288cac23c89",
+      "product-tests/e2e/windows/r7-desktop/migration-size-release.spec.ts",
+      "candidate",
+      "28684/28686: synthetic slide/table ×1, native convert/geometry/restart"
+    ],
+    [
+      "r7-desktop:89e90db9b20164f374d5-5995ab10648c4dbb7f87",
+      "default",
+      "89e90db9b20164f374d5-5995ab10648c4dbb7f87",
+      "product-tests/e2e/windows/r7-desktop/migration-size-release.spec.ts",
+      "candidate",
+      "28684/28686: synthetic slide/table ×2, native convert/geometry/restart"
+    ],
+    [
+      "r7-desktop:8afb93249b222bcdff3f-1fa6720d41bba4c02ead",
+      "default",
+      "8afb93249b222bcdff3f-1fa6720d41bba4c02ead",
+      "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts",
+      "candidate",
+      "28066: line, 1 категории — click, ESC, перенос и restart"
+    ],
+    [
+      "r7-desktop:8afb93249b222bcdff3f-59894243c214e6f7ef16",
+      "default",
+      "8afb93249b222bcdff3f-59894243c214e6f7ef16",
+      "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts",
+      "candidate",
+      "28066: groupedBar, 1 категории — click, ESC, перенос и restart"
+    ],
+    [
+      "r7-desktop:8afb93249b222bcdff3f-6e1475d1616044944e29",
+      "default",
+      "8afb93249b222bcdff3f-6e1475d1616044944e29",
+      "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts",
+      "candidate",
+      "28066: bar, 1 категории — click, ESC, перенос и restart"
+    ],
+    [
+      "r7-desktop:8afb93249b222bcdff3f-898d0aab23a81b5b3120",
+      "default",
+      "8afb93249b222bcdff3f-898d0aab23a81b5b3120",
+      "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts",
+      "candidate",
+      "28066: groupedBar, 2 категории — click, ESC, перенос и restart"
+    ],
+    [
+      "r7-desktop:8afb93249b222bcdff3f-ac3ed0bfceb8439cea5c",
+      "default",
+      "8afb93249b222bcdff3f-ac3ed0bfceb8439cea5c",
+      "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts",
+      "candidate",
+      "28066: line, 2 категории — click, ESC, перенос и restart"
+    ],
+    [
+      "r7-desktop:8afb93249b222bcdff3f-e18b8888e8bb088cad40",
+      "default",
+      "8afb93249b222bcdff3f-e18b8888e8bb088cad40",
+      "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts",
+      "candidate",
+      "28066: bar, 2 категории — click, ESC, перенос и restart"
+    ],
+    [
+      "r7-desktop:8d717e7c05075bd34f44-96f5741606243f672cb0",
+      "default",
+      "8d717e7c05075bd34f44-96f5741606243f672cb0",
+      "product-tests/component-integration/windows/r7-desktop/grouped-bar-label-composition.spec.ts",
+      "candidate",
+      "Гистограмма с группировкой: составной формат подписи сохраняется"
+    ],
+    [
+      "r7-desktop:90f16d174d9e69572fa1-4cd787ad9be428230b0a",
+      "default",
+      "90f16d174d9e69572fa1-4cd787ad9be428230b0a",
+      "product-tests/e2e/windows/r7-desktop/percent-data-undo-redo.spec.ts",
+      "candidate",
+      "100% гистограмма: отмена и повтор восстанавливают данные"
+    ],
+    [
+      "r7-desktop:910e324e9db74b14be3a-d8559df3ac71f85c0146",
+      "default",
+      "910e324e9db74b14be3a-d8559df3ac71f85c0146",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-negative-color.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: красный цвет отрицательного числа переносится из XLSX"
+    ],
+    [
+      "r7-desktop:917665d2ca3cf5ab613c-07300ea1e0dbf53dd8fe",
+      "default",
+      "917665d2ca3cf5ab613c-07300ea1e0dbf53dd8fe",
+      "product-tests/component-integration/windows/r7-desktop/grouped-bar-data-structure.spec.ts",
+      "candidate",
+      "Гистограмма с группировкой: добавление и удаление строк и столбцов"
+    ],
+    [
+      "r7-desktop:9189b89b3f5c9fd66bb1-93245c79866dc9935b50",
+      "default",
+      "9189b89b3f5c9fd66bb1-93245c79866dc9935b50",
+      "product-tests/component-integration/windows/r7-desktop/percent-annotation-edit-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: изменение сохраняет идентичность аннотации"
+    ],
+    [
+      "r7-desktop:938b6deb4f2d91680f8a-6f09b8d7a2877c3fdca1",
+      "default",
+      "938b6deb4f2d91680f8a-6f09b8d7a2877c3fdca1",
+      "product-tests/e2e/windows/r7-desktop/percent-crash-recovery.spec.ts",
+      "candidate",
+      "100% гистограмма: аварийное закрытие не сохраняет изменение"
+    ],
+    [
+      "r7-desktop:96d1ae98b2fa18d8263f-219f506aadd1f14632aa",
+      "default",
+      "96d1ae98b2fa18d8263f-219f506aadd1f14632aa",
+      "product-tests/component-integration/windows/r7-desktop/grouped-bar-data-transitions.spec.ts",
+      "candidate",
+      "Гистограмма с группировкой: развороты, итоговая строка и скрытые данные"
+    ],
+    [
+      "r7-desktop:973c5aeae328e8c40f54-38a0ba155fee7873425f",
+      "default",
+      "973c5aeae328e8c40f54-38a0ba155fee7873425f",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts",
+      "candidate",
+      "bar: сохраняет граничные Excel formats после restart"
+    ],
+    [
+      "r7-desktop:976b5b1a236692736d10-0cc1c82a410c68966c4d",
+      "default",
+      "976b5b1a236692736d10-0cc1c82a410c68966c4d",
+      "product-tests/e2e/windows/r7-desktop/bar-crash-recovery.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: восстановление после аварийного закрытия Р-7"
+    ],
+    [
+      "r7-desktop:99b9fda0cd3011b70c9b-803394cddd1a7a0bc996",
+      "default",
+      "99b9fda0cd3011b70c9b-803394cddd1a7a0bc996",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-lifecycle-release.spec.ts",
+      "candidate",
+      "28306: native lifecycle total: same-target/duplicate/delete"
+    ],
+    [
+      "r7-desktop:99b9fda0cd3011b70c9b-c8599827f82166507c21",
+      "default",
+      "99b9fda0cd3011b70c9b-c8599827f82166507c21",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-lifecycle-release.spec.ts",
+      "candidate",
+      "28306: native lifecycle level: same-target/delete"
+    ],
+    [
+      "r7-desktop:9a270d39d996b96d3a27-dee14cfd30e383d9384e",
+      "default",
+      "9a270d39d996b96d3a27-dee14cfd30e383d9384e",
+      "product-tests/e2e/windows/r7-desktop/bar-fill-persistence-regression.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: пользовательская заливка сохраняется после перезапуска"
+    ],
+    [
+      "r7-desktop:9bc2605cc755758244c0-43c0accf67db2294f9e3",
+      "default",
+      "9bc2605cc755758244c0-43c0accf67db2294f9e3",
+      "product-tests/component-integration/windows/r7-desktop/percent-axis-visibility-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: видимость и положение шкал"
+    ],
+    [
+      "r7-desktop:a1e3468426c6f22803bd-29a5afa6d034ecc29cda",
+      "default",
+      "a1e3468426c6f22803bd-29a5afa6d034ecc29cda",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-source-contract-release.spec.ts",
+      "candidate",
+      "28306: source contract line zero total, одна серия К1→К3"
+    ],
+    [
+      "r7-desktop:a1e3468426c6f22803bd-a53c9155090dcf49d598",
+      "default",
+      "a1e3468426c6f22803bd-a53c9155090dcf49d598",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-source-contract-release.spec.ts",
+      "candidate",
+      "28306: source contract line negative total, одна серия К1→К3"
+    ],
+    [
+      "r7-desktop:a1e3468426c6f22803bd-aa8e83753fe4518904b9",
+      "default",
+      "a1e3468426c6f22803bd-aa8e83753fe4518904b9",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-source-contract-release.spec.ts",
+      "candidate",
+      "28306: source contract line negative level, одна серия К1→К3"
+    ],
+    [
+      "r7-desktop:a1e3468426c6f22803bd-b6a28da9593591f78e5b",
+      "default",
+      "a1e3468426c6f22803bd-b6a28da9593591f78e5b",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-source-contract-release.spec.ts",
+      "candidate",
+      "28306: source contract line zero level, одна серия К1→К3"
+    ],
+    [
+      "r7-desktop:a21895b25e7013695607-1e5b66aa0264dc757744",
+      "default",
+      "a21895b25e7013695607-1e5b66aa0264dc757744",
+      "product-tests/e2e/windows/r7-desktop/table-resize-regression.spec.ts",
+      "candidate",
+      "Таблица: сжатие сохраняет видимые столбцы и восстанавливается после перезапуска Р‑7"
+    ],
+    [
+      "r7-desktop:a21895b25e7013695607-3d7099909358ecc971b5",
+      "default",
+      "a21895b25e7013695607-3d7099909358ecc971b5",
+      "product-tests/e2e/windows/r7-desktop/table-resize-regression.spec.ts",
+      "candidate",
+      "Таблица: доступны пользовательские настройки шрифта ячейки"
+    ],
+    [
+      "r7-desktop:a21895b25e7013695607-e4e00ad8875bef81ae42",
+      "default",
+      "a21895b25e7013695607-e4e00ad8875bef81ae42",
+      "product-tests/e2e/windows/r7-desktop/table-resize-regression.spec.ts",
+      "candidate",
+      "Таблица: узкий объект презентации остаётся видимым"
+    ],
+    [
+      "r7-desktop:a3015a5df098f6101bff-55ca3590b25358fc4e65",
+      "default",
+      "a3015a5df098f6101bff-55ca3590b25358fc4e65",
+      "product-tests/e2e/windows/r7-desktop/mac-original-migration-release.spec.ts",
+      "candidate",
+      "28580: штатная конвертация оригинала mac-tags, OLE и restart"
+    ],
+    [
+      "r7-desktop:a3015a5df098f6101bff-a1b74147237751f4b91a",
+      "default",
+      "a3015a5df098f6101bff-a1b74147237751f4b91a",
+      "product-tests/e2e/windows/r7-desktop/mac-original-migration-release.spec.ts",
+      "candidate",
+      "28580: штатная конвертация оригинала windows-title, OLE и restart"
+    ],
+    [
+      "r7-desktop:a335e8bf43b3c81bd3ea-1fccf3480d33da87181f",
+      "default",
+      "a335e8bf43b3c81bd3ea-1fccf3480d33da87181f",
+      "product-tests/component-integration/windows/r7-desktop/percent-label-format-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: форматы и составной текст подписей"
+    ],
+    [
+      "r7-desktop:a58c9624383fbdea1191-296b2ce0f7378831af76",
+      "default",
+      "a58c9624383fbdea1191-296b2ce0f7378831af76",
+      "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts",
+      "candidate",
+      "28622: waterfall, исходные2 → linked 1 колонок, native refresh"
+    ],
+    [
+      "r7-desktop:a58c9624383fbdea1191-b0457f39f511b853490f",
+      "default",
+      "a58c9624383fbdea1191-b0457f39f511b853490f",
+      "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts",
+      "candidate",
+      "28622: waterfall, исходные2 → linked 2 колонок, native refresh"
+    ],
+    [
+      "r7-desktop:a58c9624383fbdea1191-d555ae721a31409ffaa4",
+      "default",
+      "a58c9624383fbdea1191-d555ae721a31409ffaa4",
+      "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts",
+      "candidate",
+      "28622: waterfall, исходные2 → linked 3 колонок, native refresh"
+    ],
+    [
+      "r7-desktop:a58c9624383fbdea1191-da52715d09b71f1bba2d",
+      "default",
+      "a58c9624383fbdea1191-da52715d09b71f1bba2d",
+      "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts",
+      "candidate",
+      "28552: waterfall, отдельные категории/данные, native refresh/cancel/missing"
+    ],
+    [
+      "r7-desktop:a58c9624383fbdea1191-de1de6fadf67a9c7e4b6",
+      "default",
+      "a58c9624383fbdea1191-de1de6fadf67a9c7e4b6",
+      "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts",
+      "candidate",
+      "28552: groupedBar, отдельные категории/данные, native refresh/cancel/missing"
+    ],
+    [
+      "r7-desktop:a58c9624383fbdea1191-f39c7eb28625623b35bf",
+      "default",
+      "a58c9624383fbdea1191-f39c7eb28625623b35bf",
+      "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts",
+      "candidate",
+      "28552: bar, отдельные категории/данные, native refresh/cancel/missing"
+    ],
+    [
+      "r7-desktop:a58c9624383fbdea1191-f8900ce66c137c03a069",
+      "default",
+      "a58c9624383fbdea1191-f8900ce66c137c03a069",
+      "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts",
+      "candidate",
+      "28552: line, отдельные категории/данные, native refresh/cancel/missing"
+    ],
+    [
+      "r7-desktop:a66d06a69b8f1d7480ee-74da94b9a423ccaadac0",
+      "default",
+      "a66d06a69b8f1d7480ee-74da94b9a423ccaadac0",
+      "product-tests/component-integration/windows/r7-desktop/bar-legend-smoke.spec.ts",
+      "candidate",
+      "сохраняет и повторно открывает легенду и таблицу данных bar"
+    ],
+    [
+      "r7-desktop:aa91cbcecb5370a9da17-980cc8b114b5196b8366",
+      "default",
+      "aa91cbcecb5370a9da17-980cc8b114b5196b8366",
+      "product-tests/e2e/windows/r7-desktop/copy-style-incompatible-release.spec.ts",
+      "candidate",
+      "28180: doughnut cutout20/80 игнорируется line, native cancel/save/restart"
+    ],
+    [
+      "r7-desktop:aaa6829716ad120aad66-d7a8e0a442e0dce6ae3d",
+      "default",
+      "aaa6829716ad120aad66-d7a8e0a442e0dce6ae3d",
+      "product-tests/ui/windows/r7-desktop/bar-creation-smoke.spec.ts",
+      "candidate",
+      "создаёт bar с pairwise параметрами"
+    ],
+    [
+      "r7-desktop:ad0d61ab777b7a86aaee-7b2944bb775758c1d420",
+      "default",
+      "ad0d61ab777b7a86aaee-7b2944bb775758c1d420",
+      "product-tests/e2e/windows/r7-desktop/developer-refresh-comments-release.spec.ts",
+      "candidate",
+      "DEV02: slide, внешний XLSX, native ribbon, no-change/restart"
+    ],
+    [
+      "r7-desktop:ad0d61ab777b7a86aaee-8939835a671d4679a0ab",
+      "default",
+      "ad0d61ab777b7a86aaee-8939835a671d4679a0ab",
+      "product-tests/e2e/windows/r7-desktop/developer-refresh-comments-release.spec.ts",
+      "candidate",
+      "DEV03: slide, populated→empty→restored, native ribbon, толщина и editor-control"
+    ],
+    [
+      "r7-desktop:ad0d61ab777b7a86aaee-bdf0aa4bf936585708f0",
+      "default",
+      "ad0d61ab777b7a86aaee-bdf0aa4bf936585708f0",
+      "product-tests/e2e/windows/r7-desktop/developer-refresh-comments-release.spec.ts",
+      "candidate",
+      "DEV03 exact1041784: удалить встроенные A1:D2, неизменный XLSX, ribbon→editor-control"
+    ],
+    [
+      "r7-desktop:b2e3188c92129f22a630-327877c234210d3b90a4",
+      "default",
+      "b2e3188c92129f22a630-327877c234210d3b90a4",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-custom-date-format.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: нестандартный формат даты из XLSX сохраняется"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-1bb55498b2840a43d0e8",
+      "default",
+      "b5dbfba5fb2472394218-1bb55498b2840a43d0e8",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → groupedBar2, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-4e11b023419c976af476",
+      "default",
+      "b5dbfba5fb2472394218-4e11b023419c976af476",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → groupedBar3, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-50754c23682adae09506",
+      "default",
+      "b5dbfba5fb2472394218-50754c23682adae09506",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → line2, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-6b1bd7ba5a6857db6396",
+      "default",
+      "b5dbfba5fb2472394218-6b1bd7ba5a6857db6396",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → bar2, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-6deb61df2f2ebaac6356",
+      "default",
+      "b5dbfba5fb2472394218-6deb61df2f2ebaac6356",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → line3, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-a5448d0b85a63e7597de",
+      "default",
+      "b5dbfba5fb2472394218-a5448d0b85a63e7597de",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → bar1, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-ac42c842167aeeb74c51",
+      "default",
+      "b5dbfba5fb2472394218-ac42c842167aeeb74c51",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → bar3, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-e038901c4a95973286cc",
+      "default",
+      "b5dbfba5fb2472394218-e038901c4a95973286cc",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → groupedBar4, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-e445a070affd1df9821e",
+      "default",
+      "b5dbfba5fb2472394218-e445a070affd1df9821e",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → line1, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-e624e16f0f2093d2f92e",
+      "default",
+      "b5dbfba5fb2472394218-e624e16f0f2093d2f92e",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → groupedBar1, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-f8e369b31ae2346e8b86",
+      "default",
+      "b5dbfba5fb2472394218-f8e369b31ae2346e8b86",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → bar4, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b5dbfba5fb2472394218-fcc09222f76466035a50",
+      "default",
+      "b5dbfba5fb2472394218-fcc09222f76466035a50",
+      "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "candidate",
+      "28180: полный стиль bar(3 ряда × 2 категории) → line4, visible с реальной привязкой"
+    ],
+    [
+      "r7-desktop:b6e4135c37cc192cf91f-808e6acc86fa9f3182a2",
+      "default",
+      "b6e4135c37cc192cf91f-808e6acc86fa9f3182a2",
+      "product-tests/e2e/windows/r7-desktop/bar-license-session-activation.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: один ключ открывает дневную ENTERPRISE-сессию"
+    ],
+    [
+      "r7-desktop:be88d9e33496fe5f9308-33a952b75a4c30a0e576",
+      "default",
+      "be88d9e33496fe5f9308-33a952b75a4c30a0e576",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-native-release.spec.ts",
+      "candidate",
+      "27740/28306: line, 2 пустых ряда, total, категория 1, positive"
+    ],
+    [
+      "r7-desktop:be88d9e33496fe5f9308-bde67e1306e1402485ed",
+      "default",
+      "be88d9e33496fe5f9308-bde67e1306e1402485ed",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-native-release.spec.ts",
+      "candidate",
+      "27740/28306: line, 2 пустых ряда, level, категория 1, positive"
+    ],
+    [
+      "r7-desktop:bedab6cc2a871553c71a-a40f7e4ed0aa8bf290ac",
+      "default",
+      "bedab6cc2a871553c71a-a40f7e4ed0aa8bf290ac",
+      "product-tests/component-integration/windows/r7-desktop/bar-data-links-smoke.spec.ts",
+      "candidate",
+      "сохраняет и повторно открывает два сценария data links bar"
+    ],
+    [
+      "r7-desktop:c1cacf2680a118c011df-429ec272c0fb754baa49",
+      "default",
+      "c1cacf2680a118c011df-429ec272c0fb754baa49",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-conditional-formatting.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: переносит условные цвета XLSX на отдельные слайды"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-11302ede6953bd562f73",
+      "default",
+      "c4c8c800299be3b439cd-11302ede6953bd562f73",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: area, 0 пустых ряда, total"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-285d86f11e8c08905423",
+      "default",
+      "c4c8c800299be3b439cd-285d86f11e8c08905423",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: line, 2 пустых ряда, total"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-42621fe4dedef6c37afc",
+      "default",
+      "c4c8c800299be3b439cd-42621fe4dedef6c37afc",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: line, 1 пустых ряда, total"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-750f6d6ca3a49c12c9c4",
+      "default",
+      "c4c8c800299be3b439cd-750f6d6ca3a49c12c9c4",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: line, 2 пустых ряда, level"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-78c9820c8717b1ecbf5b",
+      "default",
+      "c4c8c800299be3b439cd-78c9820c8717b1ecbf5b",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: area, 1 пустых ряда, total"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-78dcbccb61b0ba943518",
+      "default",
+      "c4c8c800299be3b439cd-78dcbccb61b0ba943518",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: area, 2 пустых ряда, total"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-7a4fa42dd0460a047496",
+      "default",
+      "c4c8c800299be3b439cd-7a4fa42dd0460a047496",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: area, 2 пустых ряда, level"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-89e1adb3646ca868b8fc",
+      "default",
+      "c4c8c800299be3b439cd-89e1adb3646ca868b8fc",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: line, 0 пустых ряда, total"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-dfd52c90d726c284f1d6",
+      "default",
+      "c4c8c800299be3b439cd-dfd52c90d726c284f1d6",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: area, 0 пустых ряда, level"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-e3ef0aeb48edf933fe98",
+      "default",
+      "c4c8c800299be3b439cd-e3ef0aeb48edf933fe98",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: area, 1 пустых ряда, level"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-f692e80a92eb7b630616",
+      "default",
+      "c4c8c800299be3b439cd-f692e80a92eb7b630616",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: line, 0 пустых ряда, level"
+    ],
+    [
+      "r7-desktop:c4c8c800299be3b439cd-fd859b36dc63681b4c76",
+      "default",
+      "c4c8c800299be3b439cd-fd859b36dc63681b4c76",
+      "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "candidate",
+      "27740/28306: line, 1 пустых ряда, level"
+    ],
+    [
+      "r7-desktop:c7fda829cd8acfbb72ff-2d371e5e1207513e8c23",
+      "default",
+      "c7fda829cd8acfbb72ff-2d371e5e1207513e8c23",
+      "product-tests/component-integration/windows/r7-desktop/percent-xlsx-break-restore.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: разрыв и восстановление XLSX-привязки"
+    ],
+    [
+      "r7-desktop:cab7134b45259d3f330b-27ec142bac298048d0b0",
+      "default",
+      "cab7134b45259d3f330b-27ec142bac298048d0b0",
+      "product-tests/component-integration/windows/r7-desktop/bar-enterprise.spec.ts",
+      "candidate",
+      "проверяет ENTERPRISE без watermark"
+    ],
+    [
+      "r7-desktop:cc8cd7eaa872c98d26b2-4c3d0b225e6f850c8f16",
+      "default",
+      "cc8cd7eaa872c98d26b2-4c3d0b225e6f850c8f16",
+      "product-tests/component-integration/windows/r7-desktop/formulas-preview-release.spec.ts",
+      "candidate",
+      "28200/28604: groupedBar, штатный импорт формул XLSX, 100%=off"
+    ],
+    [
+      "r7-desktop:cc8cd7eaa872c98d26b2-f364f54624c3c862ff92",
+      "default",
+      "cc8cd7eaa872c98d26b2-f364f54624c3c862ff92",
+      "product-tests/component-integration/windows/r7-desktop/formulas-preview-release.spec.ts",
+      "candidate",
+      "28200/28604: bar, штатный импорт формул XLSX, 100%=off"
+    ],
+    [
+      "r7-desktop:cc8cd7eaa872c98d26b2-fd08c11686fbbfd1bbec",
+      "default",
+      "cc8cd7eaa872c98d26b2-fd08c11686fbbfd1bbec",
+      "product-tests/component-integration/windows/r7-desktop/formulas-preview-release.spec.ts",
+      "candidate",
+      "28200/28604: 100percent, штатный импорт формул XLSX, 100%=off"
+    ],
+    [
+      "r7-desktop:ccdc069d238a51977acd-76b52de6a53b918a49af",
+      "default",
+      "ccdc069d238a51977acd-76b52de6a53b918a49af",
+      "product-tests/component-integration/windows/r7-desktop/bar-axis-label-layout.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: компоновка подписей шкалы зависит от места, поворота и шага"
+    ],
+    [
+      "r7-desktop:cd81feaf62c9d1e9916a-8f38b8ce803c0cbfd0f6",
+      "default",
+      "cd81feaf62c9d1e9916a-8f38b8ce803c0cbfd0f6",
+      "product-tests/component-integration/windows/r7-desktop/grouped-bar-core-runtime.spec.ts",
+      "candidate",
+      "Гистограмма с группировкой: независимые столбцы, данные и скругление"
+    ],
+    [
+      "r7-desktop:cdaaef615fb2920d4f63-87ac445ad829eb36fbf9",
+      "default",
+      "cdaaef615fb2920d4f63-87ac445ad829eb36fbf9",
+      "product-tests/component-integration/windows/r7-desktop/percent-external-legend-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: внешняя легенда сохраняет связь"
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-000770bd08c32be1dcd2",
+      "default",
+      "cdbfecad73a9b8c60aa8-000770bd08c32be1dcd2",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family areaUnstacked level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-01f4451be3d2b9f18a7b",
+      "default",
+      "cdbfecad73a9b8c60aa8-01f4451be3d2b9f18a7b",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family compositeGroupedBar level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-02afd741be28d96e4323",
+      "default",
+      "cdbfecad73a9b8c60aa8-02afd741be28d96e4323",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family mekkoNonPercent total "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-04fe4aa7a90025b277bd",
+      "default",
+      "cdbfecad73a9b8c60aa8-04fe4aa7a90025b277bd",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family compositeBar level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-12daa4d1b8fbfe06babc",
+      "default",
+      "cdbfecad73a9b8c60aa8-12daa4d1b8fbfe06babc",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family waterfallDesc total "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-23f8eb5c34048fe0d7a1",
+      "default",
+      "cdbfecad73a9b8c60aa8-23f8eb5c34048fe0d7a1",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family waterfall total "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-3cf3fb8e29e02887d27f",
+      "default",
+      "cdbfecad73a9b8c60aa8-3cf3fb8e29e02887d27f",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family compositeGroupedBar total "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-459dc3e6aecd0506357b",
+      "default",
+      "cdbfecad73a9b8c60aa8-459dc3e6aecd0506357b",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family waterfallDesc level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-612ed06b2476953cb5e4",
+      "default",
+      "cdbfecad73a9b8c60aa8-612ed06b2476953cb5e4",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family butterflyBar level main"
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-7f69424ca80d177fdc01",
+      "default",
+      "cdbfecad73a9b8c60aa8-7f69424ca80d177fdc01",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family 100percent total "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-86093702ee5626b519fe",
+      "default",
+      "cdbfecad73a9b8c60aa8-86093702ee5626b519fe",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family 100percentArea level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-9f683edb6d639d33f296",
+      "default",
+      "cdbfecad73a9b8c60aa8-9f683edb6d639d33f296",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family area total "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-a1c4f0c753db70357d1e",
+      "default",
+      "cdbfecad73a9b8c60aa8-a1c4f0c753db70357d1e",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family mekkoNonPercent level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-b9d268ba59a408c69ef9",
+      "default",
+      "cdbfecad73a9b8c60aa8-b9d268ba59a408c69ef9",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family areaUnstacked total "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-c76603ea586faaf71aca",
+      "default",
+      "cdbfecad73a9b8c60aa8-c76603ea586faaf71aca",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family waterfall level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-d3aa9260695896c93d99",
+      "default",
+      "cdbfecad73a9b8c60aa8-d3aa9260695896c93d99",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family compositeBar total "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-da892cd1b6afdd6f83d2",
+      "default",
+      "cdbfecad73a9b8c60aa8-da892cd1b6afdd6f83d2",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family mekko level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-ec8b29cdb01a45a5b8b5",
+      "default",
+      "cdbfecad73a9b8c60aa8-ec8b29cdb01a45a5b8b5",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family 100percent level "
+    ],
+    [
+      "r7-desktop:cdbfecad73a9b8c60aa8-f530296732d5049bcb1f",
+      "default",
+      "cdbfecad73a9b8c60aa8-f530296732d5049bcb1f",
+      "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "candidate",
+      "28306: native family butterflyBar total secondary"
+    ],
+    [
+      "r7-desktop:ce0c34fca3b8956c33ea-d742bb1e15764d9ea8b2",
+      "default",
+      "ce0c34fca3b8956c33ea-d742bb1e15764d9ea8b2",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-leading-empty.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: начальные пустые строки и столбцы сохраняют диапазон"
+    ],
+    [
+      "r7-desktop:ce749f14af80fc712898-135c3834623479bbe348",
+      "default",
+      "ce749f14af80fc712898-135c3834623479bbe348",
+      "product-tests/component-integration/windows/r7-desktop/conditional-rule-transitions-release.spec.ts",
+      "candidate",
+      "28904: notEqual import, native value и сброс CF"
+    ],
+    [
+      "r7-desktop:ce749f14af80fc712898-79b9d723635cc0881774",
+      "default",
+      "ce749f14af80fc712898-79b9d723635cc0881774",
+      "product-tests/component-integration/windows/r7-desktop/conditional-rule-transitions-release.spec.ts",
+      "candidate",
+      "28904: lessThan import, native value и сброс CF"
+    ],
+    [
+      "r7-desktop:ce749f14af80fc712898-d64c47ebfbfa8a0e7f38",
+      "default",
+      "ce749f14af80fc712898-d64c47ebfbfa8a0e7f38",
+      "product-tests/component-integration/windows/r7-desktop/conditional-rule-transitions-release.spec.ts",
+      "candidate",
+      "28904: notBetween import, native value и сброс CF"
+    ],
+    [
+      "r7-desktop:ced21301a5f051d8a8dc-495c2bb247519c314ea0",
+      "default",
+      "ced21301a5f051d8a8dc-495c2bb247519c314ea0",
+      "product-tests/component-integration/windows/r7-desktop/date-time-import-release.spec.ts",
+      "candidate",
+      "28142/28302: weekday, дата/время XLSX через Preview и restart"
+    ],
+    [
+      "r7-desktop:ced21301a5f051d8a8dc-7cae9025911c4c83307d",
+      "default",
+      "ced21301a5f051d8a8dc-7cae9025911c4c83307d",
+      "product-tests/component-integration/windows/r7-desktop/date-time-import-release.spec.ts",
+      "candidate",
+      "28142/28302: time-raw, дата/время XLSX через Preview и restart"
+    ],
+    [
+      "r7-desktop:ced21301a5f051d8a8dc-9c0247cd5a41062e2c0b",
+      "default",
+      "ced21301a5f051d8a8dc-9c0247cd5a41062e2c0b",
+      "product-tests/component-integration/windows/r7-desktop/date-time-import-release.spec.ts",
+      "candidate",
+      "28142/28302: quoted-ampm, дата/время XLSX через Preview и restart"
+    ],
+    [
+      "r7-desktop:ced21301a5f051d8a8dc-aacbc2c1c2f6b8a32272",
+      "default",
+      "ced21301a5f051d8a8dc-aacbc2c1c2f6b8a32272",
+      "product-tests/component-integration/windows/r7-desktop/date-time-import-release.spec.ts",
+      "candidate",
+      "28142/28302: ampm-boundaries, дата/время XLSX через Preview и restart"
+    ],
+    [
+      "r7-desktop:cfadc927cec848ffaf57-0d6c1751c2d621a32b51",
+      "default",
+      "cfadc927cec848ffaf57-0d6c1751c2d621a32b51",
+      "product-tests/component-integration/windows/r7-desktop/bar-label-collision.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: подписи не перекрываются до и после перезапуска"
+    ],
+    [
+      "r7-desktop:d0363751eea1a86421a3-5c064f5c1941b43fa84f",
+      "default",
+      "d0363751eea1a86421a3-5c064f5c1941b43fa84f",
+      "product-tests/e2e/windows/r7-desktop/source-rebind-width-release.spec.ts",
+      "candidate",
+      "28622: existing old2 → native remove/add width3, cancel/refresh/durable"
+    ],
+    [
+      "r7-desktop:d0363751eea1a86421a3-ad92548c5fadac16b0de",
+      "default",
+      "d0363751eea1a86421a3-ad92548c5fadac16b0de",
+      "product-tests/e2e/windows/r7-desktop/source-rebind-width-release.spec.ts",
+      "candidate",
+      "28622: existing old2 → native remove/add width2, cancel/refresh/durable"
+    ],
+    [
+      "r7-desktop:d0363751eea1a86421a3-f65aa6797c72a8182d58",
+      "default",
+      "d0363751eea1a86421a3-f65aa6797c72a8182d58",
+      "product-tests/e2e/windows/r7-desktop/source-rebind-width-release.spec.ts",
+      "candidate",
+      "28622: existing old2 → native remove/add width1, cancel/refresh/durable"
+    ],
+    [
+      "r7-desktop:d1048a04468628fe58c7-e886763ebadf144e1cd9",
+      "default",
+      "d1048a04468628fe58c7-e886763ebadf144e1cd9",
+      "product-tests/e2e/windows/r7-desktop/bar-spreadsheet-number-menu.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: смена числового формата сохраняет значение и формулу"
+    ],
+    [
+      "r7-desktop:d4dc1cb1a9625b20b85e-aafc56c48c91f067a83b",
+      "default",
+      "d4dc1cb1a9625b20b85e-aafc56c48c91f067a83b",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-empty-rows-columns.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: пустые строки и столбцы XLSX не смещают соседние данные"
+    ],
+    [
+      "r7-desktop:d5cb88e351e3e5ee2a5e-a802fdda72b5eb672251",
+      "default",
+      "d5cb88e351e3e5ee2a5e-a802fdda72b5eb672251",
+      "product-tests/e2e/windows/r7-desktop/refresh-imported-link-durability-release.spec.ts",
+      "candidate",
+      "DEV02 imported-link: native ribbon и durable business change после настоящего XLSX import"
+    ],
+    [
+      "r7-desktop:d7eb08d51948ee66f084-67e7f7f552e82f2783da",
+      "default",
+      "d7eb08d51948ee66f084-67e7f7f552e82f2783da",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-cell-edit.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: формат XLSX сохраняется после двойного клика и изменения ячейки"
+    ],
+    [
+      "r7-desktop:d89934d2143917e7749c-0976e0ad1ae30df02c3d",
+      "default",
+      "d89934d2143917e7749c-0976e0ad1ae30df02c3d",
+      "product-tests/component-integration/windows/r7-desktop/bar-visual-baseline.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: visual baseline граничных данных FREE после restart"
+    ],
+    [
+      "r7-desktop:d89934d2143917e7749c-239a2fa9ef6a70e54333",
+      "default",
+      "d89934d2143917e7749c-239a2fa9ef6a70e54333",
+      "product-tests/component-integration/windows/r7-desktop/bar-visual-baseline.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: visual baseline оформления столбцов FREE после restart"
+    ],
+    [
+      "r7-desktop:d89934d2143917e7749c-8fb4befd73e4f7c98c33",
+      "default",
+      "d89934d2143917e7749c-8fb4befd73e4f7c98c33",
+      "product-tests/component-integration/windows/r7-desktop/bar-visual-baseline.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: канонический visual baseline FREE после restart"
+    ],
+    [
+      "r7-desktop:d89934d2143917e7749c-b9dd3413ca4d6ff7e9b0",
+      "default",
+      "d89934d2143917e7749c-b9dd3413ca4d6ff7e9b0",
+      "product-tests/component-integration/windows/r7-desktop/bar-visual-baseline.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: visual baseline аннотаций FREE после restart"
+    ],
+    [
+      "r7-desktop:d89934d2143917e7749c-ed41a7a3f88979cc811f",
+      "default",
+      "d89934d2143917e7749c-ed41a7a3f88979cc811f",
+      "product-tests/component-integration/windows/r7-desktop/bar-visual-baseline.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: visual baseline осей, легенды и таблицы FREE после restart"
+    ],
+    [
+      "r7-desktop:d8bc4dcff96fe216d68e-003556b3ba49138706d0",
+      "default",
+      "d8bc4dcff96fe216d68e-003556b3ba49138706d0",
+      "product-tests/e2e/windows/r7-desktop/gantt-milestone-date-release.spec.ts",
+      "candidate",
+      "28304: date, 1 вехи — hide/show, defaults, restart"
+    ],
+    [
+      "r7-desktop:d8bc4dcff96fe216d68e-8e3ca778a29dbeadaa25",
+      "default",
+      "d8bc4dcff96fe216d68e-8e3ca778a29dbeadaa25",
+      "product-tests/e2e/windows/r7-desktop/gantt-milestone-date-release.spec.ts",
+      "candidate",
+      "28304: marker, 1 вехи — hide/show, defaults, restart"
+    ],
+    [
+      "r7-desktop:d8bc4dcff96fe216d68e-990ab2be60d42c2615ea",
+      "default",
+      "d8bc4dcff96fe216d68e-990ab2be60d42c2615ea",
+      "product-tests/e2e/windows/r7-desktop/gantt-milestone-date-release.spec.ts",
+      "candidate",
+      "28304: marker, 2 вехи — hide/show, defaults, restart"
+    ],
+    [
+      "r7-desktop:d8bc4dcff96fe216d68e-d46584fb12e1b124f0c3",
+      "default",
+      "d8bc4dcff96fe216d68e-d46584fb12e1b124f0c3",
+      "product-tests/e2e/windows/r7-desktop/gantt-milestone-date-release.spec.ts",
+      "candidate",
+      "28304: date, 2 вехи — hide/show, defaults, restart"
+    ],
+    [
+      "r7-desktop:de423508b46f9ba418c2-ba857c821a613013b112",
+      "default",
+      "de423508b46f9ba418c2-ba857c821a613013b112",
+      "product-tests/component-integration/windows/r7-desktop/bar-axes-smoke.spec.ts",
+      "candidate",
+      "сохраняет, проверяет и повторно открывает четыре сценария осей bar"
+    ],
+    [
+      "r7-desktop:e044d5456e4f423ef194-89e057b43a3cb7cf66c1",
+      "default",
+      "e044d5456e4f423ef194-89e057b43a3cb7cf66c1",
+      "product-tests/component-integration/windows/r7-desktop/linked-formula-original-example-release.spec.ts",
+      "candidate",
+      "28604: original C4=B4 groupedBar import/refresh/restart"
+    ],
+    [
+      "r7-desktop:e044d5456e4f423ef194-bf9ed0e1d66b95155aa6",
+      "default",
+      "e044d5456e4f423ef194-bf9ed0e1d66b95155aa6",
+      "product-tests/component-integration/windows/r7-desktop/linked-formula-original-example-release.spec.ts",
+      "candidate",
+      "28604: original C4=B4 bar import/refresh/restart"
+    ],
+    [
+      "r7-desktop:e867022a1dd46d1e3801-a64a8822e1d719881958",
+      "default",
+      "e867022a1dd46d1e3801-a64a8822e1d719881958",
+      "product-tests/component-integration/windows/r7-desktop/percent-scale-range-regression.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: диапазон и шаг шкалы"
+    ],
+    [
+      "r7-desktop:ea11f875139b449b0cc9-0410cc58820abcf8937c",
+      "default",
+      "ea11f875139b449b0cc9-0410cc58820abcf8937c",
+      "product-tests/component-integration/windows/r7-desktop/percent-xlsx-local-link.spec.ts",
+      "candidate",
+      "100% гистограмма с накоплением: локальная XLSX-привязка сохраняет диапазон"
+    ],
+    [
+      "r7-desktop:eb194d98b08684876d2f-86d0a00e9b251cd0e7ae",
+      "default",
+      "eb194d98b08684876d2f-86d0a00e9b251cd0e7ae",
+      "product-tests/e2e/windows/r7-desktop/bar-fill-pixel-oracle.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: градиент и штриховка имеют независимую проверку изображения"
+    ],
+    [
+      "r7-desktop:ee2add665b5a8ccd0b09-19a4eac2bea2b3645048",
+      "default",
+      "ee2add665b5a8ccd0b09-19a4eac2bea2b3645048",
+      "product-tests/e2e/windows/r7-desktop/milestone-creation-release.spec.ts",
+      "candidate",
+      "28304: native создание вех под курсором, ESC и наследование цвета"
+    ],
+    [
+      "r7-desktop:f383f32b535e8ef5e15c-2c5374b75a3c733d0165",
+      "default",
+      "f383f32b535e8ef5e15c-2c5374b75a3c733d0165",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: сброс формата дат оси сохраняется после перезапуска"
+    ],
+    [
+      "r7-desktop:f383f32b535e8ef5e15c-49d9fbac71079e418a67",
+      "default",
+      "f383f32b535e8ef5e15c-49d9fbac71079e418a67",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: год дат оси сохраняется после перезапуска"
+    ],
+    [
+      "r7-desktop:f383f32b535e8ef5e15c-86ee7fdffc835d4160b9",
+      "default",
+      "f383f32b535e8ef5e15c-86ee7fdffc835d4160b9",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: MMMyy дат оси сохраняется после перезапуска"
+    ],
+    [
+      "r7-desktop:f383f32b535e8ef5e15c-9cba996da66a4eeee33c",
+      "default",
+      "f383f32b535e8ef5e15c-9cba996da66a4eeee33c",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: MMMyyyy дат оси сохраняется после перезапуска"
+    ],
+    [
+      "r7-desktop:f383f32b535e8ef5e15c-cd588bee1546fa2b633c",
+      "default",
+      "f383f32b535e8ef5e15c-cd588bee1546fa2b633c",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: MM.yyyy дат оси сохраняется после перезапуска"
+    ],
+    [
+      "r7-desktop:f383f32b535e8ef5e15c-d8819d8ff045236debff",
+      "default",
+      "f383f32b535e8ef5e15c-d8819d8ff045236debff",
+      "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: формат дат оси сохраняется после перезапуска"
+    ],
+    [
+      "r7-desktop:f5a4a0fd8c2636b88e96-3167483df15e82d6da39",
+      "default",
+      "f5a4a0fd8c2636b88e96-3167483df15e82d6da39",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-hide-release.spec.ts",
+      "candidate",
+      "27740: area, native hide/restore 1 заполненных рядов"
+    ],
+    [
+      "r7-desktop:f5a4a0fd8c2636b88e96-b26930710b068fa657b6",
+      "default",
+      "f5a4a0fd8c2636b88e96-b26930710b068fa657b6",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-hide-release.spec.ts",
+      "candidate",
+      "27740: area, native hide/restore 2 заполненных рядов"
+    ],
+    [
+      "r7-desktop:f5a4a0fd8c2636b88e96-f1f52873597d87dbf3b3",
+      "default",
+      "f5a4a0fd8c2636b88e96-f1f52873597d87dbf3b3",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-hide-release.spec.ts",
+      "candidate",
+      "27740: line, native hide/restore 2 заполненных рядов"
+    ],
+    [
+      "r7-desktop:f5a4a0fd8c2636b88e96-f8af5fc57f76d9fd34bd",
+      "default",
+      "f5a4a0fd8c2636b88e96-f8af5fc57f76d9fd34bd",
+      "product-tests/e2e/windows/r7-desktop/line-arrows-hide-release.spec.ts",
+      "candidate",
+      "27740: line, native hide/restore 1 заполненных рядов"
+    ],
+    [
+      "r7-desktop:fc43f4060dbd4c2a5867-155a1576e453991ec8d9",
+      "default",
+      "fc43f4060dbd4c2a5867-155a1576e453991ec8d9",
+      "product-tests/e2e/windows/r7-desktop/bar-license-expiry.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: истёкшая лицензия остаётся FREE после нового процесса"
+    ],
+    [
+      "r7-desktop:fc43f4060dbd4c2a5867-e6283da8b0c063384aa4",
+      "default",
+      "fc43f4060dbd4c2a5867-e6283da8b0c063384aa4",
+      "product-tests/ui/windows/r7-desktop/bar-license-expiry.spec.ts",
+      "candidate",
+      "Гистограмма с накоплением: подготовить естественное истечение ENTERPRISE"
+    ]
+  ],
+  "bodies": {
+    "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-annotations-smoke.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-arrows-native-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-axes-smoke.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-axis-label-layout.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-close-without-save-diagnostic.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-column-style-reuse-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-crash-recovery.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/ui/windows/r7-desktop/bar-creation-smoke.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-data-links-smoke.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-data-persistence-transitions.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-enterprise.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-fill-persistence-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-fill-pixel-oracle.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/ui/windows/r7-desktop/bar-formula-language-matrix.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-formulas-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-label-collision.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-legend-smoke.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-license-deactivation.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/ui/windows/r7-desktop/bar-license-expiry.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "/windows/"
+      ]
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-license-expiry.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "/windows/"
+      ]
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-license-invalid-key.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/ui/windows/r7-desktop/bar-license-role-probe.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-license-session-activation.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/ui/windows/r7-desktop/bar-license-session-cleanup.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-license-transitions.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-lifecycle.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-regression-smoke.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-scale-break-decision.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/bar-spreadsheet-number-menu.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-number-format-matrix.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-stack-algorithm-rules.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/ui/windows/r7-desktop/bar-style-menu-smoke.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-visual-baseline.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-cell-edit.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-number-format-matrix.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-color-hash.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-conditional-formatting.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/conditional-formatting-excel.xlsx",
+        "data/common/xlsx/conditional-formatting-r7.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-custom-date-format.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-date-axis.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-datetime.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-datetime.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-empty-rows-columns.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-blank-rows-columns.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-formulas.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-xlsx-formulas.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-leading-empty.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-negative-color.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-number-format-matrix.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-number-format-boundaries.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-matrix.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-number-format-matrix.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-formats.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-xlsx-link-lifecycle.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/bar-xlsx-time-calculation.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-number-format-matrix.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/release-28554-conditional-original.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/conditional-priority-release.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/release-28554-conditional-original.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/conditional-rule-transitions-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/copy-style-incompatible-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/copy-style-multiple-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/date-time-import-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts": {
+      "input": "MISSING",
+      "paths": [
+        "data/regression/28554/rule_cell_ref.xlsx",
+        "data/regression/28554/test_ruls.xlsx"
+      ],
+      "missing": [
+        "data/regression/28554/rule_cell_ref.xlsx",
+        "data/regression/28554/test_ruls.xlsx"
+      ],
+      "windows": [
+        "C:/",
+        "python.exe"
+      ]
+    },
+    "product-tests/e2e/windows/r7-desktop/developer-focus-formula-comments-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/developer-refresh-comments-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/embedded-font-release.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/fonts/fontawesome-complete.eot"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/empty-datasets-table-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/excel-1900-compatibility-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "win32"
+      ]
+    },
+    "product-tests/e2e/windows/r7-desktop/eyedropper-dom-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "/windows/"
+      ]
+    },
+    "product-tests/ui/windows/r7-desktop/eyedropper-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "/windows/"
+      ]
+    },
+    "product-tests/e2e/windows/r7-desktop/formula-entry-native-revalidation.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/formulas-preview-release.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-xlsx-formulas.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/gantt-milestone-date-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/gantt-task-date-selection-release.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/pptx/gantt-editor11-capture.pptx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/grouped-bar-core-runtime.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/grouped-bar-creation-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/grouped-bar-data-structure.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/grouped-bar-data-transitions.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/grouped-bar-label-composition.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/grouped-bar-label-group-visibility.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/grouped-bar-labels-legend-table.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-number-format-matrix.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/grouped-bar-sorting-annotations.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/line-arrows-hide-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/line-arrows-lifecycle-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/line-arrows-native-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/line-arrows-source-contract-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/line-cell-fill-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/line-legend-color-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/line-segment-release.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/pptx/line-editor11-capture.pptx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/linked-formula-move-release.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-xlsx-formulas.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/linked-formula-move-state-release.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-xlsx-formulas.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/linked-formula-original-example-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/mac-original-migration-release.spec.ts": {
+      "input": "MISSING",
+      "paths": [
+        "data/regression/28554/Диаграммы в презентацияхсо связями.pptx",
+        "data/regression/28554/ОП_ЛЯ.pptx"
+      ],
+      "missing": [
+        "data/regression/28554/Диаграммы в презентацияхсо связями.pptx",
+        "data/regression/28554/ОП_ЛЯ.pptx"
+      ],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/migration-size-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "/windows/"
+      ]
+    },
+    "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "/windows/"
+      ]
+    },
+    "product-tests/e2e/windows/r7-desktop/milestone-creation-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/multi-presentation-update-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/multiline-label-layout-integration-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "win32"
+      ]
+    },
+    "product-tests/e2e/windows/r7-desktop/multiple-charts-native-identity-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/partial-label-text-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-annotation-delete-history.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-annotation-edit-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-annotation-lines-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-axis-visibility-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-core-runtime.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/percent-crash-recovery.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-data-table-regression.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-number-format-matrix.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/percent-data-undo-redo.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-external-legend-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-free-watermark.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-gap-connector-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-grid-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-label-format-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-label-layout-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-legend-item-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-legend-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/percent-license-deactivation.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-scale-range-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-visual-baseline.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-xlsx-break-restore.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-xlsx-link-lifecycle.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-xlsx-local-link.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-xlsx-link-lifecycle.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/component-integration/windows/r7-desktop/percent-xlsx-path-change.spec.ts": {
+      "input": "CATALOG",
+      "paths": [
+        "data/common/xlsx/bar-xlsx-link-lifecycle.xlsx"
+      ],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/pivot-range-release.spec.ts": {
+      "input": "SLIDER_PIVOT_BOOKS",
+      "paths": [],
+      "missing": [],
+      "windows": [
+        "/windows/",
+        ".ps1"
+      ]
+    },
+    "product-tests/e2e/windows/r7-desktop/refresh-imported-link-durability-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/ui/windows/r7-desktop/slider-ui-smoke.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/source-rebind-width-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/table-alignment-release.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    },
+    "product-tests/e2e/windows/r7-desktop/table-resize-regression.spec.ts": {
+      "input": "NO_DIRECT_FILE",
+      "paths": [],
+      "missing": [],
+      "windows": []
+    }
+  }
+}

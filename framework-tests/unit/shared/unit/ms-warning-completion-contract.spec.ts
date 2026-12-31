@@ -1,0 +1,21 @@
+import {fileURLToPath} from 'node:url';
+import {readScenarioSource as readFile} from '../../../../src/config/scenario-source.js';
+import {expect,test} from '@playwright/test';
+const file=new URL('../desktop-office/ms-formula-warning-integration.spec.ts',new URL("../../../../tests/unit/ms-warning-completion-contract.spec.ts", import.meta.url).href);
+test('warning opener returns actual completion Promise, never waits before native Cancel',async()=>{
+ const source=await readFile(fileURLToPath(file),'utf8');
+ const body=source.match(/functionDeclaration:`(function\(file\)\{[^`]+\})`/u)?.[1];
+ expect(body).toBeTruthy();
+ const opener=new Function('return ('+body+')')() as (this:unknown,file:string)=>Promise<boolean>;
+ let received:unknown,complete!:(result:boolean)=>void;
+ const promise=new Promise<boolean>(resolve=>{complete=resolve;});
+ const returned=opener.call([{chartEditor:{openXLSXSpreadsheetPreview:(input:unknown)=>{received=input;return promise;}}}],'own.xlsx');
+ expect(returned).toBe(promise);expect(received).toEqual({path:'own.xlsx',isAbsolutePath:true});complete(false);expect(await returned).toBe(false);
+ expect(source).toContain("'Runtime.awaitPromise',{promiseObjectId:previewPromiseId,returnByValue:true}");
+ expect(source).toContain("expect(completed.result.value,'Cancel resolves preview with false').toBe(false)");
+ expect(source).not.toContain('awaitPromise:true');
+ for(const stage of ['before-open','after-open','before-ack','after-ack','before-switch','after-switch','before-cancel','after-cancel-completion'])expect(source).toContain("'"+stage+"'");
+ expect(source).toContain('performance.now()-started');expect(source).toContain('timeUtc:new Date().toISOString()');
+ expect(source).toContain("stage('after-cancel-completion');expect((await read()).model).toEqual(baseline);await health()");
+ expect(()=>opener.call([], 'own.xlsx')).toThrow('EDITOR_NOT_UNIQUE');
+});

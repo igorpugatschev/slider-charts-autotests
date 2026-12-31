@@ -1,0 +1,20 @@
+{
+  "rules": ["BAR-A120", "BAR-A121"],
+  "chart_type": "100% гистограмма с накоплением",
+  "transitions": [
+    "создание → сохранение → повторное открытие",
+    "сохранённая модель → изменение темы → закрытие без сохранения → повторное открытие"
+  ],
+  "saved_model_sha256": "efee8a21eb3ea129504c1cc95a30fab8476cc0cb9d3752bd5c0fa2750c680758",
+  "after_discard_model_sha256": "efee8a21eb3ea129504c1cc95a30fab8476cc0cb9d3752bd5c0fa2750c680758",
+  "result": "PASS",
+  "manifest": {
+    "path": "artifacts/100percent-close-without-save-1787835561070.json",
+    "sha256": "5D5B8892ABFC41D7944E0F64063795FCAA4BEABE96474BDE621444A08500642D"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-close-without-save-1787835561070.pptx",
+    "sha256": "B14460A2B41E575269C12715EC77FAF12225A06F64071A470C671C633BE1E73A"
+  },
+  "fallback_reason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

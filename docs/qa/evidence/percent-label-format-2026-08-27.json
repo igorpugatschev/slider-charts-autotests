@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-08-27",
+  "chart_type_id": "100percent",
+  "chart_type_name": "100% гистограмма с накоплением",
+  "rules": [
+    {
+      "id": "BAR-A061",
+      "status": "EXPECTED_FAILURE",
+      "criteria": ["decision", "runtime", "persistence"],
+      "expected": ["25,13%", "74,88%"],
+      "actual_before_restart": ["25,12%", "74,88%"],
+      "actual_after_restart": ["25,12%", "74,88%"],
+      "bug": "BUG-R7-BAR-023"
+    },
+    {
+      "id": "BAR-A062",
+      "status": "PASS",
+      "criteria": ["decision", "runtime", "persistence"],
+      "actual_before_restart": ["25,12%", "AUTO 74,88% ед."],
+      "actual_after_restart": ["25,12%", "AUTO 74,88% ед."]
+    }
+  ],
+  "checked_user_actions": [
+    "общий, числовой, денежный и процентный форматы",
+    "точность от 0 до 4 знаков",
+    "кратность и два вида отрицательных значений",
+    "шесть сочетаний десятичного и разрядного разделителей",
+    "текст до и после значения и постфикс",
+    "сохранение, закрытие процессов Р-7, новый запуск и открытие диаграммы"
+  ],
+  "source_flow": [
+    "панель стилей и контекстное меню подписи",
+    "LabelFormatService.getFormatted",
+    "LabelTypeFormatService.format",
+    "LabelTypeFormatServiceBase.formatNumber",
+    "point.displayValue",
+    "видимая подпись Chart.js",
+    "OLE и повторное восстановление"
+  ],
+  "runtime_artifacts": {
+    "json": "artifacts/100percent-label-format-1787812283933.json",
+    "json_sha256": "769F536075313858DD153C52D170207201BDCF7B04D675843EA569340B635E86",
+    "pptx": "artifacts/100percent-label-format-1787812283933.pptx",
+    "pptx_sha256": "0621839F0921103D591DC0368358FC7BD7C3D011FD669C2AB1530BFCA718B7B3"
+  },
+  "socraticode": {
+    "health": "green",
+    "search": "TOOL_UNAVAILABLE",
+    "reason": "семантический поиск не ответил за 15 секунд до и после перезапуска socraticode-qdrant; точные символы подтверждены чтением исходников"
+  }
+}

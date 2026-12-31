@@ -1,0 +1,23 @@
+{
+  "bug_id": "BUG-R7-XY-001",
+  "verdict": "CONFIRMED",
+  "role": "FREE",
+  "scope": ["bubble", "scatter"],
+  "expected": "Save closes the editor and creates a persisted OLE of the selected chart type",
+  "actual": "The editor remains open without a visible error and no OLE is created",
+  "reproduction": {
+    "scatter": { "attempts": 3, "reproduced": 3 },
+    "bubble": { "attempts": 1, "reproduced": 1 }
+  },
+  "control_results": {
+    "100percent": "PASS",
+    "line": "PASS",
+    "pie": "PASS",
+    "radar": "PASS",
+    "gantt": "PASS"
+  },
+  "automation": "tests/r7-desktop/chart-family-runtime-smoke.spec.ts",
+  "automation_verdict": "EXPECTED_FAILURE",
+  "process_cleanup": "PASS",
+  "contains_secrets": false
+}

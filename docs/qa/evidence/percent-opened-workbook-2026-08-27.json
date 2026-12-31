@@ -1,0 +1,25 @@
+{
+  "ruleId": "BAR-A101",
+  "chartType": "100% гистограмма с накоплением",
+  "chartTypeId": "100percent",
+  "criteria": ["decision", "runtime", "negative"],
+  "status": "PASS",
+  "test": "tests/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+  "command": "npm run test:r7:percent:opened-workbook",
+  "negativeEvidence": "artifacts/100percent-opened-excel-workbook-negative-1787825405310.json",
+  "positiveEvidence": "artifacts/100percent-opened-excel-workbook-1787825773513.json",
+  "presentation": "artifacts/100percent-opened-excel-workbook-1787825773513.pptx",
+  "sha256": {
+    "negativeEvidence": "7B0943AB3F2AD2E34AE3FFEBC29E4181240584B490D3AFF9720CF7DB382E3209",
+    "positiveEvidence": "48E76B723E7B40818B7251C8D73D51BF560530A5155E516EA66615562024C0F1",
+    "presentation": "455077686B92BD6AC0F7D107DCD9EF16A3B36FE95FBA0520D623EC24C5EDB778"
+  },
+  "sourceEvidence": [
+    "slider-charts-core/src/controllers/editor/chartEditor.ts:openXLSXSpreadsheetPreview",
+    "slider-charts-core/src/views/svelte/DataLinksManager.svelte:file_open",
+    "slider-charts-core/src/views/svelte/buttonsPanel/TopPanel.svelte:file_open",
+    "slider-charts-core/src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts:HundredPercentChartSpreadsheetAdapter"
+  ],
+  "oracle": "Без открытой книги канал выбора диапазона должен отказать без создания связи. С открытой книгой выбранный диапазон должен быть прочитан через отдельный запрос и создать проверяемую связь с теми же пользовательскими данными.",
+  "fallbackReason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

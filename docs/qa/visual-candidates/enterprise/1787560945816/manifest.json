@@ -1,0 +1,35 @@
+{
+  "status": "APPROVED",
+  "reviewer": "Пользователь проекта",
+  "reviewedAt": "2026-08-25T03:44:15.431Z",
+  "role": "ENTERPRISE",
+  "generatedAt": "2026-08-24T08:42:25.831Z",
+  "sourceCommand": "npm run test:r7:visual:enterprise:candidates",
+  "expectedCount": 6,
+  "files": [
+    {
+      "name": "bar-enterprise-canonical-before-save.png",
+      "sha256": "720fa6eb0a1a7efa254c9fbf3e2faf54abf9671bb6df62b42a226cb2ef407d7c"
+    },
+    {
+      "name": "bar-enterprise-canonical-after-restart.png",
+      "sha256": "1556aa61563dd14391c25be518cbc378f6c94feca02f1b17a887cbc052809bc5"
+    },
+    {
+      "name": "bar-enterprise-data-boundaries-before-save.png",
+      "sha256": "47af8799ba0c1208bbf6737d6ac2332482d39efac35870bc70c66a74d578680d"
+    },
+    {
+      "name": "bar-enterprise-data-boundaries-after-restart.png",
+      "sha256": "c8033cf94f6f0d270235a561c0826d3eecea409d3364d813207e19edc5e58dbf"
+    },
+    {
+      "name": "bar-enterprise-axes-legend-table-before-save.png",
+      "sha256": "56524585a4c097aa4d0bf01abf1c6a20e1696915981dc144579204c56bf7655d"
+    },
+    {
+      "name": "bar-enterprise-axes-legend-table-after-restart.png",
+      "sha256": "c7682660dec5b97444e7b36e5a3a5382cd3616423dc28a0924fa7ab429d2b103"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "command": "npm run test:r7:grouped-bar:fill",
+  "result": "PASS",
+  "rules": {
+    "BAR-A050": {
+      "result": "PASS",
+      "transition": "исходная заливка → цвет темы → пользовательский цвет → прозрачность → сохранить → перезапустить Р-7 → открыть",
+      "userOracle": "Каждое действие заметно меняет видимый столбец; пользовательский цвет и прозрачность сохраняются в презентации и восстанавливаются после нового запуска."
+    },
+    "BAR-A051": {
+      "result": "PASS",
+      "inputClasses": ["вертикальная диаграмма и угол 0°", "горизонтальная диаграмма и угол 90°"],
+      "userOracle": "Цвет заметно изменяется вдоль выбранного направления градиента и значительно слабее — поперёк него; свойство сохраняется после перезапуска."
+    },
+    "BAR-A052": {
+      "result": "PASS",
+      "inputClasses": ["диагональная штриховка вверх", "диагональная штриховка вниз"],
+      "userOracle": "Оба направления образуют периодический рисунок с несколькими сменами цвета и сохраняют выбранное направление после перезапуска."
+    }
+  },
+  "persistenceManifest": "artifacts/groupedBar-fill-persistence-1788163041256.json",
+  "persistencePresentation": "artifacts/groupedBar-fill-persistence-1788163041256.pptx",
+  "persistencePresentationSha256": "CCD8B159E9BFAF7CAD5CE9A43F47343177249C58CE8A82EECE37A22AC1116F08",
+  "visualManifest": "artifacts/groupedBar-fill-pixel-oracle-1788163085035.json",
+  "visualPresentation": "artifacts/groupedBar-fill-pixel-oracle-1788163085035.pptx",
+  "visualPresentationSha256": "C4C332759FF05B4F690A64A058CEFAB395F52F7AE224D67E1AA49530CABA6AC3",
+  "processCleanup": "PASS"
+}

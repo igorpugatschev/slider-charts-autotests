@@ -1,0 +1,497 @@
+[
+  {
+    "id": "common-fonts-fontawesome-complete-eot",
+    "path": "data/common/fonts/fontawesome-complete.eot",
+    "scope": "Общий набор",
+    "purpose": "Шрифт редактора",
+    "source": "Архив QA",
+    "reference": "data/common/fonts/README.md",
+    "sha256": "7bfcab6db99d5cfbf1705ca0536ddc78585432cc5fa41bbd7ad0f009033b2979"
+  },
+  {
+    "id": "common-migration-table-prototype-json",
+    "path": "data/common/migration/table-prototype.json",
+    "scope": "Общий набор",
+    "purpose": "Миграция таблицы",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "src/fixtures/synthetic-ms-migration-fixture.ts",
+    "sha256": "a126a7914004df42b5fce1ac74898eaae6863f88ebda6ab9867cc3af77cf219f"
+  },
+  {
+    "id": "common-pptx-gantt-editor11-capture-pptx",
+    "path": "data/common/pptx/gantt-editor11-capture.pptx",
+    "scope": "Общий набор",
+    "purpose": "Миграция диаграмм",
+    "source": "Архив QA",
+    "reference": "data/common/pptx/README.md",
+    "sha256": "0de857975cbe127ea6289f60190b6f4d634b7ae281a6bbf9bc6d4e110e406ddc"
+  },
+  {
+    "id": "common-pptx-line-editor11-capture-pptx",
+    "path": "data/common/pptx/line-editor11-capture.pptx",
+    "scope": "Общий набор",
+    "purpose": "Миграция диаграмм",
+    "source": "Архив QA",
+    "reference": "data/common/pptx/README.md",
+    "sha256": "83533b43daa7d3aa4644cad73b12a75b59cae78630732ae5412a2c134a7b3e02"
+  },
+  {
+    "id": "common-xlsx-bar-blank-rows-columns-xlsx",
+    "path": "data/common/xlsx/bar-blank-rows-columns.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-empty-rows-columns.spec.ts",
+    "sha256": "6cd003447c2370862061c1320d8495d30004f54a76f4a2760b73ce89e45c72d9"
+  },
+  {
+    "id": "common-xlsx-bar-date-axis-xlsx",
+    "path": "data/common/xlsx/bar-date-axis.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts",
+    "sha256": "8d0bf03fac2874be0f6e99023b234038f8ce9d76eb83e5fa52f8374ffd0d7370"
+  },
+  {
+    "id": "common-xlsx-bar-datetime-xlsx",
+    "path": "data/common/xlsx/bar-datetime.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-datetime.spec.ts",
+    "sha256": "1b4e23070d6f6dfc8431e52186c34d5b060ebe287dfe83c4cf950871d47e2ce3"
+  },
+  {
+    "id": "common-xlsx-bar-number-format-boundaries-xlsx",
+    "path": "data/common/xlsx/bar-number-format-boundaries.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts",
+    "sha256": "e32667f62d1495dc0fd2219c905f5b9e1cced839fa8c926d55df33ba4c65924e"
+  },
+  {
+    "id": "common-xlsx-bar-number-format-matrix-xlsx",
+    "path": "data/common/xlsx/bar-number-format-matrix.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-cell-edit.spec.ts",
+    "sha256": "36c82e8a824745f30602a9f4eabc1619f4daf610314f7687e56ca1752c378165"
+  },
+  {
+    "id": "common-xlsx-bar-xlsx-formulas-xlsx",
+    "path": "data/common/xlsx/bar-xlsx-formulas.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-formulas.spec.ts",
+    "sha256": "fb1e5edb1a87842321eb8fff4853caf6461e0243b5bccceb85e2baf680e93f37"
+  },
+  {
+    "id": "common-xlsx-bar-xlsx-link-lifecycle-xlsx",
+    "path": "data/common/xlsx/bar-xlsx-link-lifecycle.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-formats.spec.ts",
+    "sha256": "12ae1eecc5ba0c9f343eb27cbf3d04ab4065f3eaab47a66f4801f7c07eefc059"
+  },
+  {
+    "id": "common-xlsx-conditional-formatting-excel-xlsx",
+    "path": "data/common/xlsx/conditional-formatting-excel.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-conditional-formatting.spec.ts",
+    "sha256": "688dced8aea05072aa6a78f0cc9fe449eddaaa67223bd807c648f4357e6852c0"
+  },
+  {
+    "id": "common-xlsx-conditional-formatting-r7-xlsx",
+    "path": "data/common/xlsx/conditional-formatting-r7.xlsx",
+    "scope": "Общий набор",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-conditional-formatting.spec.ts",
+    "sha256": "6082f02894a301d10ec298e668e7bf7c950a92a6b9b2f0f8915f1f1b14ac1d8b"
+  },
+  {
+    "id": "common-xlsx-release-28554-conditional-original-xlsx",
+    "path": "data/common/xlsx/release-28554-conditional-original.xlsx",
+    "scope": "28554",
+    "purpose": "Импорт и форматирование",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts",
+    "sha256": "7c646172686b1ee0a6942c24c3e1ce9a2ca0ae61dfabe9152c31ffb9f9e9abf9"
+  },
+  {
+    "id": "conditional-formatting-cf-edge-boundaries-xlsx",
+    "path": "data/conditional-formatting/cf-edge-boundaries.xlsx",
+    "scope": "Условное форматирование",
+    "purpose": "Пограничные значения",
+    "source": "QA Windows",
+    "reference": "data/conditional-formatting/README.md",
+    "sha256": "80f3680c2ce8982e3acae547298b3b71812955eade8800aef75b1d53aff5a3af"
+  },
+  {
+    "id": "conditional-formatting-cf-extra-boundaries-xlsx",
+    "path": "data/conditional-formatting/cf-extra-boundaries.xlsx",
+    "scope": "Условное форматирование",
+    "purpose": "Пограничные значения",
+    "source": "QA Windows",
+    "reference": "data/conditional-formatting/README.md",
+    "sha256": "8db4dc0ebe32dda329dea907ee2624bae67cafc5ded7d400e0048874ea318215"
+  },
+  {
+    "id": "conditional-formatting-cf-remaining-batch-xlsx",
+    "path": "data/conditional-formatting/cf-remaining-batch.xlsx",
+    "scope": "Условное форматирование",
+    "purpose": "Пограничные значения",
+    "source": "QA Windows",
+    "reference": "data/conditional-formatting/README.md",
+    "sha256": "c71b576dda9bd2be4ab869b00b67443c51ec8257898885509a17b349abe9d108"
+  },
+  {
+    "id": "contracts-browser-message-loaded-json",
+    "path": "data/contracts/browser-message.loaded.json",
+    "scope": "Общий набор",
+    "purpose": "Контракт обмена",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "framework-tests/unit/shared/contract/browser-message.spec.ts",
+    "sha256": "62e04112f2bb9698d37c50482ba65ee4b428a90cd24bc23fb107aa2282568130"
+  },
+  {
+    "id": "contracts-office-shape-basic-json",
+    "path": "data/contracts/office-shape.basic.json",
+    "scope": "Общий набор",
+    "purpose": "Контракт обмена",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "framework-tests/unit/shared/contract/office-shape.spec.ts",
+    "sha256": "433ba91da15a63a3a28aa097b99cba2c9009761607d743fce25fb6e3e733940c"
+  },
+  {
+    "id": "contracts-rpc-get-all-request-json",
+    "path": "data/contracts/rpc.get-all.request.json",
+    "scope": "Общий набор",
+    "purpose": "Контракт обмена",
+    "source": "Git QA 92ee329, приложение проверять отдельно",
+    "reference": "framework-tests/unit/shared/contract/rpc.spec.ts",
+    "sha256": "73a27fe967fa5d33838d66dc078f8e8a7f9f204020b6422e37c8491d4c981d1c"
+  },
+  {
+    "id": "load-dense-py",
+    "path": "data/load/dense.py",
+    "scope": "21196, FB-21196-01…04",
+    "purpose": "Формулы и имена",
+    "source": "QA Mac 98998, основа Excel",
+    "reference": "docs/qa/mac-98998.md",
+    "sha256": "aa863d889653f5510bfe9eed01b9fe3340467479acb4974f9203ec930b63db2a"
+  },
+  {
+    "id": "load-lines-xlsx",
+    "path": "data/load/lines.xlsx",
+    "scope": "28670, LL-01",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "4b07a4bca2b26a00ab1f7430e6977fa7ffa87aec4d25f38321cf9a1c3ff3a0a4"
+  },
+  {
+    "id": "load-media-py",
+    "path": "data/load/media.py",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "659d03c7b66610a625925478244e621b6c4b7499bb8f7dc96ad51ca5799b0efa"
+  },
+  {
+    "id": "load-media-book10-zip",
+    "path": "data/load/media/Book10.zip",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "7d509c8df1a8b8d03e4f2387115d85dcc18122e17d04cd8c742c1f3cd342c8a8"
+  },
+  {
+    "id": "load-media-book20-zip",
+    "path": "data/load/media/Book20.zip",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "9eaf6c37b61e56fd3ba867cfc15487ca44149918b3c05e8076922abb8f1235c8"
+  },
+  {
+    "id": "load-media-book25-zip",
+    "path": "data/load/media/Book25.zip",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "38338080ad7a88e33042ab69283de9fdc848ea31098453b4aa780b27c682806e"
+  },
+  {
+    "id": "load-media-book30-zip",
+    "path": "data/load/media/Book30.zip",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "2a5e580bbffe9b675f99830716d14bddf688cfd469ef3a278f224b93325738e5"
+  },
+  {
+    "id": "load-media-book35-zip",
+    "path": "data/load/media/Book35.zip",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "97388b54f114c37242159a2cd586bba36fcbbde454cf6413f764a04551434e91"
+  },
+  {
+    "id": "load-media-book50-zip",
+    "path": "data/load/media/Book50.zip",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "1a7318934149a140ff1758bb16c89b0f68a5f3f300d3fb8f7156544fe42c20da"
+  },
+  {
+    "id": "load-media-images-json",
+    "path": "data/load/media/images.json",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "38566039a7899a6fceba11cc29417556a845d1b13f8ddfce6c21bf5ae0b49010"
+  },
+  {
+    "id": "load-media-large-png",
+    "path": "data/load/media/large.png",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "7167f77121ae0824f719a7a18f6c18f2172b31b31b1a0f30664ce435852a47bb"
+  },
+  {
+    "id": "load-media-small-png",
+    "path": "data/load/media/small.png",
+    "scope": "28670, LL-03",
+    "purpose": "Нагрузка на связи",
+    "source": "QA Mac 98876, Excel",
+    "reference": "docs/qa/link-load-mac-98876.md",
+    "sha256": "3b1db1553e13618154fe18682b21a5f67ae06c5601739c9f74c0c99da146b747"
+  },
+  {
+    "id": "load-profiles-json",
+    "path": "data/load/profiles.json",
+    "scope": "FB-21196-01/02, LL-08",
+    "purpose": "Параметры 42 нагрузочных книг",
+    "source": "Excel Windows 98994, 22.12.2026",
+    "reference": "docs/qa/28670-windows-98994.md",
+    "sha256": "836a78408a6abdaa97da00c8fd672d35670aec80d7eae518604769982327c7e7"
+  },
+  {
+    "id": "load-profiles-py",
+    "path": "data/load/profiles.py",
+    "scope": "FB-21196-01/02, LL-08",
+    "purpose": "Текст, формулы, ссылки на Ref.xlsx, изображения",
+    "source": "Excel Windows 98994, общий генератор 21196",
+    "reference": "docs/qa/28670-windows-98994.md",
+    "sha256": "b270c1251450bdda8c1c51392d2c75f83c818d83ebf5770fbad499983e104593"
+  },
+  {
+    "id": "load-series-json",
+    "path": "data/load/series.json",
+    "scope": "21196, FB-21196-01…04",
+    "purpose": "Формулы и имена",
+    "source": "QA Mac 98998, основа Excel",
+    "reference": "docs/qa/mac-98998.md",
+    "sha256": "932b93e774563c3dbc89eaa2815376efcda95dd5d4ea491e2cf7998b2c68b259"
+  },
+  {
+    "id": "pivot-tables-control-xlsx",
+    "path": "data/pivot-tables/control.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Контроль QA, хост не подтверждён",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "0eb480ab960c209af903d1df77ef32f056c2ec7cb0213d3c7a584908e45e0548"
+  },
+  {
+    "id": "pivot-tables-excel-01-formats-count-xlsx",
+    "path": "data/pivot-tables/excel/01_formats_count.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "185bc23bff2070a94f1dad0661f8dcaf71d639da7fb07bf1bf50261d7a04ecff"
+  },
+  {
+    "id": "pivot-tables-excel-02-dates-1904-xlsx",
+    "path": "data/pivot-tables/excel/02_dates_1904.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "12428fc70ed00408fd3688d35de60b3c04038d9c408a206a74e0631ac52bd17b"
+  },
+  {
+    "id": "pivot-tables-excel-03-dates-xlsx",
+    "path": "data/pivot-tables/excel/03_dates.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "dd578fec79cec933f75f4438701d7f24431b9332c69c76ea831c494a64e124e9"
+  },
+  {
+    "id": "pivot-tables-excel-03-east-xlsx",
+    "path": "data/pivot-tables/excel/03_east.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "89a9480afea792813e79819640b2ee8a2b490e400c0009e926eaad4af06adc9c"
+  },
+  {
+    "id": "pivot-tables-excel-03-ids-xlsx",
+    "path": "data/pivot-tables/excel/03_ids.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "819d487ff84dad36ad8322cb580a8fd14ae472650d018a6a2c9a99f2aa2bf769"
+  },
+  {
+    "id": "pivot-tables-excel-03-large-xlsx",
+    "path": "data/pivot-tables/excel/03_large.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "a28d6272f4a710f64248291de490ca99a2c6ac4cd4fa148f189c5540c5ed7e3d"
+  },
+  {
+    "id": "pivot-tables-excel-03-measures-on-rows-xlsx",
+    "path": "data/pivot-tables/excel/03_measures_on_rows.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "c7683de156e268565ec678c477263382b641b7999ad312f3f4abd73e8b64762a"
+  },
+  {
+    "id": "pivot-tables-excel-03-missing-xlsx",
+    "path": "data/pivot-tables/excel/03_missing.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "7a5898f6f0ce0cd691e3d14c16e09c83e8088a1547c724ddf71b037d599e19eb"
+  },
+  {
+    "id": "pivot-tables-excel-03-percent-xlsx",
+    "path": "data/pivot-tables/excel/03_percent.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "5d33c26884999b14441d8ab35ea1b6c54edafa432ee9287abd0e9eac84f57c62"
+  },
+  {
+    "id": "pivot-tables-excel-03-update-xlsx",
+    "path": "data/pivot-tables/excel/03_update.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "bfbf285ff8a5452a99bca0790e6959b4e8fb75022185dde3f7e179b7fa559853"
+  },
+  {
+    "id": "pivot-tables-excel-04-second-1-xlsx",
+    "path": "data/pivot-tables/excel/04_second_1.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "25f8da303592b63857cfdab92bccb472cfeb476c4435c1b03eb59c103752df42"
+  },
+  {
+    "id": "pivot-tables-excel-04-second-2-xlsx",
+    "path": "data/pivot-tables/excel/04_second_2.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "983d559413c52e954312ba72036e9c9bbfd8232fe2403af2a981e682d616de50"
+  },
+  {
+    "id": "pivot-tables-excel-05-lines-control-xlsx",
+    "path": "data/pivot-tables/excel/05_lines_control.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Excel Windows 16.0",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "67c5bdf95184fae0bc2c7dd380e67a10ec44e8c2553801e512f1f6e4c316abfc"
+  },
+  {
+    "id": "pivot-tables-updated-xlsx",
+    "path": "data/pivot-tables/updated.xlsx",
+    "scope": "28670, 29052",
+    "purpose": "Сводные и линии",
+    "source": "Контроль QA, хост не подтверждён",
+    "reference": "docs/qa/28670-29052-design.md",
+    "sha256": "a764e750c7ca2801eb1bb8b6b99a3f863270b06630d904840b01171629c724c1"
+  },
+  {
+    "id": "regression-28670-bulk-links-json",
+    "path": "data/regression/28670/bulk-links.json",
+    "scope": "28670, FB-21196-04, 53 слайда",
+    "purpose": "Две пары источников Lines!A1:J10, 777 → 202",
+    "source": "Windows 98994, общий генератор load-dense-py --bulk",
+    "reference": "docs/bugs/28670-windows-bulk-links.md",
+    "sha256": "72d81c9e0523b1d2eef674cbcb3d80bc3677c36b0eac1fe805790b3f94f3ca26"
+  },
+  {
+    "id": "regression-28670-closed-pivot-json",
+    "path": "data/regression/28670/closed-pivot.json",
+    "scope": "28670, P-28670-03",
+    "purpose": "Закрытая сводная",
+    "source": "Excel → PowerPoint Mac 98998",
+    "reference": "docs/bugs/28670-mac-closed-pivot.md",
+    "sha256": "4c02d44fc371ccba675aba108bf4bf2ba00249ef3d8d1c8c58273ce0ca20e8f6"
+  },
+  {
+    "id": "regression-29190-bu27-vic-r1-short-test12-pptx",
+    "path": "data/regression/29190/BU27 VIC Напитки Вместе_R1 Short — test12.pptx",
+    "scope": "29190",
+    "purpose": "Массовое обновление",
+    "source": "Материалы пользователя 29190",
+    "reference": "data/regression/29190/README.md",
+    "sha256": "50f3b3510123b73175f5c3ae9e511ca49c8497498c6cb2db988d9abe003030e6"
+  },
+  {
+    "id": "regression-29190-wf-for-presentations-slider-bu27-2-xlsx",
+    "path": "data/regression/29190/WF for presentations Slider BU27 — копия (2).xlsx",
+    "scope": "29190",
+    "purpose": "Массовое обновление",
+    "source": "Материалы пользователя 29190",
+    "reference": "data/regression/29190/README.md",
+    "sha256": "952cb78e88c1717e0dc94db005031195e1833f631377094c7906629e46f2e88b"
+  },
+  {
+    "id": "regression-29190-manifest-json",
+    "path": "data/regression/29190/manifest.json",
+    "scope": "29190",
+    "purpose": "Массовое обновление",
+    "source": "Материалы пользователя 29190",
+    "reference": "data/regression/29190/README.md",
+    "sha256": "ac2ebbcb4f8db48197b07188f02ba83fd36b23708a30ac3ff0c22280e36d8720"
+  }
+]

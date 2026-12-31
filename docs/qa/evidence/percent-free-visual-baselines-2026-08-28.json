@@ -1,0 +1,33 @@
+{
+  "chartType": "100percent",
+  "userChartName": "100% гистограмма с накоплением",
+  "role": "FREE",
+  "status": "PASS",
+  "rules": ["BAR-A140", "BAR-A141", "BAR-A142"],
+  "test": "tests/r7-desktop/percent-visual-baseline.spec.ts",
+  "command": "npm run test:r7:percent:visual",
+  "result": "3/3 PASS",
+  "userOracles": [
+    "сравнение с просмотренными PNG-эталонами",
+    "одинаковые размеры canvas до сохранения и после полного перезапуска",
+    "видимые подписи находятся внутри изображения",
+    "видимые подписи не пересекаются",
+    "в PPTX сохраняется ровно один OLE типа 100percent"
+  ],
+  "baselines": {
+    "100percent-free-canonical-before-save.png": "E9BF8E1CD1DB4DEED7867BF1925A5D030CD5C579D7C179396762ED4146C6DC81",
+    "100percent-free-canonical-after-restart.png": "65AF49A95F67FDA39914A1722B9DA546140E349BD985C43EA44F11F25ED44184",
+    "100percent-free-data-boundaries-before-save.png": "B8AD70557220774982B1D10F1EBA70285518DBC4B90B14FE9CFDBAC8F6B11095",
+    "100percent-free-data-boundaries-after-restart.png": "45E23063007B8B0578F52A784118E7188E71790417F9E62955530E48E4352670",
+    "100percent-free-axes-legend-table-before-save.png": "5D26B054CB35550F5F3CB01EC9ECA6AF7DB7D62BF02B24F2E35F20D8AF455FB4",
+    "100percent-free-axes-legend-table-after-restart.png": "1660CEAE9E6072A70BB7FA0C9CB05E210C20FCD11F8F82B394C1A1CFF2FAC4B9"
+  },
+  "presentations": {
+    "artifacts/100percent-visual-canonical-1787902219685.pptx": "848E0559CDA6D7671D372BFE48203BE65E3A065D0383B5CDA86A39B56E1D2C06",
+    "artifacts/100percent-visual-data-boundaries-1787902273591.pptx": "AC9BD70BAD42B18988727C369DAEB5BFFBF59984FC234C1C7D60E1F620BD518C",
+    "artifacts/100percent-visual-axes-legend-table-1787902327918.pptx": "7B764C899097290C5DF3BA7FF077E072403410F483F6960C3E5B0C61106FE342"
+  },
+  "knownInfrastructureFinding": "Клик сохранения перенесён на следующий тик iframe, чтобы CDP получил ответ до закрытия WebView.",
+  "activationAttempted": false,
+  "processCleanup": "PASS"
+}

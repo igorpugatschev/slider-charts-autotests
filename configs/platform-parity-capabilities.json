@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-10-30",
+  "status": "DECLARED_CAPABILITIES",
+  "note": "Объявление capability адаптеров и привязки payload к host. Каждая реализация проверяется по факту: файл существует и экспортирует объявленный символ. Отсутствие реализации — named dependency, а не молчаливое исключение.",
+  "capabilities": [
+    {
+      "id": "r7-native-application",
+      "title": "Жизненный цикл нативного приложения Р-7: запуск, CDP-attach, сохранение, закрытие, диалог регистрации",
+      "scenarioModules": [
+        "src/r7/windows/r7-application.ts",
+        "src/r7/windows/r7-paths.ts",
+        "src/r7/windows/registration-notice.ts"
+      ],
+      "implementations": {
+        "windows": { "file": "src/r7/windows/r7-application.ts", "symbol": "R7Application", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "runtime qualification не привязана к текущему manifest/payload" } },
+        "macos": { "file": "src/r7/macos/windows-candidate-application.ts", "symbol": "R7Application", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "подтверждение Mac-писателя отсутствует" } }
+      },
+      "gaps": {
+        "linux": "жизненный цикл приложения на Linux не реализован: src/r7/linux/* умеет только запуск и обнаружение цели по SSH, без attach/save/close и без диалога регистрации"
+      }
+    },
+    {
+      "id": "r7-process-backend",
+      "title": "Запуск процесса приложения и владение им",
+      "scenarioModules": ["src/r7/windows/process-backend.ts"],
+      "implementations": {
+        "windows": { "file": "src/r7/windows/process-backend.ts", "symbol": "WindowsProcessBackend", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "runtime qualification не привязана к текущему manifest/payload" } },
+        "macos": { "file": "src/r7/macos/candidate-process-backend.ts", "symbol": "WindowsProcessBackend", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "подтверждение Mac-писателя отсутствует" } },
+        "linux": { "file": "src/r7/linux/process-backend.ts", "symbol": "LinuxProcessBackend", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "имеется только transport/process source; qualification полного adapter отсутствует" } }
+      }
+    },
+    {
+      "id": "r7-options-loader",
+      "title": "Загрузка опций прогона Р-7",
+      "scenarioModules": ["src/config/r7-options.ts"],
+      "implementations": {
+        "windows": { "file": "src/config/r7-options.ts", "symbol": "loadR7Options", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "runtime qualification не привязана к текущему manifest/payload" } },
+        "macos": { "file": "src/r7/macos/windows-candidate-application.ts", "symbol": "loadMacCandidateOptions", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "подтверждение Mac-писателя отсутствует" } }
+      },
+      "gaps": {
+        "linux": "опции прогона для Linux не объявлены"
+      }
+    },
+    {
+      "id": "slider-editor-driver",
+      "title": "Драйвер редактора диаграммы (CDP и DOM редактора)",
+      "scenarioModules": ["src/r7/slider/slider-diagram-driver.ts"],
+      "implementations": {
+        "windows": { "file": "src/r7/slider/slider-diagram-driver.ts", "symbol": "SliderDiagramDriver", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "runtime qualification не привязана к текущему manifest/payload" } },
+        "macos": { "file": "src/r7/macos/slider-diagram-driver.ts", "symbol": "SliderDiagramDriver", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "подтверждение Mac-писателя отсутствует" } }
+      }
+    },
+    {
+      "id": "r7-gui-fixtures",
+      "title": "GUI-фикстуры прогона Р-7",
+      "scenarioModules": ["src/fixtures/r7-fixtures.ts"],
+      "implementations": {
+        "windows": { "file": "src/fixtures/r7-fixtures.ts", "symbol": "r7Test", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "runtime qualification не привязана к текущему manifest/payload" } },
+        "macos": { "file": "src/fixtures/macos-gui-fixtures.ts", "symbol": "createMacGuiTest", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "подтверждение Mac-писателя отсутствует" } }
+      }
+    },
+    {
+      "id": "windows-shared-support",
+      "title": "Общие Windows-поддержки сценариев (shared-tests)",
+      "scenarioModules": [
+        "shared-tests/windows/r7-desktop/bar-license-expiry.support.ts",
+        "shared-tests/windows/r7-desktop/bar-opened-excel-workbook-link.support.ts",
+        "shared-tests/windows/r7-desktop/bar-rounded-percent-regression.support.ts",
+        "shared-tests/windows/r7-desktop/cf-four-host-release.support.ts",
+        "shared-tests/windows/r7-desktop/eyedropper-release.support.ts",
+        "shared-tests/windows/r7-desktop/migration-size-release.support.ts"
+      ],
+      "implementations": {
+        "windows": { "file": "shared-tests/windows/r7-desktop/bar-license-expiry.support.ts", "symbol": "", "runtimeEvidence": { "status": "NOT_QUALIFIED", "note": "runtime qualification всех shared-support callers не привязана к текущему manifest/payload" } }
+      },
+      "gaps": {
+        "macos": "общие Windows-поддержки не портированы: shared-tests/windows/** не имеет macOS-аналога и не remap-ится трансформом",
+        "linux": "общие Windows-поддержки не портированы: shared-tests/windows/** не имеет Linux-аналога"
+      }
+    }
+  ],
+  "platformBindings": {
+    "windows": {
+      "kind": "NATIVE",
+      "reason": "исходники сценариев нативны для Windows; отдельный трансформ не требуется"
+    },
+    "macos": {
+      "kind": "TRANSFORM",
+      "module": "src/r7/macos/windows-candidate-source.ts",
+      "symbol": "transformWindowsCandidate",
+      "adapter": "src/r7/macos/windows-candidate-application.ts",
+      "fixturesSource": "src/fixtures/r7-fixtures.ts",
+      "reason": "объявленный трансформ Windows→macOS переписывает импорты и вызовы; применяется к исходнику сценария"
+    },
+    "linux": {
+      "kind": "NONE",
+      "reason": "объявленного трансформа привязки Windows→Linux нет: src/r7/linux/* реализует только запуск и обнаружение цели по SSH"
+    }
+  },
+  "windowsApiMarkers": [
+    "path.win32",
+    "win32",
+    "SendKeys",
+    "SendInput",
+    "winreg",
+    "win32com",
+    "pywinauto",
+    "uiautomation",
+    "powershell",
+    "cmd.exe",
+    "cmd /c",
+    "APPDATA",
+    "LOCALAPPDATA",
+    "USERPROFILE",
+    "Program Files",
+    "desktopeditors.exe",
+    "editors.exe",
+    ".venv/Scripts/python.exe",
+    "reg.exe",
+    "explorer.exe",
+    "taskkill",
+    "Start-Process",
+    "New-Object -ComObject",
+    "WScript.Shell",
+    "wmic",
+    "HKCU",
+    "HKLM",
+    "fromCharCode(92)"
+  ],
+  "payloads": [
+    {
+      "kind": "r7-windows-installer",
+      "platform": "windows",
+      "hosts": ["r7-presentations", "r7-spreadsheets"],
+      "application": "Р-7 Офис (Windows)",
+      "identity": {
+        "status": "MECHANISM_ABSENT",
+        "note": "фреймворк не фиксирует идентичность установленной Windows-сборки; payload остаётся PAYLOAD_UNBOUND до фактического прогона"
+      },
+      "sourceBinding": {
+        "status": "UNBOUND",
+        "note": "точный установленный payload не привязан к source SHA"
+      }
+    },
+    {
+      "kind": "ms-office-windows",
+      "platform": "windows",
+      "hosts": ["excel", "powerpoint"],
+      "application": "Microsoft Office (Windows)",
+      "identity": {
+        "status": "MECHANISM_ABSENT",
+        "note": "идентичность установленного MS Office не фиксируется; automation выполняется через COM/powershell"
+      },
+      "sourceBinding": {
+        "status": "UNBOUND",
+        "note": "точный установленный payload не привязан к source SHA"
+      }
+    },
+    {
+      "kind": "r7-macos-pkg",
+      "platform": "macos",
+      "hosts": ["r7-presentations"],
+      "application": "Р-7 Презентации (macOS)",
+      "identity": {
+        "status": "MECHANISM_DECLARED",
+        "module": "src/r7/macos/payload-identity.ts",
+        "symbol": "verifyMacPayload",
+        "note": "механизм сверки payload объявлен, но требует установленного payload и reference-файла; до прогона payload не подтверждён"
+      },
+      "sourceBinding": {
+        "status": "UNBOUND",
+        "note": "наличие verifier не заменяет результат сверки payload и source"
+      }
+    },
+    {
+      "kind": "ms-office-macos",
+      "platform": "macos",
+      "hosts": ["excel", "powerpoint"],
+      "application": "Microsoft Office (macOS)",
+      "identity": {
+        "status": "MECHANISM_ABSENT",
+        "note": "native automation MS Office на macOS не квалифицирована; подтверждение остаётся за Mac-писателем"
+      },
+      "sourceBinding": {
+        "status": "UNBOUND",
+        "note": "точный установленный payload не привязан к source SHA"
+      }
+    },
+    {
+      "kind": "r7-linux-deb",
+      "platform": "linux",
+      "hosts": ["r7-presentations"],
+      "application": "Р-7 Презентации (deb)",
+      "identity": {
+        "status": "MECHANISM_ABSENT",
+        "note": "идентичность установленного Linux-payload не фиксируется; payload остаётся PAYLOAD_UNBOUND"
+      },
+      "sourceBinding": {
+        "status": "UNBOUND",
+        "note": "точный установленный payload не привязан к source SHA"
+      }
+    },
+    {
+      "kind": "r7-linux-rpm-alt",
+      "platform": "linux",
+      "hosts": ["r7-presentations"],
+      "application": "Р-7 Презентации (rpm, ALT 11 p11)",
+      "identity": {
+        "status": "MECHANISM_ABSENT",
+        "note": "идентичность установленного Linux-payload не фиксируется; payload остаётся PAYLOAD_UNBOUND"
+      },
+      "sourceBinding": {
+        "status": "UNBOUND",
+        "note": "точный установленный payload не привязан к source SHA"
+      }
+    },
+    {
+      "kind": "r7-linux-rpm-redos",
+      "platform": "linux",
+      "hosts": ["r7-presentations"],
+      "application": "Р-7 Презентации (rpm, РЕД ОС 8)",
+      "identity": {
+        "status": "MECHANISM_ABSENT",
+        "note": "идентичность установленного Linux-payload не фиксируется; payload остаётся PAYLOAD_UNBOUND"
+      },
+      "sourceBinding": {
+        "status": "UNBOUND",
+        "note": "точный установленный payload не привязан к source SHA"
+      }
+    }
+  ]
+}

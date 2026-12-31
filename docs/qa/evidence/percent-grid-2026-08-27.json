@@ -1,0 +1,31 @@
+{
+  "дата": "2026-08-27",
+  "диаграмма": "100% гистограмма с накоплением",
+  "правило": "BAR-A073",
+  "результат": "PASS",
+  "проверено": [
+    "сетка категорий выключена, сетка значений включена",
+    "сетка категорий включена, сетка значений выключена",
+    "разные отпечатки реально отрисованного canvas",
+    "неизменность данных компактного листа",
+    "восстановление состояния и изображения после полного перезапуска Р-7"
+  ],
+  "runtime_manifest": {
+    "path": "artifacts/100percent-grid-1787817014267.json",
+    "sha256": "BEC9EF65D71B5DDC19AA3CE5B0024BA35691A79C13FB37F26D0BFA6EF00C8455"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-grid-1787817014267.pptx",
+    "sha256": "4A221AA838438570963248650033D939623A9B967F2992428396F03906D72A1F"
+  },
+  "oracle": "Два направления сетки переключаются независимо, дают разные наблюдаемые изображения и не меняют исходные данные; выбранная комбинация восстанавливается после нового запуска Р-7.",
+  "source_research": {
+    "socraticode": "TOOL_UNAVAILABLE",
+    "fallback_reason": "MCP transport текущего сеанса закрыт",
+    "evidence": [
+      "slider-charts-core/src/menus/scale/scaleMenu.ts:toggleScaleGridDisplay",
+      "slider-charts-core/src/controllers/chart/base/chartJSChartControllerBase.ts:editScale"
+    ]
+  },
+  "дефекты": []
+}

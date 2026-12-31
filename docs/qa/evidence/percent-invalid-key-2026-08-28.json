@@ -1,0 +1,13 @@
+{
+  "rule": "BAR-A136",
+  "chartType": "100percent",
+  "verdict": "PASS",
+  "scenario": "FREE → отклонение невалидного ключа → FREE → новый процесс Р-7 → FREE",
+  "keyPoolAccessed": false,
+  "processRestarts": 1,
+  "runtimeManifest": "artifacts/100percent-license-invalid-key-1787908788431.json",
+  "runtimeManifestSha256": "E9D43BA8271CC260EFEDC7A3C5E5B2C512E5CC0969FDED37330AFB4B8AE16EFE",
+  "presentation": "artifacts/100percent-license-invalid-key-1787908788431.pptx",
+  "presentationSha256": "4D6063B6CD1CD9E61D2895D54D48CB5734D39917D803F37CE86F57A767A96553",
+  "criteria": ["decision", "runtime", "negative", "persistence", "restart", "role"]
+}

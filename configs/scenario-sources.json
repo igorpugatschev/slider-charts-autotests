@@ -1,0 +1,152 @@
+[
+  {
+    "ids": ["AXIS-DATE"],
+    "variants": ["dd.MM.yyyy", "clear", "yyyy"],
+    "sources": ["docs/qa/date-axis-format-regression-2026-09-22.md", "docs/qa/xlsx-date-axis-design.md"],
+    "dataIds": ["common-xlsx-bar-date-axis-xlsx"]
+  },
+  {
+    "ids": ["XLSX-BOUNDARY"],
+    "variants": ["accounting", "fraction", "parentheses", "text-section", "mixed-precision"],
+    "sources": ["docs/qa/number-format-boundaries-2026-09-22.md", "docs/qa/xlsx-format-oracle.md"],
+    "dataIds": ["common-xlsx-bar-number-format-boundaries-xlsx"]
+  },
+  {
+    "ids": ["29182-R7"],
+    "variants": ["seven-bars-ole"],
+    "sources": ["docs/qa/29182-r7-1212-smoke.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["29182-R7"],
+    "variants": ["corpus-open"],
+    "sources": ["docs/qa/29182-r7-1212-smoke.md", "docs/qa/29182-r7-98782.md", "docs/qa/29182-mac-1212.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["29182-OFFICE"],
+    "variants": ["early-save", "cancel-retry"],
+    "sources": ["docs/qa/29182-ms-macos-2026-12-16.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["29182-LINK"],
+    "variants": ["empty", "text-change"],
+    "sources": ["docs/qa/29182-macos-links-2026-12-15.md", "docs/qa/xlsx-refresh-expectations.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["EXCEL-R7"],
+    "variants": ["clipboard"],
+    "sources": ["docs/qa/microsoft-excel-copy-paste.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["EXCEL-R7"],
+    "variants": ["opened-workbook"],
+    "sources": ["docs/qa/opened-microsoft-excel-workbook.md"],
+    "dataIds": ["common-xlsx-bar-number-format-matrix-xlsx"]
+  },
+  {
+    "ids": ["XLSX-RETEST"],
+    "variants": ["arithmetic", "ru-sum", "unknown"],
+    "sources": ["docs/qa/xlsx-focused-retest-2026-08-24.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["L-29052-01", "L-29052-02", "L-29052-03", "L-29052-04"],
+    "sources": ["docs/qa/28670-29052-design.md", "docs/qa/mac-98998.md", "docs/qa/28670-29052-windows-final.md", "docs/qa/29052-windows-2026-12-21.md", "docs/bugs/28670-29052-mac-98876.md", "docs/qa/28670-29052-mac-98876-stage2.md", "docs/qa/28670-29052-windows-stage2.md", "docs/qa/28670-29052-windows-stage3.md"],
+    "dataIds": ["pivot-tables-excel-05-lines-control-xlsx"]
+  },
+  {
+    "ids": ["P-28670-01", "P-28670-02", "P-28670-04", "P-28670-05", "P-28670-06", "P-28670-07", "X-28670-29052-01"],
+    "sources": ["docs/qa/28670-29052-design.md", "docs/qa/28670-29052-mac-98876.md", "docs/qa/28670-29052-windows-final.md"],
+    "dataIds": ["pivot-tables-excel-03-measures-on-rows-xlsx", "pivot-tables-excel-04-second-1-xlsx", "pivot-tables-excel-04-second-2-xlsx"]
+  },
+  {
+    "ids": ["P-28670-03"],
+    "variants": ["open", "closed", "closed-dense", "missing-restore"],
+    "sources": ["docs/qa/28670-29052-design.md", "docs/bugs/28670-mac-closed-pivot.md", "docs/qa/28670-windows-98994.md"],
+    "dataIds": ["regression-28670-closed-pivot-json", "pivot-tables-excel-03-update-xlsx", "pivot-tables-excel-03-missing-xlsx"]
+  },
+  {
+    "ids": ["P-28670-08"],
+    "variants": ["ids", "dates-1904", "percent-import", "percent-refresh"],
+    "sources": ["docs/qa/28670-29052-design.md", "docs/qa/mac-98998.md", "docs/qa/28670-windows-98994.md", "docs/bugs/28670-windows-percent.md"],
+    "dataIds": ["pivot-tables-excel-03-ids-xlsx", "pivot-tables-excel-03-dates-xlsx", "pivot-tables-excel-03-percent-xlsx"]
+  },
+  {
+    "ids": ["FB-21196-01", "FB-21196-02", "LL-08"],
+    "variants": ["text", "formulas", "external", "images"],
+    "sources": ["docs/qa/28670-21196.md", "docs/qa/link-load.md", "docs/qa/mac-98998.md", "docs/qa/28670-windows-98994.md"],
+    "dataIds": ["load-dense-py", "load-series-json", "load-media-py", "load-profiles-py", "load-profiles-json"]
+  },
+  {
+    "ids": ["FB-21196-03"],
+    "variants": ["current", "open", "closed", "pivot"],
+    "sources": ["docs/qa/28670-21196.md", "docs/qa/28670-windows-98994.md", "docs/qa/mac-98998.md"],
+    "dataIds": ["load-dense-py", "load-lines-xlsx"]
+  },
+  {
+    "ids": ["FB-21196-04"],
+    "variants": ["offline-restore", "15", "53", "53-reopen"],
+    "sources": ["docs/qa/28670-21196.md", "docs/bugs/28670-windows-bulk-links.md", "docs/qa/mac-98998.md"],
+    "dataIds": ["load-dense-py", "regression-28670-bulk-links-json"]
+  },
+  {
+    "ids": ["LL-01", "LL-02", "LL-03", "LL-04", "LL-05", "LL-06", "LL-07", "LL-09"],
+    "sources": ["docs/qa/link-load.md", "docs/qa/link-load-mac-98876.md"],
+    "dataIds": ["load-lines-xlsx", "load-media-py"]
+  },
+  {
+    "ids": ["BR-01", "BR-02", "BR-03", "BR-04", "BR-05", "BR-06", "BR-07", "BR-08"],
+    "sources": ["data/regression/29190/README.md"],
+    "dataIds": ["regression-29190-manifest-json"]
+  },
+  {
+    "ids": ["CF-29168-01", "R7-CF-01", "R7-CF-02"],
+    "sources": ["docs/qa/29168-graphrag-macos.md", "docs/qa/29168-r7.md", "docs/bugs/29168-cf.md", "docs/qa/29168-cf.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["LINK-EMPTY-STATUS"],
+    "variants": ["bar", "groupedBar"],
+    "sources": ["docs/qa/29182-r7-reg17.md", "docs/qa/excel-link-status-2026-12-14.md", "docs/bugs/excel-empty-cell-link-status.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["29182-size"],
+    "variants": ["normal-max-normal"],
+    "sources": ["docs/qa/29182-r7-reg17.md", "docs/bugs/29182-r7-size.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["29182-conversion"],
+    "variants": ["local-theme", "imported-theme"],
+    "sources": ["docs/qa/29182-r7-reg17.md", "docs/bugs/29182-r7-conversion-98782.md", "docs/qa/29182-x64-2026-12-16.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["29296"],
+    "variants": ["escape", "replace-file", "group-decline", "offline-skip", "restore-all"],
+    "sources": ["docs/qa/29182-links-delta-2026-12-16.md", "docs/bugs/WIN-29182-PICKER.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["29406"],
+    "variants": ["switch", "stay", "switch-repeat", "missing-source", "close-source", "close-progress", "excel-repeat", "excel-switch"],
+    "sources": ["docs/qa/29406-scenarios.md", "docs/qa/29182-links-delta-2026-12-16.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["29182-scale-midpoint"],
+    "variants": ["R2", "T2"],
+    "sources": ["docs/bugs/29182-scale-midpoint.md", "docs/bugs/29182-excel-mac-local-cf.md", "docs/qa/29182-macos-final-2026-12-16.md", "docs/qa/29182-links-delta-2026-12-16.md"],
+    "dataIds": []
+  },
+  {
+    "ids": ["DIAG-EXP-001", "DIAG-EXP-002", "DIAG-EXP-003", "DIAG-EXP-004", "DIAG-EXP-005"],
+    "sources": ["docs/qa/diagrams-product-qa.md"],
+    "dataIds": []
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "command": "npm run test:r7:grouped-bar:creation",
+  "result": "PASS",
+  "rules": {
+    "BAR-A001": {
+      "result": "PASS",
+      "inputClasses": ["вверх", "вниз", "влево", "вправо"],
+      "userOracle": "Вверх и вниз создают вертикальные столбцы; влево и вправо — горизонтальные. Выбранное направление сохраняется после нового запуска Р-7."
+    },
+    "BAR-A002": {
+      "result": "PASS",
+      "inputClasses": {
+        "скругление": [false, true],
+        "градиент": [false, true],
+        "оси": [false, true],
+        "фиксацияТемы": [false, true]
+      },
+      "userOracle": "Параметры окна создания применяются к диаграмме и восстанавливаются после сохранения и нового запуска Р-7."
+    },
+    "BAR-A003": {
+      "result": "PASS",
+      "transition": "выбор типа и параметров → отмена",
+      "userOracle": "Окно закрывается, а на отдельном пятом слайде не появляется OLE-объект диаграммы."
+    },
+    "BAR-A004": {
+      "result": "PASS",
+      "transition": "изменение параметров → отмена → закрытие Р-7 → новый запуск → повторное открытие окна создания",
+      "userOracle": "Повторно открытое окно показывает последние выбранные параметры; отмена не создаёт диаграмму, но не сбрасывает пользовательский выбор."
+    }
+  },
+  "runtimeManifest": "artifacts/groupedBar-creation-1788158653789.json",
+  "presentation": "artifacts/groupedBar-creation-1788158653789.pptx",
+  "presentationSha256": "9EC8B0223643A1FD175893ED1E1DBF9F109ACAFDB4CBEEB107F6D8F8A42D316D",
+  "processCleanup": "PASS"
+}

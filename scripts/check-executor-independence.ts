@@ -1,0 +1,10 @@
+import {readFile} from 'node:fs/promises';
+import fg from 'fast-glob';
+import {executorDependencies} from '../src/config/executor-independence.js';
+const files=await fg(['src/**/*.{ts,js,mjs}','scripts/**/*.{ts,js,mjs}'],{onlyFiles:true});
+const violations=[];
+for(let i=0;i<files.length;i+=8)for(const result of await Promise.all(files.slice(i,i+8).map(async file=>({file,findings:executorDependencies(file,await readFile(file,'utf8'))}))))for(const finding of result.findings)violations.push({file:result.file,...finding});
+const pkg=JSON.parse(await readFile('package.json','utf8')) as {dependencies?:Record<string,string>;devDependencies?:Record<string,string>;scripts?:Record<string,string>};
+for(const name of Object.keys({...pkg.dependencies,...pkg.devDependencies}))if(/^(?:@oai\/|@openai\/codex|@opencode-ai\/)/.test(name))violations.push({file:'package.json',line:0,reason:'AGENT_PACKAGE:'+name});
+for(const [name,command] of Object.entries(pkg.scripts??{}))if(/(?:^|[;&|]\s*)(?:codex|opencode)(?:\s|$)/.test(command))violations.push({file:'package.json',line:0,reason:'AGENT_SCRIPT:'+name});
+process.stdout.write(JSON.stringify({status:violations.length?'FAIL':'PASS',checked:files.length,violations},null,2)+'\n');process.exitCode=violations.length?1:0;

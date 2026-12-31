@@ -1,0 +1,39 @@
+{
+  "ruleId": "BAR-A104",
+  "chartType": "100percent",
+  "status": "PASS",
+  "passedCriteria": [
+    "decision",
+    "runtime",
+    "negative",
+    "persistence",
+    "restart"
+  ],
+  "fallbackReason": "SEARCH_TIMEOUT_AFTER_RESTART",
+  "sourceEvidence": [
+    {
+      "path": "src/controllers/dataLinks/chartDataLinksController.ts",
+      "symbol": "ChartDataLinksController.updateStatus"
+    },
+    {
+      "path": "src/utils/chartDataUtils.ts",
+      "symbol": "getMainDataLinkStatus"
+    },
+    {
+      "path": "src/utils/chartDataUtils.ts",
+      "symbol": "updateChartDataFromLink"
+    }
+  ],
+  "runtimeEvidence": {
+    "manifest": "artifacts/100percent-xlsx-number-formats-1787826283793.json",
+    "manifestSha256": "5921FFF90826A44F47A06376E9045F11587AD4E6B1E21162A384F619DF19C208",
+    "presentation": "artifacts/100percent-xlsx-number-formats-1787826283793.pptx",
+    "presentationSha256": "D51D2C9A6827AB6A9262D5571C380B05B643C213C84210BC3E7F48F3033EC17A"
+  },
+  "verifiedTransitions": [
+    "valid -> missing-sheet -> valid",
+    "valid -> corrupted-file -> valid",
+    "valid -> missing-file -> process-restart -> restore-file -> valid"
+  ],
+  "excludedNeighborDefect": "BUG-R7-BAR-007 относится к пустому диапазону BAR-A111"
+}

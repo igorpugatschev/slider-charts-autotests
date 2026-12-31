@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "rules": {
+    "BAR-A056": {
+      "result": "PASS",
+      "userOracle": "При неизменных данных видимая ширина столбцов при значении 0,8 более чем в полтора раза превышает ширину при 0,3; значение и геометрия восстанавливаются после нового запуска Р-7."
+    },
+    "BAR-A062": {
+      "result": "EXPECTED_FAILURE",
+      "bug": "BUG-R7-BAR-028",
+      "userOracle": "Выбранные точность, разделитель, знак отрицательного значения и постфикс должны образовать видимый текст подписи.",
+      "actualResult": "Вместо 1.234,50 ед. и -1.234,50 ед. отображаются 1.235 и -1.235 до и после нового запуска Р-7."
+    },
+    "BAR-A063": {
+      "result": "PASS",
+      "userOracle": "Ручное перемещение изменяет положение выбранной подписи, сброс возвращает вычисленную геометрию с допуском один пиксель; данные не меняются, состояние устойчиво после нового запуска."
+    }
+  },
+  "socraticode": {
+    "health": "PASS",
+    "indexes": ["slider-charts-core: green", "charts-autotests: green"],
+    "symbols": [
+      "GroupedBarChartDataService",
+      "LabelFormatService",
+      "LabelsSettingsControllerBase"
+    ],
+    "impact": "GroupedBarChartDataService используется groupedBarChartController и compositeGroupedChartController"
+  },
+  "artifacts": {
+    "widthManifest": "artifacts/groupedBar-column-style-reuse-1788164934903.json",
+    "widthPresentation": "artifacts/groupedBar-column-style-reuse-1788164934903.pptx",
+    "widthPresentationSha256": "52204943B90B242E16D5073D2C745EBAF6808615103CB16376D532369901A1D4",
+    "compositionManifest": "artifacts/groupedBar-label-composition-1788166181403.json",
+    "compositionPresentation": "artifacts/groupedBar-label-composition-1788166181403.pptx",
+    "compositionPresentationSha256": "93DD1A30BA97ECBB27FFE0CE176D6D34AA18142F030AB19C0DA738FBD1A1168C",
+    "layoutManifest": "artifacts/groupedBar-label-layout-1788166323481.json",
+    "layoutPresentation": "artifacts/groupedBar-label-layout-1788166323481.pptx",
+    "layoutPresentationSha256": "C317997376FF2F010F8691442F1F2C1B081204172418F7E461AD01F9E15D1147"
+  },
+  "processCleanup": "PASS"
+}

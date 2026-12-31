@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "research": {
+    "sourcePath": "локальный XLSX или открытая книга -> XLSXController/SpreadsheetLinkController -> диапазон и форматы -> getDataHash -> groupedBar spreadsheet adapter -> dataLinks -> save -> reopen",
+    "sourceEvidence": [
+      "src/controllers/dataLinks/XLSXController.ts#XLSXController",
+      "src/controllers/dataLinks/SpreadsheetLinkController.ts#getOpenedFileLink",
+      "src/services/spreadsheetLinkService.ts",
+      "src/utils/chartDataUtils.ts#getDataHash",
+      "src/controllers/dataLinks/chartDataLinksController.ts#ChartDataLinksController",
+      "src/charts/chartjs/bar/groupedBarChartDataService.ts#GroupedBarChartDataService"
+    ],
+    "methodologyCards": [
+      "K-MOHAN-DATA-END-TO-END",
+      "K-TANG-ASYNC-CONVERGENCE",
+      "K-KANER-ERROR-RECOVERY",
+      "K-TANG-TEST-DATA-ISOLATION",
+      "K-KULIKOV-STATE-SEQUENCE",
+      "K-KANER-ORACLE-INDEPENDENT"
+    ],
+    "socratiCode": {
+      "coreIndex": "green, 3176 фрагментов, наблюдатель активен",
+      "autotestsIndex": "green, 1803 фрагмента до текущей волны, наблюдатель активен",
+      "contextArtifacts": "NOT_APPLICABLE: в charts-autotests не настроены отдельные context artifacts"
+    }
+  },
+  "rules": {
+    "BAR-A100": {
+      "result": "PASS",
+      "userOracle": "Выбранные файл, лист и диапазон создают одну обновляемую связь; значения, отображение и форматы тех же ячеек сохраняются после нового запуска Р-7."
+    },
+    "BAR-A101": {
+      "result": "PASS",
+      "inputClasses": [
+        "книга Excel не открыта",
+        "книга Excel открыта и диапазон выбран"
+      ],
+      "userOracle": "Без открытой книги запрос завершается без создания связи и изменения данных; с открытой книгой выбранный диапазон импортируется через отдельный Office-канал и сохраняется."
+    },
+    "BAR-A102": {
+      "result": "PASS",
+      "observedHashes": {
+        "initial": "82c4644c78d7abc5dc4776e4ac5f956157eb96498239d493cdbfe668c667d0a7",
+        "valueChanged": "cef6a7a21f6b9c32bed090a1f3fbfb5057d62d5faa904180769ed806fe9cc886",
+        "formatChanged": "6fd4ad556f2041963aa4682acf6c18e429ead2c754e556bb25def8b942505f9d"
+      },
+      "userOracle": "Изменение значения и изменение только отображаемого числового формата дают отличающиеся контрольные суммы; последнее валидное состояние восстанавливается после нового запуска.",
+      "neighborExpectedFailure": "Широкий сценарий дополнительно воспроизводит BUG-R7-BAR-007 для пустого диапазона (BAR-A111); это не меняет результат BAR-A102."
+    }
+  },
+  "artifacts": {
+    "localLinkManifest": "artifacts/groupedBar-xlsx-local-link-1788171177236.json",
+    "localLinkPresentation": "artifacts/groupedBar-xlsx-local-link-1788171177236.pptx",
+    "localLinkPresentationSha256": "8C3A1D53C10873A5B9B43FB4EDA339B95DC4F0E8E2E40994F1303B37006FDE26",
+    "openedWorkbookManifest": "artifacts/groupedBar-opened-excel-workbook-1788171070850.json",
+    "openedWorkbookPresentation": "artifacts/groupedBar-opened-excel-workbook-1788171070850.pptx",
+    "openedWorkbookPresentationSha256": "E0CE77806B3717D21137BCA98EDC3070FA66B0746E865274EF443CFC2A4D979F",
+    "noOpenedWorkbookManifest": "artifacts/groupedBar-opened-excel-workbook-negative-1788171048067.json",
+    "noOpenedWorkbookPresentation": "artifacts/groupedBar-opened-excel-workbook-negative-1788171048067.pptx",
+    "noOpenedWorkbookPresentationSha256": "CFFF78B45FB792240669E58C1AB26036BCE021BB06D0B5F0693C434F7C0E3DFC",
+    "hashUpdateManifest": "artifacts/groupedBar-xlsx-number-formats-1788171118315.json",
+    "hashUpdatePresentation": "artifacts/groupedBar-xlsx-number-formats-1788171118315.pptx",
+    "hashUpdatePresentationSha256": "B7A1AF436EC46F7E4486C8DBE510777F5A75304139775311E558C8DA66B1F16D"
+  },
+  "processCleanup": "PASS"
+}

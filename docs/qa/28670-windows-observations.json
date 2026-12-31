@@ -1,0 +1,252 @@
+{
+  "platform": "Windows",
+  "date": "2026-12-21",
+  "builds": {
+    "98872": "Office 16.0.20625.20254 / Slider Diagram 12.1.0",
+    "98874": "Р‑7 2026.3.1.3906 / Slider Diagram 12.1.2"
+  },
+  "cases": ["P-28670-02", "P-28670-03", "P-28670-05", "X-28670-29052-01"],
+  "note": "Выборка наблюдений второго этапа. Отсутствующее поле означает, что шаг в данном опыте не проверяли.",
+  "runs": [
+    {
+      "host": "Excel",
+      "pkg": 98872,
+      "type": "bar",
+      "name": "Excel-bar-pivot-1797843628507.json",
+      "source": "Excel",
+      "link": ["ValuesColumns", "C4:I13", "pivot"],
+      "paths": [
+        ["East", "A"],
+        ["East", "B"],
+        ["West", "C"],
+        ["West", "D"]
+      ],
+      "values": [
+        [10, 20, 50, 60],
+        [1, 2, 5, 6],
+        [30, 40, 70, 80],
+        [3, 4, 7, 8]
+      ],
+      "twice": [
+        [10, 20, 50, 60],
+        [1, 2, 5, 6],
+        [30, 40, 70, 80],
+        [3, 4, 7, 8]
+      ],
+      "update": [10, 17, 17, 10],
+      "east": {
+        "values": [
+          [10, 20],
+          [1, 2],
+          [30, 40],
+          [3, 4]
+        ],
+        "ids": [
+          ["B", "D"],
+          ["B"],
+          ["B"]
+        ],
+        "bottomPx": [100.10046487603302, 100.10046487603302]
+      }
+    },
+    {
+      "host": "Excel",
+      "pkg": 98872,
+      "type": "bar",
+      "name": "Excel-bar-pivot-1797843701834.json",
+      "source": "Excel",
+      "link": ["ValuesRows", "C4:F25", "pivot"],
+      "paths": [
+        ["East", "A", "Total Sales"],
+        ["East", "A", "Total Units"],
+        ["East", "B", "Total Sales"],
+        ["East", "B", "Total Units"],
+        ["West", "C", "Total Sales"],
+        ["West", "C", "Total Units"],
+        ["West", "D", "Total Sales"],
+        ["West", "D", "Total Units"]
+      ],
+      "values": [
+        [10, 1, 20, 2, 50, 5, 60, 6],
+        [30, 3, 40, 4, 70, 7, 80, 8]
+      ],
+      "twice": [
+        [10, 1, 20, 2, 50, 5, 60, 6],
+        [30, 3, 40, 4, 70, 7, 80, 8]
+      ],
+      "update": [10, 17, 17, 10]
+    },
+    {
+      "host": "PowerPoint",
+      "pkg": 98872,
+      "type": "bar",
+      "name": "PowerPoint-bar-pivot-1797843732657.json",
+      "source": "Excel",
+      "link": ["ValuesRows", "C4:F25", "pivot"],
+      "paths": [
+        ["East", "A", "Total Sales"],
+        ["East", "A", "Total Units"],
+        ["East", "B", "Total Sales"],
+        ["East", "B", "Total Units"],
+        ["West", "C", "Total Sales"],
+        ["West", "C", "Total Units"],
+        ["West", "D", "Total Sales"],
+        ["West", "D", "Total Units"]
+      ],
+      "values": [
+        [10, 1, 20, 2, 50, 5, 60, 6],
+        [30, 3, 40, 4, 70, 7, 80, 8]
+      ],
+      "twice": [
+        [10, 1, 20, 2, 50, 5, 60, 6],
+        [30, 3, 40, 4, 70, 7, 80, 8]
+      ],
+      "update": [10, 17, 17, 10]
+    },
+    {
+      "host": "PowerPoint",
+      "pkg": 98872,
+      "type": "bar",
+      "name": "PowerPoint-bar-pivot-1797843968741.json",
+      "source": "Excel",
+      "link": ["ValuesColumns", "C4:I13", "pivot"],
+      "paths": [
+        ["East", "A"],
+        ["East", "B"],
+        ["West", "C"],
+        ["West", "D"]
+      ],
+      "values": [
+        [10, 20, 50, 60],
+        [1, 2, 5, 6],
+        [30, 40, 70, 80],
+        [3, 4, 7, 8]
+      ],
+      "twice": [
+        [10, 20, 50, 60],
+        [1, 2, 5, 6],
+        [30, 40, 70, 80],
+        [3, 4, 7, 8]
+      ],
+      "update": [10, 17, 17, 10],
+      "east": {
+        "values": [
+          [10, 20],
+          [1, 2],
+          [30, 40],
+          [3, 4]
+        ],
+        "ids": [
+          ["B", "D"],
+          ["B"],
+          ["B"]
+        ],
+        "bottomPx": [100.10046487603302, 100.10046487603302]
+      }
+    },
+    {
+      "host": "Р‑7 Таблицы",
+      "pkg": 98874,
+      "type": "bar",
+      "name": "sheet-bar-pivot-1797844095069.json",
+      "source": "Р‑7 Таблицы",
+      "link": ["ValuesColumns", "A3:G12", "pivot"],
+      "paths": [
+        ["East", "A"],
+        ["East", "B"],
+        ["West", "C"],
+        ["West", "D"]
+      ],
+      "values": [
+        [10, 20, 50, 60],
+        [1, 2, 5, 6],
+        [30, 40, 70, 80],
+        [3, 4, 7, 8]
+      ],
+      "twice": [
+        [10, 20, 50, 60],
+        [1, 2, 5, 6],
+        [30, 40, 70, 80],
+        [3, 4, 7, 8]
+      ]
+    },
+    {
+      "host": "Р‑7 Таблицы",
+      "pkg": 98874,
+      "type": "bar",
+      "name": "sheet-bar-pivot-1797844163143.json",
+      "source": "Р‑7 Таблицы",
+      "link": ["ValuesRows", "A3:D24", "pivot"],
+      "paths": [
+        ["East", "A", "Сумма из Sales"],
+        ["East", "A", "Сумма из Units"],
+        ["East", "B", "Сумма из Sales"],
+        ["East", "B", "Сумма из Units"],
+        ["West", "C", "Сумма из Sales"],
+        ["West", "C", "Сумма из Units"],
+        ["West", "D", "Сумма из Sales"],
+        ["West", "D", "Сумма из Units"]
+      ],
+      "values": [
+        [10, 1, 20, 2, 50, 5, 60, 6],
+        [30, 3, 40, 4, 70, 7, 80, 8]
+      ],
+      "twice": [
+        [10, 1, 20, 2, 50, 5, 60, 6],
+        [30, 3, 40, 4, 70, 7, 80, 8]
+      ]
+    },
+    {
+      "host": "Р‑7 Презентации",
+      "pkg": 98874,
+      "type": "bar",
+      "name": "slides-bar-pivot-1797844012476.json",
+      "source": "Р‑7 Таблицы",
+      "link": ["ValuesColumns", "A3:G12", "pivot"],
+      "paths": [
+        ["East", "A"],
+        ["East", "B"],
+        ["West", "C"],
+        ["West", "D"]
+      ],
+      "values": [
+        [10, 20, 50, 60],
+        [1, 2, 5, 6],
+        [30, 40, 70, 80],
+        [3, 4, 7, 8]
+      ],
+      "twice": [
+        [10, 20, 50, 60],
+        [1, 2, 5, 6],
+        [30, 40, 70, 80],
+        [3, 4, 7, 8]
+      ]
+    },
+    {
+      "host": "Р‑7 Презентации",
+      "pkg": 98874,
+      "type": "bar",
+      "name": "slides-bar-pivot-1797844241143.json",
+      "source": "Р‑7 Таблицы",
+      "link": ["ValuesRows", "A3:D24", "pivot"],
+      "paths": [
+        ["East", "A", "Сумма из Sales"],
+        ["East", "A", "Сумма из Units"],
+        ["East", "B", "Сумма из Sales"],
+        ["East", "B", "Сумма из Units"],
+        ["West", "C", "Сумма из Sales"],
+        ["West", "C", "Сумма из Units"],
+        ["West", "D", "Сумма из Sales"],
+        ["West", "D", "Сумма из Units"]
+      ],
+      "values": [
+        [10, 1, 20, 2, 50, 5, 60, 6],
+        [30, 3, 40, 4, 70, 7, 80, 8]
+      ],
+      "twice": [
+        [10, 1, 20, 2, 50, 5, 60, 6],
+        [30, 3, 40, 4, 70, 7, 80, 8]
+      ]
+    }
+  ]
+}

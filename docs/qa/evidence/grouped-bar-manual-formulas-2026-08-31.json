@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "research": {
+    "sourcePath": "ввод ячейки -> ChartSpreadsheetController -> адаптер данных -> отображение компактного листа и строки формул -> сохранение -> повторное открытие",
+    "sourceEvidence": [
+      "src/controllers/spreadsheet/chartSpreadsheetController.ts#ChartSpreadsheetController",
+      "src/utils/spreadsheetUtils.ts#getCellValueWithFormat",
+      "src/chartsData/adapters/chartJSChartSpreadsheetAdapterBase.ts"
+    ],
+    "methodologyCards": [
+      "K-KULIKOV-STATE-SEQUENCE",
+      "K-KANER-ORACLE-INDEPENDENT",
+      "K-TANG-E2E-USER-RESULT"
+    ],
+    "socratiCode": {
+      "coreIndex": "green, 3176 фрагментов, наблюдатель активен",
+      "autotestsIndex": "green, 1821 фрагмент, наблюдатель активен",
+      "contextArtifacts": "NOT_APPLICABLE: для charts-autotests не настроены отдельные артефакты контекста"
+    }
+  },
+  "rules": {
+    "BAR-A107": {
+      "result": "EXPECTED_FAILURE",
+      "passedCriteria": ["decision"],
+      "failedCriteria": ["runtime", "persistence"],
+      "bug": "BUG-R7-BAR-024",
+      "actual": "Формула вычисляется и сохраняется в строке формул, но видимая ячейка до и после повторного открытия показывает прежнее число."
+    },
+    "BAR-A109": {
+      "result": "PASS",
+      "criteria": ["decision", "runtime", "negative", "persistence"],
+      "actual": "Неподдерживаемая импортированная =ACOT(1) во всех фазах показана вычисленным числом без знака = в строке формул."
+    },
+    "BAR-A110": {
+      "result": "PASS",
+      "criteria": ["decision", "runtime", "negative"],
+      "actual": "Ручная неизвестная =НЕСУЩЕСТВУЕТ(1) до сохранения показывает #NAME? и исходное выражение в строке формул."
+    },
+    "BAR-A112": {
+      "result": "EXPECTED_FAILURE",
+      "failedCriteria": ["decision", "runtime"],
+      "bug": "BUG-R7-BAR-014",
+      "actual": "При вводе русской СУММ видимый элемент с именем функции, описанием и аргументами отсутствует."
+    },
+    "BAR-A113": {
+      "result": "EXPECTED_FAILURE",
+      "passedCriteria": ["negative"],
+      "failedCriteria": ["persistence", "restart"],
+      "bug": "BUG-R7-BAR-015",
+      "actual": "После повторного открытия и полного перезапуска исходное выражение неизвестной формулы заменяется результатом #NAME?."
+    }
+  },
+  "artifacts": {
+    "manualFormulaManifest": "artifacts/groupedBar-formulas-1788176284560.json",
+    "manualFormulaManifestSha256": "ADCE3281C0C6F3FB95CD112B8D5D66C556162A74452C2AB7A4A4DC7BCDB1606E",
+    "presentation": "artifacts/groupedBar-formulas-1788176284560.pptx",
+    "presentationSha256": "0B6C2ED6266401735419C36F92DFDB799228229564C93154E594F8E4B59A61B7",
+    "xlsxFormulaManifest": "artifacts/groupedBar-xlsx-formulas-1788174896430.json"
+  },
+  "processCleanup": "PASS"
+}

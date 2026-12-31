@@ -1,0 +1,2054 @@
+{
+  "version": 1,
+  "moves": [
+    {
+      "legacyFile": "tests/unit/async-safety.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/async-safety.spec.ts",
+      "originalSha256": "c64cc779001b93cc5c9d942b166eea5e7271440e6aa91d9918d9f9aa8f5d6a90",
+      "migratedSha256": "9601abaff88a99a8d7a002feb4d96dd29694825f5416488d3eca285459f33c78"
+    },
+    {
+      "legacyFile": "tests/unit/async-windows-cli.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/async-windows-cli.spec.ts",
+      "originalSha256": "3cd3061414fe6d2b1180ecffdeec0d569b0fcb49b3e4c73c3e3c501a1e056e0b",
+      "migratedSha256": "91a7ad4ddaefcd63003247abfa2b96ee884d00ccd309c24ef5ce4e8e295e0967"
+    },
+    {
+      "legacyFile": "tests/unit/config/paths.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/config/paths.spec.ts",
+      "originalSha256": "e1ca3faf5058b03a2eb5bbb0709b1c6631b155380581e0ad03f412bff7b5c15d",
+      "migratedSha256": "23a623d1c5c3754085508065be9c8f6dc8aa6032a80d62e1030def109f71f338"
+    },
+    {
+      "legacyFile": "tests/unit/config/r7-options.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/config/r7-options.spec.ts",
+      "originalSha256": "f273be6550f539330d9576f599c7cee7432a7e58d9bc10287579f186a682f290",
+      "migratedSha256": "ec3d02339ab2e8822eebecc2babcb80c5bf58a0250ca4090f4615464bb5a4f3e"
+    },
+    {
+      "legacyFile": "tests/unit/contracts/percent-precision-decision.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/contracts/percent-precision-decision.spec.ts",
+      "originalSha256": "607a9031b0f94fe5df13b787804cac5b1e79b318f7c262823753216605222ee7",
+      "migratedSha256": "2eadd67354ae20d83ec00c4fff4697781bf7d4281ed7b6f8ad475e2a64d262ca"
+    },
+    {
+      "legacyFile": "tests/unit/desktop-office/ms-cf-snapshot-oracle.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/desktop-office/ms-cf-snapshot-oracle.spec.ts",
+      "originalSha256": "68f70cc0abf17be68423d3fdf85f20af86dc51b2f9e87f26ceb94d0f4b5a5ffb",
+      "migratedSha256": "bdbe0d78be2801a3c6aaef687aa609169482405a41d6724094498dae47cebcd0"
+    },
+    {
+      "legacyFile": "tests/unit/developer-cf-evaluate-syntax.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/developer-cf-evaluate-syntax.spec.ts",
+      "originalSha256": "fc99ea10e40a95e9ef1da69c6013cf2d75469c4831987eead0c09e068a598d34",
+      "migratedSha256": "e86c83ad113d22a0252eeb64ee3ff69601e5b2fd7580c8b4d1122f12c9cadebe"
+    },
+    {
+      "legacyFile": "tests/unit/fast-regression-runner.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/fast-regression-runner.spec.ts",
+      "originalSha256": "a720f095a6802e6227cf881faa2254c8bfd23ed7ad0df1104813aea5c023e61d",
+      "migratedSha256": "df2fd647e8d7e5df46194e0ccade85cf5f99d0f872700d91d990950362406879"
+    },
+    {
+      "legacyFile": "tests/unit/fixtures/legacy-rounding-fixture.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/fixtures/legacy-rounding-fixture.spec.ts",
+      "originalSha256": "64a1ea008cd173b0982eacb0d8721b544f94dba411aae8949e7fc01da5e7c640",
+      "migratedSha256": "97848b0594eee1f535ec3afef90d31717aeeae146398bb478fd6aba96e4fdcf0"
+    },
+    {
+      "legacyFile": "tests/unit/fixtures/license-expiry-fixture.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/fixtures/license-expiry-fixture.spec.ts",
+      "originalSha256": "f38aa8557ad43136883380642eed0708033fd5ce048f1d5238ae7fda9acb6251",
+      "migratedSha256": "fde9f8a2521ebbf217be269e7f4faecc85f49f0d99bcc3fed244305a1b4df6d6"
+    },
+    {
+      "legacyFile": "tests/unit/fixtures/ms-cf-batch-fixture.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/fixtures/ms-cf-batch-fixture.spec.ts",
+      "originalSha256": "a3805d1a2f554057171ced359dd90ad2a3d14e395ddd10ac304a632c5c0f7d56",
+      "migratedSha256": "45605eb67b446b81641b75e082b9a4972455e12a6053a5beed240b25e5f5fced"
+    },
+    {
+      "legacyFile": "tests/unit/fixtures/synthetic-ms-migration-fixture.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/fixtures/synthetic-ms-migration-fixture.spec.ts",
+      "originalSha256": "4f0d0f3f19d290bb806ed035bf97602ab03da66e6f402f87b9c924a261148935",
+      "migratedSha256": "968b9f3256ac91e0d279f15297a576a2d1af1abffa86a32d8f191dab3ba8df87"
+    },
+    {
+      "legacyFile": "tests/unit/framework/enterprise-active-lock-policy.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/enterprise-active-lock-policy.spec.ts",
+      "originalSha256": "f3abbc6b59d553f2c27106b74553181be185c38cecb7052f03061df1f25da6a3",
+      "migratedSha256": "f3abbc6b59d553f2c27106b74553181be185c38cecb7052f03061df1f25da6a3"
+    },
+    {
+      "legacyFile": "tests/unit/framework/enterprise-visual-comparison.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/enterprise-visual-comparison.spec.ts",
+      "originalSha256": "f8842ea29dfe1be53ddad7f8dfbeaa4b1575c9cd683eff12d875bf06625437ac",
+      "migratedSha256": "9fb185b8836dfaa2eedb9fb12c4943bb31b0bae66743dfc82b32a82dc5f64ed4"
+    },
+    {
+      "legacyFile": "tests/unit/framework/legacy-payload-capture-script.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/legacy-payload-capture-script.spec.ts",
+      "originalSha256": "a6a45275b073b7a15daf7a80aad93e7bf8943dbfaa9d53267a947c1104e5ae82",
+      "migratedSha256": "a6a45275b073b7a15daf7a80aad93e7bf8943dbfaa9d53267a947c1104e5ae82"
+    },
+    {
+      "legacyFile": "tests/unit/framework/license-expiry-session-script.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/license-expiry-session-script.spec.ts",
+      "originalSha256": "5233e58ed127b78c443589605f0421001257a831733d0f548e2cf883b917b26e",
+      "migratedSha256": "5233e58ed127b78c443589605f0421001257a831733d0f548e2cf883b917b26e"
+    },
+    {
+      "legacyFile": "tests/unit/framework/license-role-probe-policy.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/license-role-probe-policy.spec.ts",
+      "originalSha256": "e0376f15c07ff4c2a7dd8e5e2df546f5b81d70615f549423e28067f64a61f8a6",
+      "migratedSha256": "e0376f15c07ff4c2a7dd8e5e2df546f5b81d70615f549423e28067f64a61f8a6"
+    },
+    {
+      "legacyFile": "tests/unit/framework/license-session-activation-policy.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/license-session-activation-policy.spec.ts",
+      "originalSha256": "57c5ab7869bb621a938d7dbc28c4533c603968e6e1a4e08f6b36569c77d85daf",
+      "migratedSha256": "57c5ab7869bb621a938d7dbc28c4533c603968e6e1a4e08f6b36569c77d85daf"
+    },
+    {
+      "legacyFile": "tests/unit/framework/mac-fixture-scope.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/mac-fixture-scope.spec.ts",
+      "originalSha256": "aeb9bad2083765176d01bc3eace20484c3eac67d307905e24072b7ef1f4ddbd2",
+      "migratedSha256": "54200f0f51e70368d90b589f7e5ad2674ac485b0ecd110156c1424130ff423ef"
+    },
+    {
+      "legacyFile": "tests/unit/framework/mac-scenario-isolation.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/mac-scenario-isolation.spec.ts",
+      "originalSha256": "7465403d27d94994d95844bc08998b13e9e8963069c7a0dc6d77e3025b7ca603",
+      "migratedSha256": "eb0cad2710752aacedd391ecc258ffb3ad219b16415f7f71dda85da94e17ef5d"
+    },
+    {
+      "legacyFile": "tests/unit/framework/percent-enterprise-session-script.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/percent-enterprise-session-script.spec.ts",
+      "originalSha256": "22eccf540b3dc4ba772b25805bd088bbc812a470dc7b3dfdac8e8270ae0db31f",
+      "migratedSha256": "22eccf540b3dc4ba772b25805bd088bbc812a470dc7b3dfdac8e8270ae0db31f"
+    },
+    {
+      "legacyFile": "tests/unit/framework/percent-legacy-rounding-policy.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/percent-legacy-rounding-policy.spec.ts",
+      "originalSha256": "6ee522ffe6e689980d90fc235fd4bfc791fa23c0e1e7c6f12ca73297f11405a6",
+      "migratedSha256": "6ee522ffe6e689980d90fc235fd4bfc791fa23c0e1e7c6f12ca73297f11405a6"
+    },
+    {
+      "legacyFile": "tests/unit/framework/percent-license-expiry-session.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/percent-license-expiry-session.spec.ts",
+      "originalSha256": "026158e1d8185dc7d60e065684ed31d096d4f5d0f4f605f07293fa2d8259df64",
+      "migratedSha256": "026158e1d8185dc7d60e065684ed31d096d4f5d0f4f605f07293fa2d8259df64"
+    },
+    {
+      "legacyFile": "tests/unit/framework/regression-portability.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/regression-portability.spec.ts",
+      "originalSha256": "b2454a4c376a3b5ed652e60aceeb687b435b6068dfd3abba625ef016c0ae3afe",
+      "migratedSha256": "b2454a4c376a3b5ed652e60aceeb687b435b6068dfd3abba625ef016c0ae3afe"
+    },
+    {
+      "legacyFile": "tests/unit/framework/visual-role-parameterization.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/visual-role-parameterization.spec.ts",
+      "originalSha256": "ffb4241d78d683fa4f3bc0379c83ea70a0c1f2c2614dc79b8a3d209d31d1f4b9",
+      "migratedSha256": "ffb4241d78d683fa4f3bc0379c83ea70a0c1f2c2614dc79b8a3d209d31d1f4b9"
+    },
+    {
+      "legacyFile": "tests/unit/inventory/bar-completion-gates.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/inventory/bar-completion-gates.spec.ts",
+      "originalSha256": "61132faa7eb5dcfcd5ae65444b6fdee7ed3670815d5930e902adcd278e1ed474",
+      "migratedSha256": "46f37d6512ce44dc8b87fe254722eb9fe74cb56333c0b3d2c42adee3f56140ea"
+    },
+    {
+      "legacyFile": "tests/unit/ms-cf-capture.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/ms-cf-capture.spec.ts",
+      "originalSha256": "1c0a87c8a775d703d1f85afa30a670df89a00f131e2b6764fcd15075a92ef619",
+      "migratedSha256": "7c3497dbe9404d7c9902ff559b440e5e233faddf294346f69739f03d8a90bbab"
+    },
+    {
+      "legacyFile": "tests/unit/ms-cf-fixtures.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/ms-cf-fixtures.spec.ts",
+      "originalSha256": "83ac59aabadcd0379d38438d26a1800a679b5b9d2c3404fa1b141f65612a89c8",
+      "migratedSha256": "6eeff76cde6b2056c0ff45573b82e5636640029d0b0d39b3f6f253bd29dd5b5b"
+    },
+    {
+      "legacyFile": "tests/unit/ms-cf-priority-transition-oracle.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-cf-priority-transition-oracle.spec.ts",
+      "originalSha256": "37938905771b0c53f78ef2e3b1990c7f6d1984155c194901191c9f9dd931f02d",
+      "migratedSha256": "e3988e45b24b9ab2a612d09acd58a737941d5d2986778d69db6db8b4231b125c"
+    },
+    {
+      "legacyFile": "tests/unit/ms-copy-style-evaluate-syntax.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/ms-copy-style-evaluate-syntax.spec.ts",
+      "originalSha256": "ffc02d1fb6bd4a7373f4fd9604d27d725684c10ef5cfe3f4ec114daffb306eb0",
+      "migratedSha256": "bfb559f7154c820879b050194ffe0313d767658f05ea02e7fcba1208666f39e2"
+    },
+    {
+      "legacyFile": "tests/unit/ms-gantt-evaluate-syntax.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/ms-gantt-evaluate-syntax.spec.ts",
+      "originalSha256": "82f63a363a44d3a23b944fc33bb4cf196001e05669db385eb541a03d88f1f805",
+      "migratedSha256": "14abe928cf34ab6e8c735775ddcdda203fb9a377bbd67127b7530821d670a45d"
+    },
+    {
+      "legacyFile": "tests/unit/ms-macos-native-helper.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-macos-native-helper.spec.ts",
+      "originalSha256": "878c4675cc37550fd92885140727b49160f8b0adff7c7170dd8c7c64675c9ad0",
+      "migratedSha256": "a4493766c3a3e9604606d6458619de50c90820243e420b555e41da5ca78e4054"
+    },
+    {
+      "legacyFile": "tests/unit/ms-native-error-reader.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-native-error-reader.spec.ts",
+      "originalSha256": "cfa54f678b0791112ea56a83fe960454b021b770ff931c4ccd63b93745b8e7f3",
+      "migratedSha256": "8f9b4b29a97600e120dc2d869fd5e8f2a7ba4973672c591f88d53c81057f189d"
+    },
+    {
+      "legacyFile": "tests/unit/ms-office-layout-evaluate-syntax.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/ms-office-layout-evaluate-syntax.spec.ts",
+      "originalSha256": "29a98fee81d0ac577df4720226a52b7ae34e73eb60f911d2bd9edd08a6b947af",
+      "migratedSha256": "40a516ff30ec81dbc23ecfa8620bc6a93818db7e06ee0c389a91760cada79816"
+    },
+    {
+      "legacyFile": "tests/unit/ms-table-alignment-evaluate-syntax.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/ms-table-alignment-evaluate-syntax.spec.ts",
+      "originalSha256": "b501c95756697dbabc8ae404c34a67948aa49e22f9b84781c5ae110b2d32aee8",
+      "migratedSha256": "2bb2905a3df40a6439154468de445e0779d3a006baf341bb93c1880217a93d85"
+    },
+    {
+      "legacyFile": "tests/unit/ms-warning-completion-contract.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-warning-completion-contract.spec.ts",
+      "originalSha256": "9d7f9c925f97b95293c8c65ef8008700c82133ad9d387c542eb4c8be2194a777",
+      "migratedSha256": "4f0cde3b32a725902de82732217304a1a687a4c0d3cae168b843948f5fc18bbb"
+    },
+    {
+      "legacyFile": "tests/unit/ooxml/pptx-inspector.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/ooxml/pptx-inspector.spec.ts",
+      "originalSha256": "a29a319f6b6988af78f4b43e82c04b3a38889d18c4fdc8468af05f43246fa6ba",
+      "migratedSha256": "fd1f585d22a75882f85e99647db475a5424dfc38a3549e1b3a0d44baaf152c14"
+    },
+    {
+      "legacyFile": "tests/unit/owned-windows-host.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/owned-windows-host.spec.ts",
+      "originalSha256": "fabe94b0120ba8a1e9dc11d6c61cdaac0c4468d729e1cfcbea15b542f2470a9b",
+      "migratedSha256": "15d49af0afd73ab14d959c545e8fa05a29c6e4bea2d5595d79dab3ac574901bc"
+    },
+    {
+      "legacyFile": "tests/unit/presentation/blank-presentation.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/presentation/blank-presentation.spec.ts",
+      "originalSha256": "eebbf4d035ac0697896018b3f807d160770579d9359c897d45b3afabb6b8776c",
+      "migratedSha256": "719a2ab283ea6173734ecff69e76d8cdf1b3d407cec69300ac13faf0f602f5ea"
+    },
+    {
+      "legacyFile": "tests/unit/r7/cdp-client.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/cdp-client.spec.ts",
+      "originalSha256": "8b2e97b0f742c30ee822baa4c6340e68579db129d4b1c2e097ad268605d7db0d",
+      "migratedSha256": "bb68c139a144372ab199f667b1c927eb57d5516705debbc3580a8d6d87fb44c8"
+    },
+    {
+      "legacyFile": "tests/unit/r7/cdp-event-capture.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/cdp-event-capture.spec.ts",
+      "originalSha256": "b18601ad97d558df1807d1377b369beed9e1a0cbb4dbc8ac1b8575e1dcac1095",
+      "migratedSha256": "94ab1839a8d45f0ad9f09942158ccf8759af30257f989fbad48b672f95646041"
+    },
+    {
+      "legacyFile": "tests/unit/r7/cdp-targets.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/cdp-targets.spec.ts",
+      "originalSha256": "1731b47d3fe4732537f649046324d3b1f4708370dbeeb0897f4c760b74100e58",
+      "migratedSha256": "d2ea459eb37233d8b66a9e087310ca2bb1d12075f975b05f5358cc749bb291b4"
+    },
+    {
+      "legacyFile": "tests/unit/r7/enterprise-key-pool.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/enterprise-key-pool.spec.ts",
+      "originalSha256": "431663173210445896632ec37d8073b2c842d6e235aae59350ddb77faa3169cc",
+      "migratedSha256": "0ce707aabaa3c522727ad8ebe38a9d1dadcd720590d2abb9afe7fd8556c9061a"
+    },
+    {
+      "legacyFile": "tests/unit/r7/hint-keyboard-probe.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/hint-keyboard-probe.spec.ts",
+      "originalSha256": "916e63383b2cd1fd45a93dc5a738f64458b802aaedffa6600b87bb4b03141b88",
+      "migratedSha256": "df6a70564c50a80f1a40c686aed9ae1b66c5e514e6c676bd58e4e93572e6d6f5"
+    },
+    {
+      "legacyFile": "tests/unit/r7/license-run-lock.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/license-run-lock.spec.ts",
+      "originalSha256": "1157a92d67fa151402a790db255b39df34f721405c0e58ffe5b53865f07dd9de",
+      "migratedSha256": "cd64c84edbb1882faf44c9d1f02d1959f3a0e55ec08debd44a8fee047cbc50cd"
+    },
+    {
+      "legacyFile": "tests/unit/r7/mac-candidate-hang-recovery.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-hang-recovery.spec.ts",
+      "originalSha256": "dae464a2417a122b3ffe24fd46adb59e595a9368b16cd9d4cd9bf56218e923fa",
+      "migratedSha256": "9e10f475b9f64e5da2f707611d67ad2c5cec42b67b43d19555fce6b6b8e05aa1"
+    },
+    {
+      "legacyFile": "tests/unit/r7/mac-candidate-process-backend.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-process-backend.spec.ts",
+      "originalSha256": "a25f2ab899a38b60ed4c6b25e399353d70113ea1085d1fc3d72cb068c58f2975",
+      "migratedSha256": "9140b28475f315bfa210d9b91dac3501fc452860035b3b0e45b223322a401182"
+    },
+    {
+      "legacyFile": "tests/unit/r7/mac-candidate-resume-plan.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-resume-plan.spec.ts",
+      "originalSha256": "25060789d0131fcadb89a6aa08958ac7d20a31ac6cfb03087bb6645e444e0332",
+      "migratedSha256": "dedc24816b794c7bf2483a0814fd92b0de0d205e05395e1b467cec7c5801e8e5"
+    },
+    {
+      "legacyFile": "tests/unit/r7/mac-candidate-run-reader.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/mac-candidate-run-reader.spec.ts",
+      "originalSha256": "db73937715eb582ad0d766fcbc315a9246048584f46d1128921ae701bc47fa81",
+      "migratedSha256": "e780d7e5eca324f3df2c8d7345e57019db4353b60a42b41b76a2324747ad3c76"
+    },
+    {
+      "legacyFile": "tests/unit/r7/macos-application-capabilities.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-application-capabilities.spec.ts",
+      "originalSha256": "d57a993915beb472e9005f3afad5c60a246d47c3bf399c3bfd71409fde510cda",
+      "migratedSha256": "27b84afd0a32aedbbb54755e96087740401062ad642ba613fbd39e77d85af9a1"
+    },
+    {
+      "legacyFile": "tests/unit/r7/macos-candidate-source.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-candidate-source.spec.ts",
+      "originalSha256": "8585e9d7ff6dd883d2e2127317f700a08648c7cc9ecc914883544b8e2d65fee3",
+      "migratedSha256": "8df7c8c04d6c8b8c3cc024a02f02dd1d1165fb738c7fa58ab09236b1256c290b"
+    },
+    {
+      "legacyFile": "tests/unit/r7/macos-native-save-write-barrier.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-native-save-write-barrier.spec.ts",
+      "originalSha256": "5479e4fc817718244fd56fdc459f1f6c1f0c3df0ee4d44d5f43d7d08b160164d",
+      "migratedSha256": "980618b06a94725ce972e904f5d2cceac94f7ba70708a9ff488cb0ce851f025d"
+    },
+    {
+      "legacyFile": "tests/unit/r7/macos-payload.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/macos-payload.spec.ts",
+      "originalSha256": "d0cdaf7da633f92b0e3a89911324a8603559c36ac199ede24faa43d63ae519a0",
+      "migratedSha256": "0706e7639d2d730a81dab3007530dfe3b4623d0546b2d82b1a486dda045cf441"
+    },
+    {
+      "legacyFile": "tests/unit/r7/macos-persistence-model.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-persistence-model.spec.ts",
+      "originalSha256": "5959469b073b0e4d8eac476e3bca99b6fc2373fc9e3ff32ad24250c1507c080f",
+      "migratedSha256": "6eb581f9ac7cd4275ba6b4637d359e4fc374645028fb9cd930b14f551872414a"
+    },
+    {
+      "legacyFile": "tests/unit/r7/macos-selection-modifiers.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-selection-modifiers.spec.ts",
+      "originalSha256": "ab23624adaeebcae1cca24a818b14c543276a50e3d1adf39665f721b41c5b30a",
+      "migratedSha256": "c4493697a09e655aa8886ea0e995a80d0ed6588d449e67d9a475c11aa3154395"
+    },
+    {
+      "legacyFile": "tests/unit/r7/macos-slider-diagram-driver.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-slider-diagram-driver.spec.ts",
+      "originalSha256": "26bda06130d2b26a19f46b34b71d5bab9b778c77211fa6cdfa5e3b05c436aec3",
+      "migratedSha256": "3f0679171b1970827f20fa668cbf0a48f8e5d749f4df5b732d08bbea69c9a0d6"
+    },
+    {
+      "legacyFile": "tests/unit/r7/native-document-save.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/native-document-save.spec.ts",
+      "originalSha256": "bf494012105f406c870d90ead857eb2ef018980d92f591a669a8c8eec5853d0e",
+      "migratedSha256": "b1cb2cfd7efb0216f4a94998f38a5e0776d0d8c89d1438357389150c80e73aef"
+    },
+    {
+      "legacyFile": "tests/unit/r7/native-text-select-all.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/native-text-select-all.spec.ts",
+      "originalSha256": "ed7498d053ab5373ae96e359d1b8dca3798d4be89b555a78d79a1664b139e6b7",
+      "migratedSha256": "89ff292f74bdc6bc633b831d0b857d8826ae9439940ac3d9a6738c280d44893c"
+    },
+    {
+      "legacyFile": "tests/unit/r7/r7-bar-regression-executor.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/r7-bar-regression-executor.spec.ts",
+      "originalSha256": "57f44d868a234f0535600d0e0df6f3d81f60b385746f6759435bfa9aa8122434",
+      "migratedSha256": "b6143afb1d0b52e6ddbea50367c070b176083fd46a849227f48fb430949a9f58"
+    },
+    {
+      "legacyFile": "tests/unit/r7/r7-paths.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/r7-paths.spec.ts",
+      "originalSha256": "e601e1454be86aaa28228b997a8e9fc6de877021e55c7eb0e23332df785cff21",
+      "migratedSha256": "7a01b0a5d83c953e719a7b5f89e4b30061c8b53cf05583652b058e2dce028382"
+    },
+    {
+      "legacyFile": "tests/unit/r7/run-lock-callers.spec.ts",
+      "physicalFile": "framework-tests/static-contract/shared/unit/r7/run-lock-callers.spec.ts",
+      "originalSha256": "c191f016dc1cc7683a61656f660125e070c5d627a1c34e195c1e62a2f9646aac",
+      "migratedSha256": "c191f016dc1cc7683a61656f660125e070c5d627a1c34e195c1e62a2f9646aac"
+    },
+    {
+      "legacyFile": "tests/unit/r7/shared-key-ledger.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/shared-key-ledger.spec.ts",
+      "originalSha256": "9d4bde31c92ab45a58304ee21152cfad51760a053f2583b98c724a91f29f8a37",
+      "migratedSha256": "a55a7fdad328aba8882f5bd27e7670fc2e7d3d1d7ded6a995b7799e3d94b9cf6"
+    },
+    {
+      "legacyFile": "tests/unit/r7/slider-diagram-driver.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/slider-diagram-driver.spec.ts",
+      "originalSha256": "0f9673c527a217dfe88a0c389c3cc813a69b87dd785be0dd8d338c3b8d92789c",
+      "migratedSha256": "43d356343b298f822ee63e87aa1aebde68be0b81b1eda71b1a8f146765feda3a"
+    },
+    {
+      "legacyFile": "tests/unit/r7/slider-selectors.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/slider-selectors.spec.ts",
+      "originalSha256": "bc45e921f0353319b6ea4ce00023ebae440ae98d07188492d8548b8b1e6da2ee",
+      "migratedSha256": "12b8318ddda36c68d5a5043d42a42ce2e769a61290ad85c12cdad3628ebf20b5"
+    },
+    {
+      "legacyFile": "tests/unit/r7/table-resize-oracle.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/table-resize-oracle.spec.ts",
+      "originalSha256": "06ca2fff92292e666b642d5398b7dd685d09326da0b9ff9c6bd71a5a43b544e1",
+      "migratedSha256": "1da8002234e09c979c90a9ea490f65f2b7e7224b91888a623a596d0317639cf0"
+    },
+    {
+      "legacyFile": "tests/unit/r7/windows-candidate-results.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/windows-candidate-results.spec.ts",
+      "originalSha256": "9f3244fc2f6833353dca0b75d00d526700b33ac60e963da9096c6876dbf82819",
+      "migratedSha256": "76bc65c820284af71497fa79b65c582814eee296f9603e0e111aa652487c83ff"
+    },
+    {
+      "legacyFile": "tests/unit/resource-lifecycle.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/resource-lifecycle.spec.ts",
+      "originalSha256": "3e049253f952df658a32c807396bac50aab9b413fe47746f324c9ddd4b1df683",
+      "migratedSha256": "f4528eb782a89a585ca65851687e13cda6b90a05f6d579abbc9bff011201e4a6"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/bar-actions.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-actions.spec.ts",
+      "originalSha256": "bbdd3ac2f8b8f55cc6225eb928ace5f0bd32efdaff152a58f1bb4cb4bb8a7c88",
+      "migratedSha256": "a8a892ee6b15c99c03b8c84feb5fbbb2b9eeb7db16a8fe494e136ae921e51319"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/bar-catalog.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-catalog.spec.ts",
+      "originalSha256": "d668f5c13f8b3049a889eec746e350f8177b9060e3a9a58392d9b7fa62d777a4",
+      "migratedSha256": "65a20ee7c4a9d6e3f6c71122f640711c1170351ff407545edb335efcb2856c53"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/bar-data-edit.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-data-edit.spec.ts",
+      "originalSha256": "ac9dbcc5b52f9b32a76abd32d20ac4b3af5e75b2dcfec38f9846f474af362ead",
+      "migratedSha256": "7e5d3598a4c783f0140361e8ad6554b9841e3e0c9373045ed178b9c7684ec471"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/bar-transition-inventory.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-transition-inventory.spec.ts",
+      "originalSha256": "62f9dd915b06acc3b1d39204a0bba2ce574a48a3abd374e8fea8393a948b3648",
+      "migratedSha256": "cd5b7b1bfe9ee38fed2c42ffcb4841c1b9d63cc03df27859d53739162c0f50c8"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/bar-xlsx-cell-oracle.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-xlsx-cell-oracle.spec.ts",
+      "originalSha256": "d75f5f85a4685efddadb59aa114babb7eed9bcaa9741ecb9af5f0b4368b68b79",
+      "migratedSha256": "f2ec73c090061aa7705e38bcc665567f4f4a8c1c7ed912885d1c2f50df0ecaf9"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/chart-scaling-contracts.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/chart-scaling-contracts.spec.ts",
+      "originalSha256": "b3f630706399e99c80ef8c268ff58a33f6932fc2ce4f0427b175eca29db87de5",
+      "migratedSha256": "88086949c0235a1da6f240f1a03103f3ec4a3d49aea5abb6f4d2fb8b179c4ae9"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/column-chart-types.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/column-chart-types.spec.ts",
+      "originalSha256": "483dbea8eee7eaca773abfd1f76cf6052c74659b07162b1b6fff218a2f9dc11c",
+      "migratedSha256": "06209cffeb38d44adbbeb519a4a9199e274dd89449c8569c21d1396840acf1b6"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/percent-import-source-characterization.spec.ts",
+      "physicalFile": "product-tests/static-contract/shared/unit/scenarios/percent-import-source-characterization.spec.ts",
+      "originalSha256": "a361cb40d3615b05b6e4d1be8b77f907bf1ac55ed5871162055b6d1eb4e0b748",
+      "migratedSha256": "287908bf47d3e3075705c2125f944a8afa60e8e0c8cebbce8434fe4cd6b7d6e1"
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/rounding-oracle.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/rounding-oracle.spec.ts",
+      "originalSha256": "36360f44a1b3b69805cfbdcb137e63ab47aed9d09be85af5b092291499385a64",
+      "migratedSha256": "1235a98b9f32466765ba9c58637e5f4715c9ca2c5adb96d712b19e97ffe51561"
+    },
+    {
+      "legacyFile": "tests/unit/sky-owned-host-ui.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/sky-owned-host-ui.spec.ts",
+      "originalSha256": "b0a3fe90df3cd77fd8358642e540ce1924b9ddcba04034ef21b62ab9f51b98f5",
+      "migratedSha256": "26367237bc94000f7f613e138ce548a02867d94056923dc7d762c6a4a166cb69"
+    },
+    {
+      "legacyFile": "tests/unit/unsupported-formula-warning-fixture.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/unsupported-formula-warning-fixture.spec.ts",
+      "originalSha256": "daf3a33f4bbb3700816655e278bc88bc70e6b2fe55378ed0623dd1a75eec69aa",
+      "migratedSha256": "aa60c10d9621c9e00408d4e8e37462db7b220f694b4dc40f40aae59149ffeb80"
+    },
+    {
+      "legacyFile": "tests/config/paths.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/config/paths.spec.ts",
+      "originalSha256": "b4570926df2b3f002cebdebe0e757287b44e204c760957a98ab86ccdefd22393",
+      "migratedSha256": "aadc169580f1062298d44ab42bddff0a2f6ceb475299be7a7e124f7f4403413e"
+    },
+    {
+      "legacyFile": "tests/inventory/communication-contract.spec.ts",
+      "physicalFile": "product-tests/static-contract/shared/inventory/communication-contract.spec.ts",
+      "originalSha256": "d2d59c774a34eb06861454efcf0dfc13c0db136c87d0514d59c77e96ca47b498",
+      "migratedSha256": "34f2dccc40d44a1c8beff1ef7c17f981aebff6979d8dc925d1d41d4626f0a4e6"
+    },
+    {
+      "legacyFile": "tests/inventory/product-repos-guard.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/inventory/product-repos-guard.spec.ts",
+      "originalSha256": "fc382e6532eb84b05fcd68b36d07994974fce699846635f2ba4e49f5716d1998",
+      "migratedSha256": "a9cfb4bf2ea2d6a13a8299ea1059c41c767b7d1376d2cd200464199734f5aadf"
+    },
+    {
+      "legacyFile": "tests/inventory/source-files.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/inventory/source-files.spec.ts",
+      "originalSha256": "7b2a0aeea9ea3f3cba31067b61ede76b5cec2733c72cd24a11e9e3b09350269f",
+      "migratedSha256": "5528a4b0c81ca9eb7cfd113d37d821d0b29df30b395286b267872f867b970594"
+    },
+    {
+      "legacyFile": "tests/contract/browser-message.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/contract/browser-message.spec.ts",
+      "originalSha256": "3c7baecda7248b64bbf7e6485e00a80c730e8bf2a16ec5e5df7a1702b970260b",
+      "migratedSha256": "419de5b678cc60e73defa4717016034001626d263f082fc0d89da5329ce04435"
+    },
+    {
+      "legacyFile": "tests/contract/office-shape.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/contract/office-shape.spec.ts",
+      "originalSha256": "562f19b26ca246f9f859b5714312076f6ad83674ed9749f0697ad54f4a8ec282",
+      "migratedSha256": "46e90a10b9de8db816db9299c6ae236e05881118c9bb104d73b4d270abd1868b"
+    },
+    {
+      "legacyFile": "tests/contract/rpc.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/contract/rpc.spec.ts",
+      "originalSha256": "ea6dd46dce5b659c54006c61ac2ace3241bd2d3103c3f95741f94f1e7e762e41",
+      "migratedSha256": "df2e997c98cbece5e15c734c2fcd69dc2f18c15ce93f4948aff4e0a0a2e43b67"
+    },
+    {
+      "legacyFile": "tests/webview/editor-bootstrap.spec.ts",
+      "physicalFile": "product-tests/component-integration/shared/webview/editor-bootstrap.spec.ts",
+      "originalSha256": "60b8b51bf3f01998efed9ae955ecc235f5ea6d11ef27b96af257d7f919c90116",
+      "migratedSha256": "84b6148155b423115170e611a93a9e514cf6e4e2a89996bbb1126d97f03e539b"
+    },
+    {
+      "legacyFile": "tests/webview/error-forwarding.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/webview/error-forwarding.spec.ts",
+      "originalSha256": "c7ba7b5cabff3585be9c3ccc866f75728cf4692ff6b29ae68c7bcd7ad22383fa",
+      "migratedSha256": "49ef6fb72456feef7f278c814ab1af122080e5f27b426912c4c3191e140e4a7f"
+    },
+    {
+      "legacyFile": "tests/webview/webview-bridge-mock.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/webview/webview-bridge-mock.spec.ts",
+      "originalSha256": "e1f29f61cfb5a8afa30dd5ba621657da77bc28f76d0454e2c1e721e9272e93ed",
+      "migratedSha256": "61919a7cc2d34387036de4ef0e194741ddb638ecae2c4ad6a9790b19bca83dbf"
+    },
+    {
+      "legacyFile": "tests/smoke/runner.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/smoke/runner.spec.ts",
+      "originalSha256": "f4933190c7b7a4672b8e71f79bc1c96c1333df0f16d75f67fe1ff52e1d41dc96",
+      "migratedSha256": "f4933190c7b7a4672b8e71f79bc1c96c1333df0f16d75f67fe1ff52e1d41dc96"
+    },
+    {
+      "legacyFile": "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-cf-batch-integration.spec.ts",
+      "originalSha256": "8a5025dd148c53684025846473ec796c44a92260222d948f18fc46cc7255382e",
+      "migratedSha256": "cc56cc2a2880f2ac1f3adc04b6814b6dfc17ab56896cdfb88fb0e38ac9992849"
+    },
+    {
+      "legacyFile": "tests/desktop-office/ms-chart-algorithms-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-chart-algorithms-integration.spec.ts",
+      "originalSha256": "a52efd876fb85095e583f5812bd42d197a0823ea44ed1437c2d5bdd355e8641e",
+      "migratedSha256": "873d29f0bf612a71ad69b2b99ca83057ab439678ebe9269680a2c22f3918af62"
+    },
+    {
+      "legacyFile": "tests/desktop-office/ms-copy-style-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-copy-style-integration.spec.ts",
+      "originalSha256": "035f82754b28dc4a12166bdcea0afbeeefad96c1cc6a93830f8553e54b29ec36",
+      "migratedSha256": "bed586eb1484287f7d24cb0d586b25548ce4c88abc650597097d295e9f145351"
+    },
+    {
+      "legacyFile": "tests/desktop-office/ms-embedded-fonts-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-embedded-fonts-integration.spec.ts",
+      "originalSha256": "7af5aed0ace7cfc10bcfedac1f0f099333104587d3f6429cfc8c2d13d72b75aa",
+      "migratedSha256": "eb9fb6af53623a31b4b9f4dd566f580e6f92aa49a43a67ef73dae1a8ae997437"
+    },
+    {
+      "legacyFile": "tests/desktop-office/ms-file-import-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-file-import-integration.spec.ts",
+      "originalSha256": "9febdfbf436a6c7082e685aeb8c1c902112c8415a7ef71471c4d2358be7b046e",
+      "migratedSha256": "7fa63fed3acbf16cdc0693fa1dcd1c0b7f5ec7d69707160ed1a1a3bb4a408d6f"
+    },
+    {
+      "legacyFile": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-formula-warning-integration.spec.ts",
+      "originalSha256": "915802e681f66ad4a977d45886b3b6f1a48187eae29d4f9555307c28b488754a",
+      "migratedSha256": "46682857f49bf52c8f23de8da9d5bb2eb06c43b70742bcd90de795aa13a953a0"
+    },
+    {
+      "legacyFile": "tests/desktop-office/ms-gantt-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-gantt-integration.spec.ts",
+      "originalSha256": "d0bf9ba072d04abf3962ba1aa5016da28968595e34f738e776b0e77bed3279ab",
+      "migratedSha256": "ef92f430d44d8e5b8bff0ba8ded12cb5c359c888d9b50f5bfa184d4ad5bf50bd"
+    },
+    {
+      "legacyFile": "tests/desktop-office/ms-table-alignment-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-table-alignment-integration.spec.ts",
+      "originalSha256": "3bc7f48b33903f0e9874dac5c32677812eaa0c23c7d3f62e08ce12eb3d1ed773",
+      "migratedSha256": "64815a569527396301a79cabee9621716a94334db016fec7afae7a3fa89a223e"
+    },
+    {
+      "legacyFile": "tests/desktop-office/multiline-label-layout-integration.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/multiline-label-layout-integration.spec.ts",
+      "originalSha256": "0d73d844640e5c92a5cce23332df1527a49cd64c8eddbbbf8be5000e75ba5289",
+      "migratedSha256": "0df71e30e4715b49b871a260649d2944613a40c20995e49813de88b9d8d51b15"
+    },
+    {
+      "legacyFile": "tests/desktop-office/power-point-launch.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/power-point-launch.spec.ts",
+      "originalSha256": "4b8c6ed47feabc42077daadd2fee26af7bef0fdc6af3c40d810f1bcc623eb39f",
+      "migratedSha256": "4c5b1254a292224b51029a07d5929c76e61ee1ebba28b0f156566fdaa69c050c"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/empty-datasets-table-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/empty-datasets-table-release.spec.ts",
+      "originalSha256": "d8ca224791635f12d3f37926cf26e4e6a9447028a617acc4e57089a0fff96bbb",
+      "migratedSha256": "d8ca224791635f12d3f37926cf26e4e6a9447028a617acc4e57089a0fff96bbb"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/linked-formula-clear-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/linked-formula-clear-release.spec.ts",
+      "originalSha256": "1301c778dc3de8c6815de9ea9485e6cfcdb1351ff0e71f5a0bcfb19acdf253c5",
+      "migratedSha256": "1301c778dc3de8c6815de9ea9485e6cfcdb1351ff0e71f5a0bcfb19acdf253c5"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/multi-presentation-update-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/multi-presentation-update-release.spec.ts",
+      "originalSha256": "a89a5ccb43407d9028f2508268e2c75c4cb758dc00537ad288ee702b1c618533",
+      "migratedSha256": "8bdfa764b8180acae6a8fe7c8ddc4a00bc1de565c86d70642a4f101c67498507"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/pivot-range-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/pivot-range-release.spec.ts",
+      "originalSha256": "fca6de7dd62a33dbb75833062f6fe241ed8c9d4ff553e38550c9515c0836bddb",
+      "migratedSha256": "fca6de7dd62a33dbb75833062f6fe241ed8c9d4ff553e38550c9515c0836bddb"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/arrows-family-regression-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts",
+      "originalSha256": "69f24bced3825b587535c783304772870a91955c468c48b145466368210acc7d",
+      "migratedSha256": "71363e9282d6c254094d4a4b044fb77e8e5bb83986fd2f495884f01be43d887a"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-annotations-smoke.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-annotations-smoke.spec.ts",
+      "originalSha256": "e841c5e81e44e0a93d0d231327586a5a497fc24d96fcae79b62c1560a6a119b2",
+      "migratedSha256": "7b5f761ef3ac18db6d50277f7b827df03c3bcbc66a88588762648ad95df0cc29"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-arrows-native-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-arrows-native-release.spec.ts",
+      "originalSha256": "c0b70fa646110a89c64c21b02296bc6a7c5ad2bab0da6c893f1273293ad2af4c",
+      "migratedSha256": "17eb98d27cb4235f71aa163454e7ad3a47a7fde7b2c6717423b076299c4496c7"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-axes-smoke.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-axes-smoke.spec.ts",
+      "originalSha256": "422947a7ad2b8dfcef52f4af8dd4e679a5f93d091045fe8423cdc30c7b9e2124",
+      "migratedSha256": "0a06326ebc816f848311fa058fdae72a28e80d8f734ca0ad63803a01deaa5977"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-axis-label-layout.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-axis-label-layout.spec.ts",
+      "originalSha256": "b4193033f680070834fda44d1fd503c2bec6cec569ea2e2dc3dc277dfd22d24c",
+      "migratedSha256": "46b535a91a849547571d2e8a5ceb6751174515dea3fd8d88f672d1152d14ffb1"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-close-without-save-diagnostic.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-close-without-save-diagnostic.spec.ts",
+      "originalSha256": "bf9fc50c5bf5aa19a90285a70c1e2814a8fe33378ca964a5e42040800b502220",
+      "migratedSha256": "a07ec3caf01da5d780310b64d7e237a9d9a3210be966aaf8579d93f9f9c32f47"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-column-style-reuse-regression.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-column-style-reuse-regression.spec.ts",
+      "originalSha256": "306418453ac514ac637adf8c64257ed27733e8381fe48f9f5c8be833107e3950",
+      "migratedSha256": "806e39e19ce36cc8614806bea3dca292dcba83a87a5b0dc7d001f19ff459f736"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-crash-recovery.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-crash-recovery.spec.ts",
+      "originalSha256": "996d082ab3a25b9d7e082c0407aa53e50351d0e9e4a6dc1850eadbf2806232b0",
+      "migratedSha256": "771f9736e8c7affc1ce18039b288e5067eb59cdeea7f41c8745bf8c21b507875"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-creation-smoke.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-creation-smoke.spec.ts",
+      "originalSha256": "cf665adfc2fec61a9523278c5e225668c1ebd994e9bd1caa96bfda4dd61b7ba9",
+      "migratedSha256": "95391a4be87983cdf9c51ada5d12e07c5586ea21e9bf33cd4b93ae74cb7832c1"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-data-links-smoke.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-data-links-smoke.spec.ts",
+      "originalSha256": "ee2d4a4278cb54e27be87cd30ac571a34707a100c037b60175779b5894b2438d",
+      "migratedSha256": "4d85b772cea56298ed5291c55c2fc5999691f09a06b95e66fd81b4371f5a33e4"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-data-persistence-transitions.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-data-persistence-transitions.spec.ts",
+      "originalSha256": "6b82280b5ba49ddb060dcd7e53d31e2c0f3accf54b6cec70562c7adf8874dc6c",
+      "migratedSha256": "d1ca56a9941add1526e446507c6779dd2993f19918696f907c272240391c883c"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-enterprise.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-enterprise.spec.ts",
+      "originalSha256": "42603597897cdbcf296c56ae703bc0e19fbe240ffba324d3de1d43a08a1c4174",
+      "migratedSha256": "adee0202bfb83700def44cdfe41aa36f2d751adbed1710312d15dd346b79eff9"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-fill-persistence-regression.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-fill-persistence-regression.spec.ts",
+      "originalSha256": "b67d2feea94e785c4d4829f35a3882f06861fe880de571ece892d78e50f9cf04",
+      "migratedSha256": "cb8e1e8587073d08fee98a5c0a5b99913e1e92e49b32ccf8b7fb31b28ae935ba"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-fill-pixel-oracle.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-fill-pixel-oracle.spec.ts",
+      "originalSha256": "623c02e3f983a34d09c57d2ef47f5e1a7eb42c8138165301fd40d85d59c180b4",
+      "migratedSha256": "7a4822cd3274e51dd0a6771e781d1bc4f3b8bc54bd11c4acb622078e6987b837"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-formula-language-matrix.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-formula-language-matrix.spec.ts",
+      "originalSha256": "a2ff85456b41f3471ef4d0c6b5e1f6d17513afb6df801a4b0adbba0b9417630f",
+      "migratedSha256": "eafe66a898d958e32188a76f13c40e71b25c3ce73bfa289f69a50d05c51114ee"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-formulas-regression.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-formulas-regression.spec.ts",
+      "originalSha256": "f8a7eec95a01ebe54c8a18f78117c6cdd15a644f683d5bff06782268146a958f",
+      "migratedSha256": "884e1734864835992773a536a579c2d7f2342b76c4e76d067126a49c61538c69"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-label-collision.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-label-collision.spec.ts",
+      "originalSha256": "b289b4269a159cc2e7a7aabdc3c38449a1a82edb5893dcc8a5d0549380ca8238",
+      "migratedSha256": "31e118b6318b0c43fe8cb4c210a2abac88068bcedf2dc4861658216c75d24b33"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-legend-smoke.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-legend-smoke.spec.ts",
+      "originalSha256": "17745e33a2686b622c7f90e77984b46eb267bfa52a8051b60a2a121f26e857d2",
+      "migratedSha256": "68a7f926a41efaae5033f15ead7a13e1b2c6ce10f4f41e0e084e2651bd4fbfff"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-license-deactivation.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-deactivation.spec.ts",
+      "originalSha256": "901cfca489c7b606472eb4bb34d103a7cd9dc287057739e93f12d2e94b4d0922",
+      "migratedSha256": "7ebcde04cc57d3da97ddf65c1903da1a774569cfc9a5f12503aeca7cd7b06cfd"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-license-invalid-key.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-invalid-key.spec.ts",
+      "originalSha256": "26d69fda1331199f861becb1f8abd3fdfbf71fda9ad65e273db5bb7d5aa9179f",
+      "migratedSha256": "929798da939a55ed0cd0c04df1f716f78abc57c363fd4762e2e0b71f53c5fbca"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-license-role-probe.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-license-role-probe.spec.ts",
+      "originalSha256": "8628bb24e0fbbeddbe1a7b76e3e8640196302e55253ed151ef89860fe2eafa5e",
+      "migratedSha256": "18b918303b65e4f30c05b51a5dcba852252353a32dfe7fe18c793dd972a1c677"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-license-session-activation.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-session-activation.spec.ts",
+      "originalSha256": "9c6d2632032b715b6dcbee1b780bcd6c8c9ef9d86fa99b7b2c1a0a1b4eb32208",
+      "migratedSha256": "14b1459793d7a81032dc2e999c4aef3326204115276f74f2df273f2ca2dbaed7"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-license-session-cleanup.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-license-session-cleanup.spec.ts",
+      "originalSha256": "5fc1522fc5a420e4c1b60dca74e836d7cd6de4a062d598f10d199a1baeb95913",
+      "migratedSha256": "a62f7551f515b1bc286e4f4e815f9bab86cc9c9f926bde07f56e261d4c857ccd"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-license-transitions.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-transitions.spec.ts",
+      "originalSha256": "f3b646e54be00cf04d1455b8aa0467e56eea6779db8444ff2dd8ebaa1ffd58e6",
+      "migratedSha256": "2f1b562560da7ef9fcdbe081b6c139cc7a06c20e416f22ceeb6a378ae29ef119"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-lifecycle.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-lifecycle.spec.ts",
+      "originalSha256": "de89f7e7ec9866f0d8ee11b179062da04f27f5d894e05177b7e7848cae2e19a2",
+      "migratedSha256": "879084b75864f35e72883537fc0e66e0d4e9f1aa2bfce51d60d159766aa59a7d"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-microsoft-excel-copy-paste.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-microsoft-excel-copy-paste.spec.ts",
+      "originalSha256": "9c01175354b71332fa2ae98d129d183006a873b29941464edd6c575f1579cc13",
+      "migratedSha256": "589021bda52662cbf422b1bc6f1e55963d73a2ce071c03ea9ba17bbf5e56eab2"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-opened-microsoft-excel-workbook-link.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-opened-microsoft-excel-workbook-link.spec.ts",
+      "originalSha256": "d6918f775913c2d8cf0d75bd99027e8906bb70606e433ea9d5f2802abc8cb646",
+      "migratedSha256": "562b6b676db5b6c88b8382aff9b0a2b252689918add649995753a36438661df9"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-regression-smoke.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-regression-smoke.spec.ts",
+      "originalSha256": "3c49b33ce47642eebc54cf24a183ae30dcf4715a67932d71aed594e5e11f3d1c",
+      "migratedSha256": "e98812284e0d2a939a986dc60e481d821c5b59c84525dc90b65e9bc13ad3c78f"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-rounded-selection-regression.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-rounded-selection-regression.spec.ts",
+      "originalSha256": "a42386319b155e5875a67ce08e8277c6f9a9b0b956cd5d98582b4663f017b90e",
+      "migratedSha256": "4c4a9e1496a2eafe9d4b152c981ab03c76eb90919a3ce6067d2158fa4dd69cfc"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-scale-break-decision.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-scale-break-decision.spec.ts",
+      "originalSha256": "83bc61aa86c0ae3ba6b1355f14b5b9a4fd029b73848d4bfd9b67972f8337e0f2",
+      "migratedSha256": "a35dcef4f0ef6b7cdd48159580d94916ac10c63b58a68db31473b4876694f23c"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-spreadsheet-number-menu.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-spreadsheet-number-menu.spec.ts",
+      "originalSha256": "5606b834f3e38ae1dd4d8497696a7cf52bd467827a2f25a6aaade339b2d207f5",
+      "migratedSha256": "3b5ed0e5589fbce7d7247e3b1abf96e22f4324545c9364f9716ac5da652c5563"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-stack-algorithm-rules.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-stack-algorithm-rules.spec.ts",
+      "originalSha256": "55d8efc58c840e945472d293b0d009f631256f6ad5417f1c32922487261bfdcd",
+      "migratedSha256": "4bdfb194738f33c50845947c4f629aa88d7e65cf2f9d2123cde0e502185fdd59"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-style-menu-smoke.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-style-menu-smoke.spec.ts",
+      "originalSha256": "6792cb9ed0aa9d45e35b15a122b512b354cad6f748dd3af47086a8cafd114437",
+      "migratedSha256": "90da4d945b0379494b00f3d9f82fd03cf574adfdcd540f59e59ac8904e18dd01"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-visual-baseline.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-visual-baseline.spec.ts",
+      "originalSha256": "baa297b78403f4661f61ff1bbcc8724736e57a35c4f274036125ea32cc7678ce",
+      "migratedSha256": "bb9c634f71e5f1d3cb12ec5ee51e75d05d204ab0d1992ce0813a5c3f4aa84d60"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-cell-edit.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-cell-edit.spec.ts",
+      "originalSha256": "3d4694c605a6adb34735c8c7e475b7265142d85ebbb9c4e00223eb68e2a11878",
+      "migratedSha256": "aa9a6705e9c8b633c1d9c0d443d1b2bdc3088713446ed7d842851e7b9783d506"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-color-hash.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-color-hash.spec.ts",
+      "originalSha256": "eaa24a06aa21f9b9fd91b391ee930306e1eefe72cf50b8bce1d4f862af65b79c",
+      "migratedSha256": "d751bb70c4f001084055ddf3068f33fee49c4ca5d9ff4c4858b851ea86b88556"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-conditional-formatting.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-conditional-formatting.spec.ts",
+      "originalSha256": "352417e828b293ffb201d2cde8ca38e1adcf223e33e1ec04de56ced1555edf00",
+      "migratedSha256": "59d8d104b057feefdea65741614dbd22e0c7a3d1871faa5002da2aca5a4cbf14"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-custom-date-format.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-custom-date-format.spec.ts",
+      "originalSha256": "a01809aeb629a3f651a3ffc2182d16ff868bffea7a664c502da2c64ba8e617fc",
+      "migratedSha256": "a586280160eb0aca2c82ba11b3949dd0be5c4e7a34a7ed73c49f1aece6ed35ab"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "originalSha256": "c0f102fda42086f07117b0eaa070cbd9a98dcbd7dcef7a724234f364771d2321",
+      "migratedSha256": "e93bc9f923fcc46106a39c63e277d3e9c9cf3d060ade9588fd075f0c14487bbf"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-datetime.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-datetime.spec.ts",
+      "originalSha256": "8b12fe59907bdfad8ffb473c582ced544d7bfd905a428cd08ac7a62d63fcca24",
+      "migratedSha256": "8b623f6c6759a52eaf7e40254cff209399d44526213316a04f9892fc25328610"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-empty-rows-columns.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-empty-rows-columns.spec.ts",
+      "originalSha256": "f96499c624463a37ec829dd7776362677466519fdc0436fbdb7ab853fa7b6114",
+      "migratedSha256": "5f7dbced6d1920efd205819d72f974882a0c90ef9bb30f216767a76f673b6b3d"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-formulas.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-formulas.spec.ts",
+      "originalSha256": "8f14566d14be36b7f998d382a04efb9c3deb5bbd19950bb91794adb2c3eaa7a3",
+      "migratedSha256": "7deccb16b2973be38db228e2be6c6fed980ad378eca1a2c8ad38bb2d3128a3b9"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-leading-empty.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-leading-empty.spec.ts",
+      "originalSha256": "7be3202b1ffe6ae217570aac13535e974a782da85ff700d48947bf66c1e9cae8",
+      "migratedSha256": "9cf9a94d4159e6a590bf5dd583e1ddc557aebe019cb3e1687405d9576269d8f8"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-negative-color.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-negative-color.spec.ts",
+      "originalSha256": "2efaf4ff912ce4b37e524e077eec5150bfbeb061a8d8cfdcc8ccf1420af3a222",
+      "migratedSha256": "59d79ee378aee26d60c55754ab3db60d84b8c77dee56a9e7a8886619c6174fae"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts",
+      "originalSha256": "44eb885e0e8918e680dd5f7c5e838903595fd82b4c7d765174c4539b721917a0",
+      "migratedSha256": "3e5975ad518181cae800a97c74c975f4fe4a16c5b6075a6be45537e9f0fc8e8d"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-number-format-matrix.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-matrix.spec.ts",
+      "originalSha256": "27d9a4cc1b2a879c3ee99a7e0f89aa06eb17c69f09605907c330fff5ac237f51",
+      "migratedSha256": "747e1387251c29a7abc1c3450b2cffd62dc984b48f17d94160579662a710160b"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-number-formats.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-formats.spec.ts",
+      "originalSha256": "096edb978bbd3162b205c332bd57c3ac54cfa20130f38ac4a4b3feadf804817c",
+      "migratedSha256": "9e3aaa43773fbd801bdf0b3c9c2eaf743fb8487c32dd1ccd54f4b6f454997664"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-xlsx-time-calculation.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-time-calculation.spec.ts",
+      "originalSha256": "c46cba45e308560aff2b1eda56805f90291930b9f3ccbe9e4bed28757a3fcbb8",
+      "migratedSha256": "b4b9df9acbdd3dabe1c8e091a8e5ac4ac98c7c9a4f5389f9d6f7221666d1fc01"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/categories-data-links-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts",
+      "originalSha256": "10cf21a327eb8151481710b14701a7e9b93c2c6a1bd98a0c864a0343b9002b10",
+      "migratedSha256": "f19091c387601e09764b397f5a84c6d20c69bb16c80ef67c87f4a3d8723de06b"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/cf-profile-recovery.spec.ts",
+      "physicalFile": "framework-tests/component-integration/windows/r7-desktop/cf-profile-recovery.spec.ts",
+      "originalSha256": "7f084691025e5748d7ab4f702439f3419e6a150a54b61228211249074570b675",
+      "migratedSha256": "a7295e29b83e8e6a36db3f01ba4dafc515021f1e7f4bc1e0da53d5fe3c6cbef3"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/chart-family-runtime-smoke.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/chart-family-runtime-smoke.spec.ts",
+      "originalSha256": "7683dbce914116adea614dd8e932b717630af863eff5f99826b571b33f16e9f3",
+      "migratedSha256": "0810cd6ff5e341a7e22cfc35329134c19783b5f12763b54bea0268cd5117ec3f"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/conditional-chart-colors-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts",
+      "originalSha256": "2920a7ffc10b92cb4d76bf30ee102e34d216784fd02dd0310c320937cedbf79b",
+      "migratedSha256": "e8c915c16299f23c504eaeed52e9894b17bd88ecb340bf13facbff7ff3380d14"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/conditional-priority-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/conditional-priority-release.spec.ts",
+      "originalSha256": "d06972eaa551f7928a94986782b737a983eca98432cb1d2b259edfdbd5fdd79e",
+      "migratedSha256": "48111cbcbcdfa830961656fb742332e30364bd6d55109e2b9e22919ee46a7a7c"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/conditional-rule-transitions-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/conditional-rule-transitions-release.spec.ts",
+      "originalSha256": "ab4bfd793784b516cf1bedf89e5db1a5d18ae8cbb3d030af6d8cdfa535377850",
+      "migratedSha256": "36c283392796085f1e1180825332a4f77c974279df6571046acbe2c088dec143"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/copy-style-data-invariants.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts",
+      "originalSha256": "1a778b1397e895670f6e2915868393e384a9e654979367693b3a9c929fcdad8e",
+      "migratedSha256": "e28bb776441090b4d68d159a0e6e9df651996929214b76e826813e342b9ba3a6"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/copy-style-full-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts",
+      "originalSha256": "44526919b2e26d8dbb43772c73c937256e264a9c666a38824a8581349f247204",
+      "migratedSha256": "c8ae7601480413d5be7c0a3fb79ee73b6487e3c4290bc195117589dd3784977d"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/copy-style-incompatible-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/copy-style-incompatible-release.spec.ts",
+      "originalSha256": "6c31b73674728b8bf778243424a4f424fe447135c004947ad934f3631705bed4",
+      "migratedSha256": "5f7866207de9144516f9155d68881a35dc1e841da9cfc8c6ed04f428cd1d75f0"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/copy-style-multiple-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/copy-style-multiple-release.spec.ts",
+      "originalSha256": "e88d20903697034fe48dfa40ac01d6b4b75adbb0856636ad1b35a57e232bac43",
+      "migratedSha256": "279af62a22e953454796ad6ef515730785416fb40659e3efe2040fbee28d707a"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/date-time-import-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/date-time-import-release.spec.ts",
+      "originalSha256": "6032d4c277fd3befbef5ad863274be5c8d277a3583f5fc968e26b0adb8fbae0c",
+      "migratedSha256": "6a4c8fc9db2cd604dca84e4182818aac2100f7710395f22ea74137d9af64a504"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/developer-cf-comments-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts",
+      "originalSha256": "f7ffe35080a7fd030ad2e442b900e77707de7c4795bf896d3cebf99286d6d264",
+      "migratedSha256": "7e664ae1077087d172cb1d767889802e454957e9c716002c1740b912822298b5"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+      "originalSha256": "6f55c725ee2c58375b10a3ef3f3e4ac994914fdbaf108a808b9256b00f848d85",
+      "migratedSha256": "15f475a90e92c38412588021fb02ec534637af75b279c3598a190b7f328bfbf4"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/developer-refresh-comments-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/developer-refresh-comments-release.spec.ts",
+      "originalSha256": "c39a104d7e68704605a1a192c8f7ded20526b155e92d1dd843fa0c874fb82658",
+      "migratedSha256": "341be561fa0667d16309b4557fefa7762aa6c94f4e889b5c9f5dbda3843ea009"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/embedded-font-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/embedded-font-release.spec.ts",
+      "originalSha256": "081b12f88713f80466bfbe9308efb70f955b040c31c7bd8de3b908104ee32aa3",
+      "migratedSha256": "dde06178b30fe2a1c23d301880ae555b850a936a826056d1eec9bd1f1756e9ae"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/excel-1900-compatibility-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/excel-1900-compatibility-release.spec.ts",
+      "originalSha256": "e121897b164728fbb9c471f377f0de0f2a6d07ea2b080b8b5ed925507777fa94",
+      "migratedSha256": "e3f2833a75d401bf88496074f95b4ad713d3a457ec9259172a76718f64a1924a"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/eyedropper-dom-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/eyedropper-dom-release.spec.ts",
+      "originalSha256": "9e54b63af744d8612940db72c193560ad5101b54c6bfa3cd16b636602d933284",
+      "migratedSha256": "6c5309c3ed82aed197d969ccf407fc99b087588d7ff164d23f717bd8d5142069"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/eyedropper-domains-release.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts",
+      "originalSha256": "c32a6a76e3c4366a3d584a6a1f1cae70613285702b28ea5895adb19569f1609b",
+      "migratedSha256": "c58ed793b8143f110fe42929ec73362426f847abccad38c3c639f0c101e386ac"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/formula-entry-native-revalidation.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/formula-entry-native-revalidation.spec.ts",
+      "originalSha256": "687561e785ba63a50511eab10b65bd57f9514122e87ba4bc51ef2b75e2377f5a",
+      "migratedSha256": "462297f85a3295b12802ed6789eb72c6403756fbf111e714667320f1e41f3044"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/formulas-preview-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/formulas-preview-release.spec.ts",
+      "originalSha256": "11972972ba6aade9e0ddf11a6f699f68e5643639b025e68440923b3cf8adc36c",
+      "migratedSha256": "576d0b57873a3d6dd6b337eff16499ad73142bafc2bdd991f6bed4ea09b4fa63"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/free-label-position-regression.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts",
+      "originalSha256": "c66dd0cd45807dcb79fd1f13dadbfd2a4bb34cba9a1227010281474178d2f070",
+      "migratedSha256": "5261bbe829029ca32543fec6b1f2bcd13e2cd844064d2c7bd2a363599acc7795"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/gantt-milestone-date-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/gantt-milestone-date-release.spec.ts",
+      "originalSha256": "9b126964c4cb89f41fdc654a336a73a4ce8efcc9d296a7bd2ab1def8ca690fc6",
+      "migratedSha256": "288486fe0d6874bd9c9001d18d7e25aa72bb45aaea29b9464f985bca1dc52fdf"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/gantt-task-date-selection-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/gantt-task-date-selection-release.spec.ts",
+      "originalSha256": "a935c6ddf364780eab0fc952329bac02c1ee0bbf669ff64367e3c9eff4bbfc96",
+      "migratedSha256": "c987c27714cd7cb9a9b3550d964310c8f342df9f8b87b349692c7174d7bfe3c5"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/grouped-bar-core-runtime.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-core-runtime.spec.ts",
+      "originalSha256": "ccb12afa43995f626cd9ef3b50d4398fc87241cbe5c5ed1a4bfdf0a55139fd04",
+      "migratedSha256": "c11e83609c50df5add5b2e0c035815e2c4705a4f4db287c2f7fa5a5e463bf188"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/grouped-bar-creation-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-creation-regression.spec.ts",
+      "originalSha256": "03bc6b43d62693462d0875a4d5a75a76f6399913128045fed48fa58bff5e9c34",
+      "migratedSha256": "1dc7cc3e15a7ab47757994d74036800c5f1392e7e2b4a7caee56a61ee4e56a2a"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/grouped-bar-data-structure.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-data-structure.spec.ts",
+      "originalSha256": "252da16a6b138b0ba76984e1b874752c5bc22d537d2edddb988e3a6d7fd091b2",
+      "migratedSha256": "8a26b7dbf1305c64ab92b9dcc1a5c52b3151c630e17628f152cf8895de434896"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/grouped-bar-data-transitions.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-data-transitions.spec.ts",
+      "originalSha256": "81acfc79464e1b430ea4d39483a5e956f8f0f0e9c0cc6f1587a7bc3313e990b7",
+      "migratedSha256": "14842b0a9aa07f74a7849561ac85f943838596d9500b7f0d068f0d732ea8dd01"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/grouped-bar-label-composition.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-label-composition.spec.ts",
+      "originalSha256": "245921670d218c42efc456c6197cb41cd9f80653b53c013a4e680f69c060efcf",
+      "migratedSha256": "f8b4a9a4992b7d8c563bae1d0d97de102f2d1e9e9d3fa7b22ee33610c69f5b30"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/grouped-bar-label-group-visibility.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-label-group-visibility.spec.ts",
+      "originalSha256": "614cd76412ff857722d6cf24758e797b0b8aacd7fffa4a9c9fe560bd812ea4f4",
+      "migratedSha256": "ae58ded32a3c1d234cea8d2a60d26cfbced8e8bf08fc6475a3315a750f75c287"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/grouped-bar-labels-legend-table.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-labels-legend-table.spec.ts",
+      "originalSha256": "82e91ebb3eadf839059a61533dc1631e3b7c8746b4a2bf7b1ab9ff186b5e2fbd",
+      "migratedSha256": "fb1299fcd89d7881170aa6c73025ae6cc254c6014ae1f8c5dc88e5fc61785cff"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/grouped-bar-sorting-annotations.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-sorting-annotations.spec.ts",
+      "originalSha256": "870fed75e4049a3b6e2a927d2c5788f95767e6df451240574ea8babe7bced186",
+      "migratedSha256": "698cbb9d423048e13626437d25cd863371f0e64a53b28110fe3fde9df69d9122"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/launch-smoke.spec.ts",
+      "physicalFile": "framework-tests/component-integration/windows/r7-desktop/launch-smoke.spec.ts",
+      "originalSha256": "5b0fb824e5e4f4a41a72934657dfe499500ee51b01726d309fa8d8ed8a00bc1c",
+      "migratedSha256": "6c2fc43bfca12562f039fe6486ed62c3a7def4f40e0022a2d6861ff2ff9b16eb"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/line-arrows-hide-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-arrows-hide-release.spec.ts",
+      "originalSha256": "be5d0671e3ae1a232ba5b419f7eabd43153d213b198f7e20179be4d840eb97d6",
+      "migratedSha256": "6d42aaef0eb525d2af1c1e34e451691b98f93f7cf960d5424d01d2a14681f96b"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/line-arrows-lifecycle-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-arrows-lifecycle-release.spec.ts",
+      "originalSha256": "782286321c23990445ffa13a5163261bd48ec2b29a1f3ca731e2ce8414f23bea",
+      "migratedSha256": "cdb3c15ad634d9a22134bf7ae945ca2ef3996f7d28300f19f60ba2bd58107dc8"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/line-arrows-native-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-arrows-native-release.spec.ts",
+      "originalSha256": "fd95e07ddbe8eb814ecd3e5f8ace2e2f12a65edd91ce4d22f07edfda3562e88e",
+      "migratedSha256": "f58413e712c1573dfff9a42bdb472d11d7e18d6469ec2c8b6391b849ff80458c"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/line-arrows-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts",
+      "originalSha256": "8ef3041265867fcf8d3b2afe0dbbead6ad76d24205ad84b0c9d637ef122848d7",
+      "migratedSha256": "cbc31fd9b68f7296c0aed2383e1bff229e1a084632ee210fd2c87aeff505e725"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/line-arrows-source-contract-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-arrows-source-contract-release.spec.ts",
+      "originalSha256": "77112ae14a98930221c70bcc173267b2d8c00f58810a800066110d2612474c0f",
+      "migratedSha256": "e0e91fb60c2c31b5e9aea5ab658f4f08c4a454646514da81b5c447f2a0732881"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/line-cell-fill-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/line-cell-fill-release.spec.ts",
+      "originalSha256": "d1523b4ee724bec413264cdd2504229a4e58d56998f94e49b14667cf88fe1ab5",
+      "migratedSha256": "1207edf37cedd944a68f2394c17939fe1065bb992eebac6f21e6752bbc5ba4d1"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/line-legend-color-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-legend-color-release.spec.ts",
+      "originalSha256": "523386e5ada57698cacb75e2e14b44c5d9f503ebed0d39f52569d4947071c97e",
+      "migratedSha256": "c7a8214704b7e9dec38d3fff18d29642ec2ef847fb70887e5f6790314d1c644b"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/line-segment-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-segment-release.spec.ts",
+      "originalSha256": "c9eab3fc5ae5c4a895fd2b2270aee115309903907421d78da4fee9de59c31f13",
+      "migratedSha256": "26e5f35fafab06df2e6d6347427e9d8df91a154328664c3fe11db593a6f80f69"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/linked-formula-move-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/linked-formula-move-release.spec.ts",
+      "originalSha256": "0e549fd25ed14dee40623c8cce03fcdd545f0bea060789284addcc7874a4dc98",
+      "migratedSha256": "48412e0c52edce3054453076508163b2731ef8091fac6507b810da883b6b87d7"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/linked-formula-move-state-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/linked-formula-move-state-release.spec.ts",
+      "originalSha256": "2d8b67c23ec25d9b144e6dbfd0c7b8f699d8139fd09aeccc73d31a52ab6b8e3f",
+      "migratedSha256": "193778355d9aa010e22df71982e675fa0a7210277d4063690f04c51bb99b83fe"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/linked-formula-original-example-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/linked-formula-original-example-release.spec.ts",
+      "originalSha256": "23117afa7c82b50397bb9d2c844852ced3cb600982a1deba9ff43cafc7e5e4fb",
+      "migratedSha256": "656a45e443cd740272482198686c4e3e87958aee393d5b6de6c787c9715928d0"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/local-sheet-unavailable-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/local-sheet-unavailable-release.spec.ts",
+      "originalSha256": "5d0e3bab27bb10c2e20a113517669afff3f63805665255a83dfc3af982ec86ee",
+      "migratedSha256": "716a660d26b9d0f8026c5a9ec63d19e9764b43cb9bd47f85018bd890303850f9"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/mac-original-migration-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/mac-original-migration-release.spec.ts",
+      "originalSha256": "11700cb42cb9ea76dcd74c1552fdc15e70345c833ba1dc40a6673a2ef490e19e",
+      "migratedSha256": "b5cce9130f59ecd6cc4acb89226b812daa4cd657817aa8b7742cd8f2bfd16b2e"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/milestone-creation-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/milestone-creation-release.spec.ts",
+      "originalSha256": "13302228a3b963f46b243d4bf15c8d25240792d6dc1c65badab71b188f64d3df",
+      "migratedSha256": "26423e4ac77f70de6ac0455946f4cd677f2c930c04ae0ee4902a182a2201b93f"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/multiline-label-editor-height-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/multiline-label-editor-height-release.spec.ts",
+      "originalSha256": "8633355bcf6b5c7e5a5c0eed19172d8bfe4c8b023021c6f144335d9064ebfff7",
+      "migratedSha256": "5cbffb3609dd75b539b19c6f108ad67dc675e322b5829eeabd6d2b04b5acd977"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/multiline-label-layout-integration-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/multiline-label-layout-integration-release.spec.ts",
+      "originalSha256": "22d70922991e875e68bec19b9d345b8100f100c92a5d6e3f2ec61978a1160688",
+      "migratedSha256": "6c353acd279b4140c943be11bc861c9f00e2d8cc14568773cc9098acf357ddd3"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/multiple-charts-native-identity-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/multiple-charts-native-identity-release.spec.ts",
+      "originalSha256": "ef14b467199aa8ef582a488dffaf0711eb93ca11cf0333d13cb6826c0752ae81",
+      "migratedSha256": "befdf8792a4764a6a008b3f8a3a305497bd2c23cc9cabdcfa363c2713b739da6"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/partial-label-text-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/partial-label-text-release.spec.ts",
+      "originalSha256": "b3b5c408ad9b3f6f1fa255fd443ac4bbeceadd95686c283d77d4b3fca539547a",
+      "migratedSha256": "f8b0db7a7649a1e0ff9181166a0fbdb3b421104bcc4686cb7e8360bff1be282c"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-annotation-delete-history.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-annotation-delete-history.spec.ts",
+      "originalSha256": "6fdb2dfc440b7d644fc73f96969415a63cf448ec8f5400bf63ce754866f1dab5",
+      "migratedSha256": "0836fc069c3089dcf8b1d2f48d5137c4ab0948f8b0e1b58eef1d7d244d26a36e"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-annotation-edit-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-annotation-edit-regression.spec.ts",
+      "originalSha256": "abaef4a96df066ffe3843c50439915796e780129c3b8046e06279259904d161f",
+      "migratedSha256": "84b8ef75773d9d98fefc476b5fe7bad2bb2e55b431fd52041a95bb8bba691d99"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-annotation-lines-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-annotation-lines-regression.spec.ts",
+      "originalSha256": "20eb869a55891768640c6a701f83b5a8df2414c0e122974ec01d5c4a4b6c2b84",
+      "migratedSha256": "1b84cb8bca84598c605be28522c310abcfbbc2de045eecf47371c791aa912f38"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-axis-visibility-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-axis-visibility-regression.spec.ts",
+      "originalSha256": "1995c87cbde320fd7d1b9de29315fdb89b136dc5ac0823ce062460dd34ea600d",
+      "migratedSha256": "07bdf9e5f6c4fc01ed2d5f321bc00831b680169a71e7b32c8eb1d7c894e091ed"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-core-runtime.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-core-runtime.spec.ts",
+      "originalSha256": "b955a3e88d2f6a8a2db4148f70ec2efa153a42d5d20b9afa07a0c3b28bac4a2f",
+      "migratedSha256": "c328268da502dd9d4d34c6f1cf5ae590eef68205dc0363b3354f29ce1bc53761"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-crash-recovery.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/percent-crash-recovery.spec.ts",
+      "originalSha256": "46df61e215b9a8530c24d5682de9b8b1cfa1db96aef6064700c000e3b0a47a0d",
+      "migratedSha256": "9ae12397d2ec523e1a7f722067000bb369454082fe3a3d3b3450b83fabfae748"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-data-table-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-data-table-regression.spec.ts",
+      "originalSha256": "d0006134c22d3bff841c01801979ca15b40ef80896c2abac80a784f81df2f53e",
+      "migratedSha256": "02fd766805a2910edacc2491c54cb908934fa85d39a8a4d0ba5c90f3b6b9e7a3"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-data-undo-redo.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/percent-data-undo-redo.spec.ts",
+      "originalSha256": "c5d80eebe917fd5d0060131173f1e95f52fd843dda910e53fb0affe47cc4df57",
+      "migratedSha256": "1017ab6a173a3abd40b0ab9eb32bd0bfef7889af81c5189037894082394adf6d"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-external-legend-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-external-legend-regression.spec.ts",
+      "originalSha256": "58a6bc1b386218b3ca41f16eaadd6ab5e132a16cd915a4dabac11516f9bf2737",
+      "migratedSha256": "a9b19aac48404d9945490f9f4fe1e79d10692ad563a70a7337407ff645fb9773"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-free-watermark.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-free-watermark.spec.ts",
+      "originalSha256": "a868eda70fbfb0f1113af84b5cff023f6bc56e7e5257cbe6a5ad9290c88cb02d",
+      "migratedSha256": "c07b5ce9bf48185222fd1eccfda72ea02cd7239314cb6478a2911b3eca4488da"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-gap-connector-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-gap-connector-regression.spec.ts",
+      "originalSha256": "fae50bcf160835842494e89982707ea405696b3af04a62185aa2295de2e3af50",
+      "migratedSha256": "5e405fcbcf672e9542b6dddc26dc6cdf0f36955216c08d4933959126496d3dfb"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-grid-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-grid-regression.spec.ts",
+      "originalSha256": "49bd13cf9a85fc54816685d83bc6d74e79b82536244770049fe6667761046d0a",
+      "migratedSha256": "eb1b4b53a7259118b6ce1d8bae06c4d1c62aadbe3faeb10ecf789e5212af5b99"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-label-format-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-label-format-regression.spec.ts",
+      "originalSha256": "4b4229939116ca8f5d50bdd2e20cfa3519c448d6419e51f6aaec9ded68ba566e",
+      "migratedSha256": "9e3dfaa2520b148a9f2940d3e90c9e8bd30d8c7bf22f3b6430644f699bacde38"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-label-layout-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-label-layout-regression.spec.ts",
+      "originalSha256": "655486d0a20ab08fef67459115507ad8a7a984219186f98f6c40069a500c2ec1",
+      "migratedSha256": "1ac0ee52955c464d47bb85dea0c866854e9550c142ccbdffb5873a2e45493b83"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-legend-item-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-legend-item-regression.spec.ts",
+      "originalSha256": "dd9469ee80b310b27b42c1fbb732b82d59ccf729e3c8f2be8cbafb14d14cdb19",
+      "migratedSha256": "2fe09eb00610ed1c6a79e5d9055c6fa3bdf991b7f73681035418af5e0de6b100"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-legend-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-legend-regression.spec.ts",
+      "originalSha256": "30cdd402b681d6ccb879927e5beedcd5c0eaac629c52c3642af6d8023054e75f",
+      "migratedSha256": "e5e6e207b1227007b9d3aece96de3903044529456f0b3fb6cfd263c809b22c7f"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-license-deactivation.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/percent-license-deactivation.spec.ts",
+      "originalSha256": "ab46a220e5e178781721f6500d71577b200eaea3ee7e0f5726b1479237801cb7",
+      "migratedSha256": "4cb4b4f6cecda9ccbb5dc9bfc65cda42132050c5f5353754f7dd34113e899173"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-scale-range-regression.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-scale-range-regression.spec.ts",
+      "originalSha256": "bc6bc1e470c04c1d101ebb7e556a2046e80d78b8e330d609cda0fb1dbbe16342",
+      "migratedSha256": "d63238d3a54ed2cf583e2db7f80317b7e1d50b638f7db9458274415827f36a8c"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-visual-baseline.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-visual-baseline.spec.ts",
+      "originalSha256": "be8ab15a592f817a86a193dc602a78fe84716102c47ad153ec538b50da75dcde",
+      "migratedSha256": "a1719d99e824bf9ceb7b31045a05fb594de421f852463f80a6f7c018f995bd9b"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-xlsx-break-restore.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-xlsx-break-restore.spec.ts",
+      "originalSha256": "0dce51627c55c2134fc687b4f40667cfc3a16524e1e573cc9a759b0e90f8d0ad",
+      "migratedSha256": "f9b91d4d758e6cc156197bcf6ffe0929b049aff6dbce0b8e43a0b3e99c1fbd41"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-xlsx-local-link.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-xlsx-local-link.spec.ts",
+      "originalSha256": "875099654a752f7b5e2fa0f728eeed28358823071e854431fbe30e5061d39ad6",
+      "migratedSha256": "a776105e562ff7a6f35f5756956b51405a4a175754d6153fffe36559b0099c6a"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/percent-xlsx-path-change.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-xlsx-path-change.spec.ts",
+      "originalSha256": "0412605ed5e2230872ff7ccb4fd52b3558f1bc0cb733277b46ee6efde95f52a4",
+      "migratedSha256": "263f3309e300c3f52f503f88203a3b7164d4bd51f94f24ab739cef6aafe35e9d"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/r7-spreadsheet-local-probe.spec.ts",
+      "physicalFile": "framework-tests/component-integration/windows/r7-desktop/r7-spreadsheet-local-probe.spec.ts",
+      "originalSha256": "6a3adb46f9256c20f28f7239430b2bfdb667b40c0cbd4dc6c10964c878a68d77",
+      "migratedSha256": "ae43b01257fa96e94b9b7d28e021bf90214cd0588bebead224728e1108d90557"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/refresh-imported-link-durability-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/refresh-imported-link-durability-release.spec.ts",
+      "originalSha256": "8fe148cf6626dc76f5def391461ac61b259c823b6c44c3b99d8a8512857fc2ae",
+      "migratedSha256": "4c1b7ca3748d1e5b8bc6530ce029056d6bbad85c41b5b170704951e88dea9105"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/slider-ui-smoke.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/slider-ui-smoke.spec.ts",
+      "originalSha256": "f5c276ff336975dbc250aac840fbeaa348764793d6249bc8d31887dd621f1ae5",
+      "migratedSha256": "ab5e347315719dc7427016f2f10f90eedb9ef5ecc4a5c6fa6b3a31f6562f6589"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/source-rebind-width-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/source-rebind-width-release.spec.ts",
+      "originalSha256": "ebdaa8f70cfcdc9b038d9bd2334aafea698101887631ed3f09294de3c846dd2a",
+      "migratedSha256": "40ef41494cb09ed86c54110068bf00dd04f50df6ccd7e9d65b708318042b9986"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/table-alignment-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/table-alignment-release.spec.ts",
+      "originalSha256": "375db8614cdb0617258e49abe4fc4e088eebd6330d64f7c9c3566454accfe52c",
+      "migratedSha256": "2a54f3afcf0bef05ef4538f7f96d0f0db868d5e48bdd26e16f31f6984eb17e46"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/table-resize-regression.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/table-resize-regression.spec.ts",
+      "originalSha256": "1e1434d5e86950b85d18b31ed1dd12bf306ee0e0709fa45ccbace3e237a3df0c",
+      "migratedSha256": "defe717165536b273e0992c1527f0e32ba8fc4fd9e62e839e46546c8b42c476b"
+    },
+    {
+      "legacyFile": "tests/r7-desktop/unavailable-link-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/unavailable-link-release.spec.ts",
+      "originalSha256": "377d701b42b2ac3d98643a989ecedc592e2950a905b09bfbf11bb73b2eedceea",
+      "migratedSha256": "7a0ff670277c34a7b88ce0c2f8b2d37b860aeb2a0f4df379a407c846e52892cb"
+    },
+    {
+      "legacyFile": "tests/r7-macos/bar-persistence.spec.ts",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/bar-persistence.spec.ts",
+      "originalSha256": "5a43297e5e34d3afd36f75f00316283f777ebc0a205b446b8403695c45ed3550",
+      "migratedSha256": "aa73f8dc07a911ec39e3a256a5fd5036d6e2c494f1ced99ae7103d1580484f53"
+    },
+    {
+      "legacyFile": "tests/r7-macos/chart-types.spec.ts",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/chart-types.spec.ts",
+      "originalSha256": "bed0bd9e98913934ec121c3e90b675bb68d6d8715831868cf9f3e3a23edc425c",
+      "migratedSha256": "6e98571e5d1d7024bf0ca7e5f1887428dee5f8a1a6cfde5725d7cd6af989e50e"
+    },
+    {
+      "legacyFile": "tests/r7-macos/formula-display.spec.ts",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/formula-display.spec.ts",
+      "originalSha256": "82f0d4455858c179d89a6e19b943aa04af63f666d78b34c69d1363281d6388b0",
+      "migratedSha256": "80281a8dedd53e08e4f297c8ce010f1ee2d4336b56369ff347e9b18162489b41"
+    },
+    {
+      "legacyFile": "tests/r7-macos/legacy-corpus-conversion.spec.ts",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/legacy-corpus-conversion.spec.ts",
+      "originalSha256": "5d9af68e4d96e006d188146b33faccd1aade2df0fd5273a9024be9367301219d",
+      "migratedSha256": "5cd626fdcc85df38199d31312bd76bc2ab008c3ea2dce9aef54f1db38c374f92"
+    },
+    {
+      "legacyFile": "tests/r7-macos/lifecycle-discard.spec.ts",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/lifecycle-discard.spec.ts",
+      "originalSha256": "b2d97135cca1094717e8b29bd283574aedc8ead81409c4143a246d94f4a7f805",
+      "migratedSha256": "c7dc1525ffc8afdbea44aa92532545237d9fd1cb837b656d90729ba4c9be5b3d"
+    },
+    {
+      "legacyFile": "tests/r7-macos/native-cell-replacement.spec.ts",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/native-cell-replacement.spec.ts",
+      "originalSha256": "74a136e6a33ce634e1cb13ceb9c89dc961ce515026bb9cb87ecafba8869d5ecb",
+      "migratedSha256": "b30cc06c1915053dd501ca970c58f513bd4e19f8eb0a5a85d341ca756575849f"
+    },
+    {
+      "legacyFile": "tests/r7-macos/selection-modifiers.spec.ts",
+      "physicalFile": "product-tests/ui/macos/r7-macos/selection-modifiers.spec.ts",
+      "originalSha256": "4f7fa0f69277745778a9b836c6bb5ecfc86bda2974aedde8b803f7f2cc516ca5",
+      "migratedSha256": "80936cf91875876aca483b00dca6961aff3117c3984a76ab5f96a8138e50d9bc"
+    },
+    {
+      "legacyFile": "tests/unit/async-subprocess.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/async-subprocess.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/macos/unit/async-subprocess.spec.ts",
+        "shared-tests/shared/unit/async-subprocess.support.ts"
+      ],
+      "originalSha256": "e5e916da98b9c0dd7ff903e839c35ad8f1f9074f1be72f1edfae6a101a68829b",
+      "migratedSha256": "66d2738e9863b8a8d8c7a2193756262447b743a4e1e885840f2553d331bd9c62",
+      "parts": [
+        {
+          "file": "framework-tests/component-integration/shared/unit/async-subprocess.spec.ts",
+          "sha256": "66d2738e9863b8a8d8c7a2193756262447b743a4e1e885840f2553d331bd9c62"
+        },
+        {
+          "file": "framework-tests/component-integration/macos/unit/async-subprocess.spec.ts",
+          "sha256": "ec70e096e3c0bfbe6a10e3a70904d6fc98621815171ab48c34bf490c410882ec"
+        },
+        {
+          "file": "shared-tests/shared/unit/async-subprocess.support.ts",
+          "sha256": "1d7c6baa033f8636bcdbb1f02096e4b48f4cfa1bd0a7d59080228f56425e8179"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/fixtures/legacy-conversion-corpus.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/fixtures/legacy-conversion-corpus.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/shared/unit/fixtures/legacy-conversion-corpus.spec.ts",
+        "shared-tests/shared/unit/fixtures/legacy-conversion-corpus.support.ts"
+      ],
+      "originalSha256": "719437700ccb4c042022b9e2446d06465fb54de34787eaf666c3c20c476f9f82",
+      "migratedSha256": "1a5c4c8fcdf0bfd0abecd8eb3d9bfb0985e5444bdfce205368f55e5c6de17f6a",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/fixtures/legacy-conversion-corpus.spec.ts",
+          "sha256": "1a5c4c8fcdf0bfd0abecd8eb3d9bfb0985e5444bdfce205368f55e5c6de17f6a"
+        },
+        {
+          "file": "framework-tests/component-integration/shared/unit/fixtures/legacy-conversion-corpus.spec.ts",
+          "sha256": "9788dd563fae24f7b9204950a885d7dbc30a50f0467a9c1e4b1f72faeadbb782"
+        },
+        {
+          "file": "shared-tests/shared/unit/fixtures/legacy-conversion-corpus.support.ts",
+          "sha256": "89bb903a88bbdb16516460c0029b3889d861f40068f5d5b9493e701b4473799a"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/framework/async-dependencies.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/framework/async-dependencies.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/shared/unit/framework/async-dependencies.spec.ts",
+        "framework-tests/static-contract/shared/unit/framework/async-dependencies.spec.ts",
+        "shared-tests/shared/unit/framework/async-dependencies.support.ts"
+      ],
+      "originalSha256": "cdc775d454c95ee05d99cf7bd891bfcd95a61834786a805f935b38eabc76f429",
+      "migratedSha256": "d5948ca9108480c6852af725d30c99eb6be1b04262e194c40ef67a2d96d17582",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/framework/async-dependencies.spec.ts",
+          "sha256": "d5948ca9108480c6852af725d30c99eb6be1b04262e194c40ef67a2d96d17582"
+        },
+        {
+          "file": "framework-tests/component-integration/shared/unit/framework/async-dependencies.spec.ts",
+          "sha256": "478754bd9e2f0c2e777346a44b31c58b579690aeabd7838bbaab1ed7e1b0a7ff"
+        },
+        {
+          "file": "framework-tests/static-contract/shared/unit/framework/async-dependencies.spec.ts",
+          "sha256": "508d7e92095190fe114a41408612ac26d70cd696510c1a87f675e736ccca9209"
+        },
+        {
+          "file": "shared-tests/shared/unit/framework/async-dependencies.support.ts",
+          "sha256": "c1554ddd0c3fc6a2b9accc82132cc9a0c20ab4758974e2443d0d02f60b8e5d48"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/framework/mac-evidence-verifier.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/mac-evidence-verifier.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/macos/unit/framework/mac-evidence-verifier.spec.ts",
+        "shared-tests/shared/unit/framework/mac-evidence-verifier.support.ts"
+      ],
+      "originalSha256": "f53a0d9d3cb60091e0fc2f46e80319a5b8098790d1ed29d92f344738a2e13b4e",
+      "migratedSha256": "00ef01e4c9859bcf40f7c8a5c2d7746a2c50bc8ce9674040e79a33de9e338a80",
+      "parts": [
+        {
+          "file": "framework-tests/component-integration/shared/unit/framework/mac-evidence-verifier.spec.ts",
+          "sha256": "00ef01e4c9859bcf40f7c8a5c2d7746a2c50bc8ce9674040e79a33de9e338a80"
+        },
+        {
+          "file": "framework-tests/component-integration/macos/unit/framework/mac-evidence-verifier.spec.ts",
+          "sha256": "eac09a315f91f40b612b6eaedd91ffd1c2033552dfe3fee5838a46388a495644"
+        },
+        {
+          "file": "shared-tests/shared/unit/framework/mac-evidence-verifier.support.ts",
+          "sha256": "e42d4dbd7790c1fe018c15f685fbd19798f6b4ef95ed3448e13128d29d9c67c8"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/framework/markdown-graph.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/markdown-graph.spec.ts",
+      "additionalFiles": [
+        "framework-tests/static-contract/shared/unit/framework/markdown-graph.spec.ts"
+      ],
+      "originalSha256": "348ea7077b3801e9077f106156f3b55c28e78bca480285843bebe299ecc47c3b",
+      "migratedSha256": "5fa5fbf767d463727c30bf893eff248acb0f5959ac4d09259d0be35c0a318096",
+      "parts": [
+        {
+          "file": "framework-tests/component-integration/shared/unit/framework/markdown-graph.spec.ts",
+          "sha256": "5fa5fbf767d463727c30bf893eff248acb0f5959ac4d09259d0be35c0a318096"
+        },
+        {
+          "file": "framework-tests/static-contract/shared/unit/framework/markdown-graph.spec.ts",
+          "sha256": "4856c13baf2fae3d63775a667bffcc0eae1b7c8708b4e7c3c3bfb3670c493d16"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/ms-cf-artifact-verifier.spec.ts",
+      "physicalFile": "framework-tests/component-integration/shared/unit/ms-cf-artifact-verifier.spec.ts",
+      "additionalFiles": [
+        "framework-tests/unit/shared/unit/ms-cf-artifact-verifier.spec.ts",
+        "shared-tests/shared/unit/ms-cf-artifact-verifier.support.ts"
+      ],
+      "originalSha256": "f274f5192cf2512f14856edcf5905ed90fc7123e4f91cea45a268bd43bf592fb",
+      "migratedSha256": "3955ed00fbfd3912bef0424ddc1e682fa335e075fa19c16f434f85f97ea11aa0",
+      "parts": [
+        {
+          "file": "framework-tests/component-integration/shared/unit/ms-cf-artifact-verifier.spec.ts",
+          "sha256": "3955ed00fbfd3912bef0424ddc1e682fa335e075fa19c16f434f85f97ea11aa0"
+        },
+        {
+          "file": "framework-tests/unit/shared/unit/ms-cf-artifact-verifier.spec.ts",
+          "sha256": "0d41e44ee057262162dd82875adfd2b4fa204f7bd50e1a55b1ef1e4d9cfb6b9b"
+        },
+        {
+          "file": "shared-tests/shared/unit/ms-cf-artifact-verifier.support.ts",
+          "sha256": "29ea4db1a753fc538bae3fd712c635d7b042b9864cd36d435a659024c8355c8c"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/ms-macos-save-restart.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-macos-save-restart.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/shared/unit/ms-macos-save-restart.spec.ts",
+        "shared-tests/shared/unit/ms-macos-save-restart.support.ts"
+      ],
+      "originalSha256": "a8a969ef631d2cc60c2a669898695c552a8b53d20842da63c0a4989336968e18",
+      "migratedSha256": "6cdafde72dff455feac42bdfc135199a71ad9611d9d21f427802b9aa414d3141",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/ms-macos-save-restart.spec.ts",
+          "sha256": "6cdafde72dff455feac42bdfc135199a71ad9611d9d21f427802b9aa414d3141"
+        },
+        {
+          "file": "framework-tests/component-integration/shared/unit/ms-macos-save-restart.spec.ts",
+          "sha256": "d555da5fbbd63ebc35b51f9c8780d9e7b5ebf9d07265f5745659b0b3f2aaccb7"
+        },
+        {
+          "file": "shared-tests/shared/unit/ms-macos-save-restart.support.ts",
+          "sha256": "f35707fbaf85a26a0567f33ee24bd19d3f9915358033160830f62fe9a6d2cfbd"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/multiline-label-evaluate-syntax.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/multiline-label-evaluate-syntax.spec.ts",
+      "additionalFiles": [
+        "framework-tests/static-contract/shared/unit/multiline-label-evaluate-syntax.spec.ts"
+      ],
+      "originalSha256": "5af1f67ba02c4f0dd4bdd2355d18faae79ae123326e6f7623ac62269d9683cbb",
+      "migratedSha256": "dbb0eec7a22d47bb71b09fbe0fa2b0f9330405053b9a2e938264a56460010ab9",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/multiline-label-evaluate-syntax.spec.ts",
+          "sha256": "dbb0eec7a22d47bb71b09fbe0fa2b0f9330405053b9a2e938264a56460010ab9"
+        },
+        {
+          "file": "framework-tests/static-contract/shared/unit/multiline-label-evaluate-syntax.spec.ts",
+          "sha256": "d1397562bd54648cb81e3b134128a3ad240161c786d023b59affcf97e8b44f7f"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/r7/mac-candidate-hang-runner.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-hang-runner.spec.ts",
+      "additionalFiles": [
+        "framework-tests/static-contract/shared/unit/r7/mac-candidate-hang-runner.spec.ts",
+        "shared-tests/shared/unit/r7/mac-candidate-hang-runner.support.ts"
+      ],
+      "originalSha256": "1af03ead7e5dbea0fc7f3f12468284ed197ef3e043c7aba23c36c301f24a4411",
+      "migratedSha256": "5646139739cd5cdc093c624e3045f28d43ea58edc9e386533514c0047cc1676a",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/r7/mac-candidate-hang-runner.spec.ts",
+          "sha256": "5646139739cd5cdc093c624e3045f28d43ea58edc9e386533514c0047cc1676a"
+        },
+        {
+          "file": "framework-tests/static-contract/shared/unit/r7/mac-candidate-hang-runner.spec.ts",
+          "sha256": "f76e7d13218500d978e46e279fda1c2ea673cea9395c57c688122794d276b65e"
+        },
+        {
+          "file": "shared-tests/shared/unit/r7/mac-candidate-hang-runner.support.ts",
+          "sha256": "3fef4b8dd7f8136a3ff58ad07b226b1a0cdb8e138417fb1721a6d0d5ec467a7f"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/r7/mac-candidate-run-audit.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-run-audit.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/shared/unit/r7/mac-candidate-run-audit.spec.ts",
+        "shared-tests/shared/unit/r7/mac-candidate-run-audit.support.ts"
+      ],
+      "originalSha256": "21e97d5bf492cd94de818db1621b1ca498a07f1d4521c825e0e705fdf975ebf5",
+      "migratedSha256": "474af25bab18bb219ae27a5f47ba5e51ef91aa750d34177b31c2b0c6caf6d7df",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/r7/mac-candidate-run-audit.spec.ts",
+          "sha256": "474af25bab18bb219ae27a5f47ba5e51ef91aa750d34177b31c2b0c6caf6d7df"
+        },
+        {
+          "file": "framework-tests/component-integration/shared/unit/r7/mac-candidate-run-audit.spec.ts",
+          "sha256": "bfcaeadc04a55b3d0923faad53844b5cae5dbc5e2b359a605c80edfca5cdc35d"
+        },
+        {
+          "file": "shared-tests/shared/unit/r7/mac-candidate-run-audit.support.ts",
+          "sha256": "552b781ffe90bd567853c8074b286ba8283bf1b293d2cefabf9ab6f718f9571c"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/r7/macos-application.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-application.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/shared/unit/r7/macos-application.spec.ts",
+        "shared-tests/shared/unit/r7/macos-application.support.ts"
+      ],
+      "originalSha256": "47b318fc70d3403dc719ac2efcf0cf191dd3c010facf40badf049c6948e2052e",
+      "migratedSha256": "c2c889400c76fef931cb3ad3bf0411e919b6caf0c80ffa1db417e90493757362",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/r7/macos-application.spec.ts",
+          "sha256": "c2c889400c76fef931cb3ad3bf0411e919b6caf0c80ffa1db417e90493757362"
+        },
+        {
+          "file": "framework-tests/component-integration/shared/unit/r7/macos-application.spec.ts",
+          "sha256": "378fdfd740716369b2c7f6c3e1253b309a37795e96fcd76a924969eddd50a563"
+        },
+        {
+          "file": "shared-tests/shared/unit/r7/macos-application.support.ts",
+          "sha256": "01df899bc847b89e5e18ef77ad89354ffe881fb01ca02c2bd3cd9bd65560dca8"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/r7/r7-application.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/r7-application.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/shared/unit/r7/r7-application.spec.ts",
+        "shared-tests/shared/unit/r7/r7-application.support.ts"
+      ],
+      "originalSha256": "6428183f0e809b4796c6b923ed739ae6e719a74f7f464511db0f678a1310aa7d",
+      "migratedSha256": "311ad99636fe377f58f37408440ed894b7c541fb94c2f9b231297e5cf23af3a8",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/r7/r7-application.spec.ts",
+          "sha256": "311ad99636fe377f58f37408440ed894b7c541fb94c2f9b231297e5cf23af3a8"
+        },
+        {
+          "file": "framework-tests/component-integration/shared/unit/r7/r7-application.spec.ts",
+          "sha256": "8264a4018e53da49c531ddb0051a44ed68dd2f994f270a2487139fe3984d7e8a"
+        },
+        {
+          "file": "shared-tests/shared/unit/r7/r7-application.support.ts",
+          "sha256": "dc5334c6cb02c98d28b73329c770d11e9f4380f5308fbbe198bf94c18f1608fa"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/bar-algorithm-inventory.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-algorithm-inventory.spec.ts",
+      "additionalFiles": [
+        "product-tests/static-contract/shared/unit/scenarios/bar-algorithm-inventory.spec.ts"
+      ],
+      "originalSha256": "8dbfafb4fb1b0213a5ca28ae0a85aceaa1dd160cb61b76a43622a94012041967",
+      "migratedSha256": "1e0fbdc71c4f141fabdfc22173140a115805a6f0959da8487bdc90ffc73a06e1",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/scenarios/bar-algorithm-inventory.spec.ts",
+          "sha256": "1e0fbdc71c4f141fabdfc22173140a115805a6f0959da8487bdc90ffc73a06e1"
+        },
+        {
+          "file": "product-tests/static-contract/shared/unit/scenarios/bar-algorithm-inventory.spec.ts",
+          "sha256": "fe919fb8f57b70ee41c1fef67b6b9dab83633c29b9cd1239abf78a78f8547a76"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/bar-regression-runner.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-regression-runner.spec.ts",
+      "additionalFiles": [
+        "framework-tests/component-integration/shared/unit/scenarios/bar-regression-runner.spec.ts"
+      ],
+      "originalSha256": "0de2136243d3ca21de963e3080bf3cd637b70fa67e24537d40390e0fe5df0613",
+      "migratedSha256": "513af3d66ea8689199ca500b5d365643af62be6f4d9c054ae920ce0deda71f07",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/scenarios/bar-regression-runner.spec.ts",
+          "sha256": "513af3d66ea8689199ca500b5d365643af62be6f4d9c054ae920ce0deda71f07"
+        },
+        {
+          "file": "framework-tests/component-integration/shared/unit/scenarios/bar-regression-runner.spec.ts",
+          "sha256": "4dfbfcc1d80fbce0da195f29c14923a5e9692c3e0df8538507963b4a5a0d887c"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/chart-type-catalog.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/chart-type-catalog.spec.ts",
+      "additionalFiles": [
+        "product-tests/static-contract/shared/unit/scenarios/chart-type-catalog.spec.ts"
+      ],
+      "originalSha256": "6f83d4bba486cf9891143aaea5ae4e7c819f0211571b6e456017090484553964",
+      "migratedSha256": "c9ec41a52db8c60ffe0867bf378eff13b738cefe06d197b6a9c4c5b272db8756",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/scenarios/chart-type-catalog.spec.ts",
+          "sha256": "c9ec41a52db8c60ffe0867bf378eff13b738cefe06d197b6a9c4c5b272db8756"
+        },
+        {
+          "file": "product-tests/static-contract/shared/unit/scenarios/chart-type-catalog.spec.ts",
+          "sha256": "b48cd2a27a2806987bada4ae67350aa1ff4a196fd43ace34da8cd277c72916a4"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/grouped-bar-pilot.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/grouped-bar-pilot.spec.ts",
+      "additionalFiles": [
+        "product-tests/static-contract/shared/unit/scenarios/grouped-bar-pilot.spec.ts"
+      ],
+      "originalSha256": "67bed6907f37ee96b9b865f582bc9643e0f321559cd66aa7436ee931f1fa9df0",
+      "migratedSha256": "c0d40322a51e8e7bc4072b5673ea0fdf9a53d34da3b4c961f99f7749f6ade78b",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/scenarios/grouped-bar-pilot.spec.ts",
+          "sha256": "c0d40322a51e8e7bc4072b5673ea0fdf9a53d34da3b4c961f99f7749f6ade78b"
+        },
+        {
+          "file": "product-tests/static-contract/shared/unit/scenarios/grouped-bar-pilot.spec.ts",
+          "sha256": "e69d4d1f79fc970970e231b560c188fc5bdfdbd31ff4a47c99452c842599ca5b"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/grouped-bar-reuse-catalog.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/grouped-bar-reuse-catalog.spec.ts",
+      "additionalFiles": [
+        "product-tests/static-contract/shared/unit/scenarios/grouped-bar-reuse-catalog.spec.ts"
+      ],
+      "originalSha256": "f9ae8c91b40aa09b11cee24349bf023e2e80bbaf30affa0732d30fe57969cf4b",
+      "migratedSha256": "5985b09a9fdebfdfd61e552ab7219f95590a6d99927e27a66ccd65a4994bf0ba",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/scenarios/grouped-bar-reuse-catalog.spec.ts",
+          "sha256": "5985b09a9fdebfdfd61e552ab7219f95590a6d99927e27a66ccd65a4994bf0ba"
+        },
+        {
+          "file": "product-tests/static-contract/shared/unit/scenarios/grouped-bar-reuse-catalog.spec.ts",
+          "sha256": "548a715be8c97744e59c9e710be3189f7061496015af4d84e2ba1a8a545b922d"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/license-expiry-contract.spec.ts",
+      "physicalFile": "product-tests/unit/shared/unit/scenarios/license-expiry-contract.spec.ts",
+      "additionalFiles": [
+        "shared-tests/shared/unit/scenarios/license-expiry-contract.support.ts"
+      ],
+      "originalSha256": "2f6d558fe561ef6a0c66edb04c0c4f969db832a20930c788475aed98571c636b",
+      "migratedSha256": "9b62d1328012a60cd5838661ec4ff2188d835032980269e577ad3ab0d115702b",
+      "parts": [
+        {
+          "file": "product-tests/unit/shared/unit/scenarios/license-expiry-contract.spec.ts",
+          "sha256": "9b62d1328012a60cd5838661ec4ff2188d835032980269e577ad3ab0d115702b"
+        },
+        {
+          "file": "shared-tests/shared/unit/scenarios/license-expiry-contract.support.ts",
+          "sha256": "aa66d848a07075220ea804965174a91b90ade8d156771f6f9431884bf4dd36d4"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/percent-pilot.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/percent-pilot.spec.ts",
+      "additionalFiles": [
+        "product-tests/static-contract/shared/unit/scenarios/percent-pilot.spec.ts"
+      ],
+      "originalSha256": "c3a4685b77affcd0e9b4dcfb65b5bc6c10b751818b54eff65a59102064d89fc6",
+      "migratedSha256": "149cf8494f7f31676eb86336fe37eeaa6f612819b8ddd5619db5993b91fe27eb",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/scenarios/percent-pilot.spec.ts",
+          "sha256": "149cf8494f7f31676eb86336fe37eeaa6f612819b8ddd5619db5993b91fe27eb"
+        },
+        {
+          "file": "product-tests/static-contract/shared/unit/scenarios/percent-pilot.spec.ts",
+          "sha256": "0c7de1b3cd9f642f1a8a382bcc1f6041da4a92497dec2b678b0f3505de4f1170"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/scenarios/percent-reuse-catalog.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/percent-reuse-catalog.spec.ts",
+      "additionalFiles": [
+        "product-tests/static-contract/shared/unit/scenarios/percent-reuse-catalog.spec.ts"
+      ],
+      "originalSha256": "fca0ff9e30cab25bc97bf33b18fb4360dde30153aea090bb68fb507e318e8c3d",
+      "migratedSha256": "489dcd99fd504494327187dd2e38a7266507311821eee5260039060fb15403af",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/scenarios/percent-reuse-catalog.spec.ts",
+          "sha256": "489dcd99fd504494327187dd2e38a7266507311821eee5260039060fb15403af"
+        },
+        {
+          "file": "product-tests/static-contract/shared/unit/scenarios/percent-reuse-catalog.spec.ts",
+          "sha256": "877305b8becbabf6db37f061f13cae64d6581ee302e02a1ff7db10c1739e5fa6"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/unit/warning-observer.spec.ts",
+      "physicalFile": "framework-tests/unit/shared/unit/warning-observer.spec.ts",
+      "additionalFiles": [
+        "framework-tests/static-contract/shared/unit/warning-observer.spec.ts",
+        "shared-tests/shared/unit/warning-observer.support.ts"
+      ],
+      "originalSha256": "96fe782aba1e44a49408755f29681ee66cd4efd05d237e7905e60d1d8a207cd5",
+      "migratedSha256": "f9a389d3e37110ab7cca391cc40c85e6adae8c7b1e903cf7c4b87b5172228f2d",
+      "parts": [
+        {
+          "file": "framework-tests/unit/shared/unit/warning-observer.spec.ts",
+          "sha256": "f9a389d3e37110ab7cca391cc40c85e6adae8c7b1e903cf7c4b87b5172228f2d"
+        },
+        {
+          "file": "framework-tests/static-contract/shared/unit/warning-observer.spec.ts",
+          "sha256": "b31137528b9aed8e97af103cf45e9f72188b91c38452716c112b361238c56abc"
+        },
+        {
+          "file": "shared-tests/shared/unit/warning-observer.support.ts",
+          "sha256": "88aa4d3dce35a3f60b41c1e80228c7f706e22aae1b52cc76b91d22dd14191009"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-license-expiry.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-license-expiry.spec.ts",
+      "additionalFiles": [
+        "product-tests/e2e/windows/r7-desktop/bar-license-expiry.spec.ts",
+        "shared-tests/windows/r7-desktop/bar-license-expiry.support.ts"
+      ],
+      "originalSha256": "9f4e5bde0616a2fb6a7d30d9027c86a32443e1e417374751c95f469be99ad224",
+      "migratedSha256": "d8860afc80f1f4e665e1fcd789933ff35a6704428f56616cfc257975aac1e734",
+      "parts": [
+        {
+          "file": "product-tests/ui/windows/r7-desktop/bar-license-expiry.spec.ts",
+          "sha256": "d8860afc80f1f4e665e1fcd789933ff35a6704428f56616cfc257975aac1e734"
+        },
+        {
+          "file": "product-tests/e2e/windows/r7-desktop/bar-license-expiry.spec.ts",
+          "sha256": "33c8563d21551537f28903037ecaa95f5bcf6b0ff82b4f89143eaab25a8baec6"
+        },
+        {
+          "file": "shared-tests/windows/r7-desktop/bar-license-expiry.support.ts",
+          "sha256": "f486420e070a34c94a7ea5fa8829c200ef97c89b925a923777518afce7d66e8c"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+      "additionalFiles": [
+        "product-tests/e2e/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+        "shared-tests/windows/r7-desktop/bar-opened-excel-workbook-link.support.ts"
+      ],
+      "originalSha256": "8cf8e1a8bb272052005d2c3425611f4aa10c464e6b576ee12c2271799bb0a6f7",
+      "migratedSha256": "c0652b0dbf4603b45c83685c187e93c3f785f236f27f2a308e6ce3ea9acc39d7",
+      "parts": [
+        {
+          "file": "product-tests/ui/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+          "sha256": "c0652b0dbf4603b45c83685c187e93c3f785f236f27f2a308e6ce3ea9acc39d7"
+        },
+        {
+          "file": "product-tests/e2e/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+          "sha256": "ed62fdb88be06b87b9aaab0b6b4ca57abe019c22c0c9dc16f05167c271b92c9d"
+        },
+        {
+          "file": "shared-tests/windows/r7-desktop/bar-opened-excel-workbook-link.support.ts",
+          "sha256": "16ce4d7ec3d19f2df1a0d75a5f984239a91640e2083211d4dac93009ffb7f67b"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/r7-desktop/bar-rounded-percent-regression.spec.ts",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-rounded-percent-regression.spec.ts",
+      "additionalFiles": [
+        "product-tests/e2e/windows/r7-desktop/bar-rounded-percent-regression.spec.ts",
+        "shared-tests/windows/r7-desktop/bar-rounded-percent-regression.support.ts"
+      ],
+      "originalSha256": "bc311f4e682d82f44fd011aa9d07448bea7b120a20d7a6b5fe7e3448fabe5aeb",
+      "migratedSha256": "3e0b29df903882e3867f5d0afd497a7b18eb4a55c931d4743a8208fec00f71b3",
+      "parts": [
+        {
+          "file": "product-tests/ui/windows/r7-desktop/bar-rounded-percent-regression.spec.ts",
+          "sha256": "3e0b29df903882e3867f5d0afd497a7b18eb4a55c931d4743a8208fec00f71b3"
+        },
+        {
+          "file": "product-tests/e2e/windows/r7-desktop/bar-rounded-percent-regression.spec.ts",
+          "sha256": "fe5d218769c74f87f9e588b2bbe92e964001c97e743ae0ed653eb7a036981d43"
+        },
+        {
+          "file": "shared-tests/windows/r7-desktop/bar-rounded-percent-regression.support.ts",
+          "sha256": "05572b193a2d149b483f9e436b0ed8ce71ae0f1381ee4cb4db4af8e3146441bf"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/r7-desktop/cf-four-host-release.spec.ts",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/cf-four-host-release.spec.ts",
+      "additionalFiles": [
+        "product-tests/ui/windows/r7-desktop/cf-four-host-release.spec.ts",
+        "shared-tests/windows/r7-desktop/cf-four-host-release.support.ts"
+      ],
+      "originalSha256": "eb2de042e81989bd87c08a8e3bb8c777746df85461ea23380e85c931e4709830",
+      "migratedSha256": "3c1a16d2cd847b09c991770f576c668a13cf1aaf33d3f9ad055235bf30031b10",
+      "parts": [
+        {
+          "file": "product-tests/component-integration/windows/r7-desktop/cf-four-host-release.spec.ts",
+          "sha256": "3c1a16d2cd847b09c991770f576c668a13cf1aaf33d3f9ad055235bf30031b10"
+        },
+        {
+          "file": "product-tests/ui/windows/r7-desktop/cf-four-host-release.spec.ts",
+          "sha256": "f496591817cb786d572d0dce47be7ba56eb717d8c122e9633486e964710e4f47"
+        },
+        {
+          "file": "shared-tests/windows/r7-desktop/cf-four-host-release.support.ts",
+          "sha256": "6a7c4904770d5043b5fa11ca642aa2b142c5157a297f67bf298fde6c05976d3a"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/r7-desktop/eyedropper-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts",
+      "additionalFiles": [
+        "product-tests/ui/windows/r7-desktop/eyedropper-release.spec.ts",
+        "shared-tests/windows/r7-desktop/eyedropper-release.support.ts"
+      ],
+      "originalSha256": "900e795f58f4a84beabde1752a8fbc30c65c6f72e4c1b166e769996cdf418063",
+      "migratedSha256": "0be8c622e158173da81a008367bc2c88185e1fe71445e6c568276d30d3c5303e",
+      "parts": [
+        {
+          "file": "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts",
+          "sha256": "0be8c622e158173da81a008367bc2c88185e1fe71445e6c568276d30d3c5303e"
+        },
+        {
+          "file": "product-tests/ui/windows/r7-desktop/eyedropper-release.spec.ts",
+          "sha256": "b306e0ea71b99dd583fb056bc9e11c1966f8ec7d87d57c1f31cab539055298c6"
+        },
+        {
+          "file": "shared-tests/windows/r7-desktop/eyedropper-release.support.ts",
+          "sha256": "009bee86873a86da27243dc5e8e2766f6d5faf00dbd1b65967e0ff49405c2d49"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/r7-desktop/migration-size-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/migration-size-release.spec.ts",
+      "additionalFiles": [
+        "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts",
+        "shared-tests/windows/r7-desktop/migration-size-release.support.ts"
+      ],
+      "originalSha256": "770ce6662470f194b3fdf854b9ab5c1415f8e3c0f52a1ebb86963d0c632b1940",
+      "migratedSha256": "4c398213c30db4b2b475f41d8f5dce1221d206ef6bae3da0cfd82f5f234bb1e7",
+      "parts": [
+        {
+          "file": "product-tests/e2e/windows/r7-desktop/migration-size-release.spec.ts",
+          "sha256": "4c398213c30db4b2b475f41d8f5dce1221d206ef6bae3da0cfd82f5f234bb1e7"
+        },
+        {
+          "file": "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts",
+          "sha256": "bd9df9921fb65879435b3970cee9d929573abb4df214e1a4ed74615d8c75df3a"
+        },
+        {
+          "file": "shared-tests/windows/r7-desktop/migration-size-release.support.ts",
+          "sha256": "b63c6bb67f0e7e399bf72a856e904173ae481c905226639a6213c1efdc865214"
+        }
+      ]
+    },
+    {
+      "legacyFile": "tests/r7-macos/data-format-import.spec.ts",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/data-format-import.spec.ts",
+      "additionalFiles": [
+        "product-tests/component-integration/macos/r7-macos/data-format-import.spec.ts",
+        "shared-tests/macos/r7-macos/data-format-import.support.ts"
+      ],
+      "originalSha256": "11e8f6713567262881379768b1855a7836bc4d7496050b3eb8d3e126296ad833",
+      "migratedSha256": "6e61cf34b55f67da5520d4a5df5d0328c4fadbef3b53a5f1bb2bdd27ba4f3a1e",
+      "parts": [
+        {
+          "file": "product-tests/e2e/macos/r7-macos/data-format-import.spec.ts",
+          "sha256": "6e61cf34b55f67da5520d4a5df5d0328c4fadbef3b53a5f1bb2bdd27ba4f3a1e"
+        },
+        {
+          "file": "product-tests/component-integration/macos/r7-macos/data-format-import.spec.ts",
+          "sha256": "e8b9680c5f67dd1aad63db9b10a397d9f9ef33a38550ed546d358016b231dc34"
+        },
+        {
+          "file": "shared-tests/macos/r7-macos/data-format-import.support.ts",
+          "sha256": "47bdb5b934a2b5bfbc3167a088a5cc73c4d03b5dd77be35a28ff10bd2a2fafaf"
+        }
+      ]
+    }
+  ]
+}

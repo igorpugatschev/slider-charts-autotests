@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "command": "npm run test:r7:grouped-bar:data-structure",
+  "result": "PASS",
+  "rules": {
+    "BAR-A013": {
+      "result": "PASS",
+      "transition": "две серии → добавить третью → сохранить → повторно открыть → удалить третью",
+      "userOracle": "Новая строка компактного листа создаёт отдельную серию с тем же названием и значениями; удаление возвращает исходные две серии."
+    },
+    "BAR-A014": {
+      "result": "PASS",
+      "transition": "две категории → добавить третью → сохранить → повторно открыть → удалить третью",
+      "userOracle": "Новый столбец компактного листа создаёт категорию с двумя исходными сериями; удаление возвращает исходные категории без перестановки серий."
+    }
+  },
+  "runtimeManifest": "artifacts/groupedBar-data-structure-1788158721786.json",
+  "presentation": "artifacts/groupedBar-data-structure-1788158721786.pptx",
+  "presentationSha256": "743C884312BAF431891094A8527D351B6505D35D86F1EC8FDFA8D7B57B837640",
+  "processCleanup": "PASS"
+}

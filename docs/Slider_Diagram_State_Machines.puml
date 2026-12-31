@@ -1,0 +1,43 @@
+@startuml
+title Slider Diagram - State Machines
+state "Editor lifecycle" as EditorLifecycle {
+  [*] --> Created
+  Created --> WebViewInitializing
+  WebViewInitializing --> WaitingForLoaded
+  WaitingForLoaded --> Active : loaded
+  WaitingForLoaded --> QueuedMessages : config before loaded
+  QueuedMessages --> Active : flush queue
+  Active --> Reloading : WebView reset
+  Reloading --> Active : replay cached config
+  Active --> Disposing : closingWindow/dispose
+  Disposing --> Disposed
+  Disposed --> [*]
+}
+state "Linked data status" as LinkedData {
+  [*] --> Unlinked
+  Unlinked --> Linked
+  Linked --> Checking
+  Checking --> NoChanges : no_changes
+  Checking --> UserChanged : user
+  Checking --> FileChanged : file
+  Checking --> LinkError : error
+  UserChanged --> Updating
+  FileChanged --> Updating
+  Updating --> Updated
+  Updating --> Failed
+  Updated --> Linked
+  Failed --> Linked
+}
+state "Chart update" as ChartUpdate {
+  [*] --> Discovered
+  Discovered --> ValidData
+  Discovered --> Ignored : unsupported chart data
+  ValidData --> Rendering
+  Rendering --> PasteSent
+  Rendering --> FailedRender
+  PasteSent --> OfficeShapeUpdated
+  FailedRender --> FailedReported
+  OfficeShapeUpdated --> [*]
+  FailedReported --> [*]
+}
+@enduml

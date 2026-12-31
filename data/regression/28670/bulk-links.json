@@ -1,0 +1,13 @@
+{
+  "scenario": "FB-21196-04",
+  "variant": "53",
+  "sheet": "Lines",
+  "range": "A1:J10",
+  "cell": "B2",
+  "before": 777,
+  "after": 202,
+  "books": [
+    { "rows": 500, "names": 0, "slides": 52 },
+    { "rows": 10500, "names": 1000, "slides": 1 }
+  ]
+}

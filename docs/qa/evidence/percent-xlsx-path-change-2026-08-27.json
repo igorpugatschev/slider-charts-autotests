@@ -1,0 +1,25 @@
+{
+  "ruleId": "BAR-A103",
+  "chartType": "100percent",
+  "status": "EXPECTED_FAILURE",
+  "passedCriteria": ["decision", "runtime", "negative"],
+  "failedCriteria": ["persistence"],
+  "fallbackReason": "SEARCH_TIMEOUT_AFTER_RESTART",
+  "sourceEvidence": [
+    {
+      "path": "src/r7-specific/plugins/data-links-manager/plugin.ts",
+      "symbol": "changeLinksPath"
+    },
+    {
+      "path": "src/utils/chartDataUtils.ts",
+      "symbol": "updateChartDataFromLink"
+    }
+  ],
+  "runtimeEvidence": {
+    "manifest": "artifacts/100percent-link-path-1787829314230.json",
+    "manifestSha256": "026648E256A748FCA61EC77A5C77EC0AF214F5F9740317134CE7DABD59FA8EE2",
+    "presentation": "artifacts/100percent-link-path-1787829314230.pptx",
+    "presentationSha256": "9DDB6175F37766F8CD3951D5865275356FD77408D4EF110A5A9B30BE4D06EC40"
+  },
+  "defect": "BUG-R7-BAR-025"
+}

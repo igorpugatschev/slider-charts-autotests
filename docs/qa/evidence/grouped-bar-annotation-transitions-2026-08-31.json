@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "research": {
+    "sourcePath": "chartJSChartControllerBase -> customAnnotationsMenus -> historyService -> currentChartData.getAnnotations -> save -> reopen",
+    "sourceEvidence": [
+      "src/menus/customAnnotationsMenus.ts#CustomAnnotationsMenus.editAnnotation",
+      "src/controllers/chart/base/chartJSChartControllerBase.ts#editAnnotation",
+      "src/services/history/HistoryService.ts",
+      "src/controllers/chart/bar/groupedBarChartController.ts#getBarDiffArrows",
+      "src/controllers/chart/bar/groupedBarChartController.ts#getTrendLines"
+    ],
+    "methodologyCards": [
+      "K-KULIKOV-STATE-SEQUENCE",
+      "K-KANER-ORACLE-INDEPENDENT",
+      "K-KHORIKOV-OBSERVABLE-BEHAVIOR",
+      "K-TANG-INTERACTION-REACHABILITY",
+      "K-TANG-E2E-USER-RESULT",
+      "K-TANG-STATE-INTEGRATION"
+    ],
+    "socratiCode": {
+      "coreIndex": "green, 3176 фрагментов, наблюдатель активен",
+      "autotestsIndex": "green, 1803 фрагмента, наблюдатель активен",
+      "contextArtifacts": "NOT_APPLICABLE: в charts-autotests не настроены отдельные context artifacts"
+    }
+  },
+  "rules": {
+    "BAR-A093": {
+      "result": "PASS",
+      "significantStates": [
+        "аннотация создана",
+        "значение и оформление изменены",
+        "диаграмма сохранена",
+        "Р-7 закрыт и запущен заново",
+        "аннотация повторно открыта"
+      ],
+      "userOracle": "После изменения остаётся ровно одна видимая аннотация с тем же идентификатором, новым значением и оформлением; после нового запуска Р-7 её состояние восстанавливается без дублирования."
+    },
+    "BAR-A094": {
+      "result": "PASS",
+      "significantTransitions": [
+        "создать -> удалить через действие меню",
+        "удалено -> отменить -> восстановлено",
+        "восстановлено -> повторить -> удалено",
+        "создать -> удалить клавишей",
+        "удалено -> отменить -> восстановлено",
+        "восстановлено -> повторить -> удалено",
+        "сохранить -> новый запуск Р-7 -> повторно открыть"
+      ],
+      "userOracle": "Удаление убирает только выбранную аннотацию, отмена возвращает её, повтор снова удаляет; конечное состояние сохраняется после нового запуска Р-7."
+    }
+  },
+  "artifacts": {
+    "editManifest": "artifacts/groupedBar-annotation-edit-1788170269313.json",
+    "editPresentation": "artifacts/groupedBar-annotation-edit-1788170269313.pptx",
+    "editPresentationSha256": "7C78600BB356CF6EBA821D5189A45C72269EE8C00B61658E79BC078B32F60101",
+    "deleteManifest": "artifacts/groupedBar-annotation-delete-1788170231203.json",
+    "deletePresentation": "artifacts/groupedBar-annotation-delete-1788170231203.pptx",
+    "deletePresentationSha256": "7C1EC322DC3083AB4297ADFA02841A7B45E53D7344159AEFDA066F76017A59BB"
+  },
+  "processCleanup": "PASS"
+}

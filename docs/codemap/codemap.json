@@ -1,0 +1,4684 @@
+{
+  "generated_at": "2026-12-22T06:30:23.029Z",
+  "generated_from_commit": "5c0673f4fe1760d64285355859b816922b0c4ce9",
+  "scope": [
+    "src",
+    "scripts",
+    "tests",
+    "python",
+    "framework-tests",
+    "product-tests",
+    "shared-tests",
+    "src/r7/linux"
+  ],
+  "nodes": [
+    {
+      "id": "config",
+      "path": "src/config",
+      "role": "Пути и параметры R7/тестового окружения",
+      "entrypoints": [
+        "getWorkspacePaths",
+        "loadR7Options",
+        "runFastRegression",
+        "runArchitectureSuite",
+        "classifyInventory",
+        "selectArchitectureNodes",
+        "resolveScenarioSource",
+        "installFrameworkIsolation",
+        "resolveScenarioSources",
+        "runRegressionPlan",
+        "parseRegressionPlan",
+        "startProjectUi",
+        "createResearchContext",
+        "executorDependencies",
+        "parseCapabilityRegistry",
+        "analyzeScenarioSource",
+        "applyPlatformBinding",
+        "assessPortability",
+        "decideApplicability"
+      ],
+      "tests": [
+        "tests/unit/config/paths.spec.ts",
+        "tests/unit/config/r7-options.spec.ts",
+        "tests/unit/fast-regression-runner.spec.ts",
+        "tests/unit/async-subprocess.spec.ts",
+        "tests/unit/async-safety.spec.ts",
+        "tests/unit/async-windows-cli.spec.ts",
+        "tests/unit/async-test-architecture.spec.ts",
+        "tests/unit/async-framework-isolation.spec.ts",
+        "tests/unit/async-scenario-source.spec.ts",
+        "tests/unit/async-architecture-runner.spec.ts",
+        "tests/unit/async-test-layout-migration.spec.ts",
+        "tests/unit/async-regression-plan.spec.ts",
+        "tests/unit/async-project-ui.spec.ts",
+        "tests/unit/async-research-context.spec.ts",
+        "tests/unit/async-executor-independence.spec.ts",
+        "tests/unit/async-portable-cli.spec.ts",
+        "tests/unit/async-ordered-cli.spec.ts",
+        "tests/unit/async-quality-tools-setup.spec.ts",
+        "tests/webview/project-regression-ui.spec.ts",
+        "tests/unit/async-platform-parity.spec.ts",
+        "tests/unit/async-platform-parity-freshness.spec.ts",
+        "tests/unit/async-platform-parity-digest.spec.ts"
+      ],
+      "constraints": [
+        "Секреты не читаются и не сохраняются",
+        "Три headless child groups; spawnFastChild дожидается close, UUID outputs, PARTIAL_SKIP не PASS",
+        "Typed Promise guards в migrated scope; AST blocking IO baseline для src/scripts",
+        "Независимые оси реестра; неизменяемый baseline ID; framework изолирован; native требует явного opt-in",
+        "Проектные CLI/GUI без agent runtime; pinned research blobs/AST syntax не semantic edges; DAG/resources и обязательные receipts; progress/cleanup failure не PASS"
+      ],
+      "evidence": [
+        {
+          "path": "src/config/paths.ts",
+          "symbol": "getWorkspacePaths"
+        },
+        {
+          "path": "src/config/r7-options.ts",
+          "symbol": "loadR7Options"
+        },
+        {
+          "path": "src/config/fast-regression-runner.ts",
+          "symbol": "runSubprocess(command,args,options)"
+        },
+        {
+          "path": "src/config/fast-regression-runner.ts",
+          "symbol": "run:FastSpawn=spawnFastChild"
+        },
+        {
+          "path": "src/config/async-subprocess.ts",
+          "symbol": "spawn(command, [...args]"
+        },
+        {
+          "path": "eslint.config.js",
+          "symbol": "no-floating-promises"
+        },
+        {
+          "path": "scripts/eslint/async-safety.mjs",
+          "symbol": "blockingRule"
+        },
+        {
+          "path": "configs/async-blocking-baseline.json",
+          "symbol": "scripts/"
+        },
+        {
+          "path": "tests/unit/async-windows-cli.spec.ts",
+          "symbol": "holdLicenseRunLock"
+        },
+        {
+          "path": "src/config/architecture-runner.ts",
+          "symbol": "assertArchitectureBaseline"
+        },
+        {
+          "path": "src/config/framework-isolation.ts",
+          "symbol": "FRAMEWORK_ISOLATION"
+        },
+        {
+          "path": "src/config/platform-portability.ts",
+          "symbol": "../r7/macos/windows-candidate-source.js"
+        }
+      ]
+    },
+    {
+      "id": "presentation",
+      "path": "src/presentation",
+      "role": "Создание исходной PPTX",
+      "entrypoints": [
+        "createBlankPresentation"
+      ],
+      "tests": [
+        "tests/unit/presentation/blank-presentation.spec.ts"
+      ],
+      "constraints": [
+        "Один итоговый deck на роль и тип диаграммы"
+      ],
+      "evidence": [
+        {
+          "path": "src/presentation/blank-presentation.ts",
+          "symbol": "createBlankPresentation"
+        }
+      ]
+    },
+    {
+      "id": "r7-runtime",
+      "path": "src/r7",
+      "role": "Runtime Р-7 Windows/Linux: отдельные платформенные adapters; macOS раскрыт отдельным узлом",
+      "entrypoints": [
+        "R7Application",
+        "WindowsProcessBackend",
+        "removeArtifactPresentationLocks",
+        "holdLicenseRunLock",
+        "holdR7ApplicationRunLock",
+        "WindowsTargetDiscovery",
+        "PortOwnerCdpNotReady",
+        "waitForR7DebugOwner",
+        "parseNetstatListenerPid",
+        "directLoopbackCdp",
+        "createWindowsRegistrationNotice",
+        "withLinuxRunSessions",
+        "LinuxProcessBackend",
+        "LinuxTargetDiscovery",
+        "handleKnownLinuxNotice",
+        "createLinuxNoticeObserver",
+        "runLinuxAccessibilityProfile"
+      ],
+      "tests": [
+        "tests/unit/r7/r7-application.spec.ts",
+        "tests/r7-desktop/launch-smoke.spec.ts",
+        "tests/unit/r7/license-run-lock.spec.ts",
+        "tests/unit/r7/run-lock-callers.spec.ts",
+        "tests/unit/async-linux-runner.spec.ts",
+        "tests/unit/async-linux-known-notice.spec.ts",
+        "tests/unit/r7/linux-adapter.spec.ts",
+        "tests/unit/r7/linux-display.spec.ts"
+      ],
+      "constraints": [
+        "Завершать только подтверждённые процессы Р-7",
+        "Stale lock-файлы удаляются только для конкретной тестовой PPTX внутри artifactRoot до открытия и после завершения owned PID",
+        "taskkill process-not-found принимается только после подтверждённого исчезновения owned PID",
+        "Лицензионные runners сериализуются межпроцессным fail-closed lock",
+        "Каждая desktop-сессия получает global application lock и fail-closed отклоняет уже работающие DesktopEditors/editors PID до запуска",
+        "Владелец CDP определяется точным server endpoint, уникальным kernel PID и executable; HTTP подтверждает готовность, не определяет PID",
+        "State0 принимается только для loopback Р-7 с действительным CDP; startup ждёт только typed not-ready, поздняя проверка допускает только тот же подтверждённый PID/path",
+        "Исключение PID0 требует exact local port, оба loopback адреса и nonzero peer port; доказано native IPHelper TIME_WAIT при ошибочном CIM Listen",
+        "Ошибки owner metadata выводят максимум8 безопасных строк; неизвестный/чужой/неоднозначный процесс не завершается",
+        "Захват и release lock асинхронны; token и mutation guard защищают публикацию/stale recovery",
+        "Общий configs/known-ui-notices.json; exact registration OK Windows/Linux. Legacy Windows defaults guard startup/CDP/cleanup без изменения custom backends; Proxy сохраняет instanceof/private/extra methods.",
+        "PID/executable/start проверяются перед действием; чужой процесс не завершается",
+        "Стабильный OS-local application lock совместим с legacy; family lease и quarantine не заменяют общий GUI lock",
+        "Private DBus/XDG scope и cleanup только подтверждённых собственных служб; TERM/KILL отдельно от обычного Quit",
+        "configs/known-ui-notices.json задаёт точный текст/OK; неподдерживаемый AT-SPI reader не даёт ложный NOT_OBSERVED",
+        "CLI→дочерний процесс и injected backend/notice callbacks являются DYNAMIC_RUNTIME; native receipt не заменяет полный product regression"
+      ],
+      "evidence": [
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "src/r7/windows/process-backend.ts",
+          "symbol": "WindowsProcessBackend"
+        },
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "removeArtifactPresentationLocks"
+        },
+        {
+          "path": "src/r7/license-run-lock.ts",
+          "symbol": "holdLicenseRunLock"
+        },
+        {
+          "path": "src/r7/license-run-lock.ts",
+          "symbol": "holdR7ApplicationRunLock"
+        },
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "WindowsTargetDiscovery"
+        },
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "PortOwnerCdpNotReady"
+        },
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "waitForR7DebugOwner"
+        },
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "parseNetstatListenerPid"
+        },
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "directLoopbackCdp"
+        },
+        {
+          "path": "src/r7/windows/registration-notice.ts",
+          "symbol": "createWindowsRegistrationNotice"
+        },
+        {
+          "path": "configs/known-ui-notices.json",
+          "symbol": "R7_REGISTRATION_WARNING"
+        },
+        {
+          "path": "src/r7/linux/owned-session.ts",
+          "symbol": "withLinuxRunSessions"
+        },
+        {
+          "path": "src/r7/linux/known-notice.ts",
+          "symbol": "createLinuxNoticeObserver"
+        },
+        {
+          "path": "scripts/linux/run-with-accessibility.ts",
+          "symbol": "runLinuxAccessibilityProfile"
+        },
+        {
+          "path": "scripts/linux/known-r7-notice.py",
+          "symbol": "UNKNOWN_MODAL_ROLE"
+        }
+      ]
+    },
+    {
+      "id": "cdp",
+      "path": "src/r7/cdp",
+      "role": "CDP-транспорт к WebView редактора",
+      "entrypoints": [
+        "CdpClient",
+        "findPresentationTarget",
+        "dispatchEnter",
+        "typeText",
+        "CdpClient.captureEvents"
+      ],
+      "tests": [
+        "tests/unit/r7/cdp-client.spec.ts",
+        "tests/unit/r7/cdp-targets.spec.ts",
+        "tests/unit/r7/cdp-event-capture.spec.ts"
+      ],
+      "constraints": [
+        "Подключение только к presentation target",
+        "События выбранного метода собираются в ограниченный буфер только после явного включения CDP-домена"
+      ],
+      "evidence": [
+        {
+          "path": "src/r7/cdp/cdp-client.ts",
+          "symbol": "CdpClient"
+        },
+        {
+          "path": "src/r7/cdp/cdp-targets.ts",
+          "symbol": "findPresentationTarget"
+        },
+        {
+          "path": "src/r7/cdp/cdp-client.ts",
+          "symbol": "dispatchEnter"
+        },
+        {
+          "path": "src/r7/cdp/cdp-client.ts",
+          "symbol": "typeText"
+        },
+        {
+          "path": "src/r7/cdp/cdp-client.ts",
+          "symbol": "captureEvents"
+        }
+      ]
+    },
+    {
+      "id": "slider-driver",
+      "path": "src/r7/slider",
+      "role": "Действия SliderDiagram, XLSX-привязки, формулы, лицензии, скругление и runtime/visual oracles",
+      "entrypoints": [
+        "SliderDiagramDriver",
+        "EnterpriseKeyPool",
+        "R7BarRegressionExecutor",
+        "BarActions",
+        "openExistingChart",
+        "activateEnterpriseKey",
+        "deactivateEnterpriseLicense",
+        "setBarAnnotationStyle",
+        "readBarAnnotationStyle",
+        "resetBarFillColor",
+        "readBarColumnFillState",
+        "readBarColumnBorderState",
+        "readBarColumnShadowState",
+        "readBarRoundedControl",
+        "setBarRounded",
+        "readBarRoundedGeometry",
+        "importBarDataLinkFromXlsx",
+        "importBarDataLinkFromOpenedWorkbook",
+        "readBarSpreadsheetCells",
+        "editFormulaCellThroughUi",
+        "readFormulaCellState",
+        "readChartShapeFingerprint",
+        "captureChartPng",
+        "readBarFormulaBar",
+        "refreshBarDataLinkFromXlsx",
+        "selectBarColumnsForRounding",
+        "readBarRoundedRuntimeState",
+        "closeChartEditorWithoutSaving",
+        "readBarStackRuntimeState",
+        "setBarSheetHidden",
+        "readBarLabelCollisionState",
+        "readPresentationAccessState",
+        "readBarScaleBreakDecision",
+        "setBarAxisLabelLayout",
+        "readBarAxisLabelLayoutState",
+        "readBarFillPixelState",
+        "readBarSpreadsheetCellVisualFingerprint",
+        "readPercentChartRuntimeState",
+        "XlsxPreviewDriver.importFile",
+        "SharedKeyLedger.acquire",
+        "nativeDocumentSave",
+        "probeHintKeyboard",
+        "probeFormulaHintThroughUi"
+      ],
+      "tests": [
+        "tests/unit/r7/slider-diagram-driver.spec.ts",
+        "tests/unit/r7/enterprise-key-pool.spec.ts",
+        "tests/unit/r7/r7-bar-regression-executor.spec.ts",
+        "tests/r7-desktop/bar-data-persistence-transitions.spec.ts",
+        "tests/r7-desktop/bar-rounded-percent-regression.spec.ts",
+        "tests/r7-desktop/bar-xlsx-number-formats.spec.ts",
+        "tests/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+        "tests/r7-desktop/bar-formulas-regression.spec.ts",
+        "tests/r7-desktop/bar-xlsx-formulas.spec.ts",
+        "tests/r7-desktop/bar-visual-baseline.spec.ts",
+        "tests/r7-desktop/bar-rounded-selection-regression.spec.ts",
+        "tests/r7-desktop/bar-stack-algorithm-rules.spec.ts",
+        "tests/r7-desktop/bar-label-collision.spec.ts",
+        "tests/r7-desktop/bar-scale-break-decision.spec.ts",
+        "tests/r7-desktop/bar-axis-label-layout.spec.ts",
+        "tests/r7-desktop/bar-fill-pixel-oracle.spec.ts",
+        "tests/r7-desktop/bar-xlsx-color-hash.spec.ts",
+        "tests/r7-desktop/percent-core-runtime.spec.ts",
+        "tests/unit/r7/shared-key-ledger.spec.ts",
+        "tests/unit/r7/native-document-save.spec.ts",
+        "tests/unit/r7/hint-keyboard-probe.spec.ts"
+      ],
+      "constraints": [
+        "Ключи не выводятся и не попадают в Git; использованный однодневный ключ помечается зачёркнутым только после успешной активации",
+        "Неизвестное действие должно останавливать прогон",
+        "Data history проверяется через DOM-ввод и публичные Luckysheet undo/redo",
+        "Annotation и column style history требуют семантического runtime oracle",
+        "Отсутствующее default-поле OLE эквивалентно явно сохранённому default-значению",
+        "Скругление проверяется геометрическим oracle Element / Stack / Edge, маской применимых углов и metamorphic-сравнением данных; PNG fingerprint является только evidence",
+        "XLSX format oracle — отображение редактора данных; OLE/OOXML остаются диагностикой",
+        "Reopen ждёт сигнатуру выбранной OLE-модели и не принимает stale Luckysheet предыдущего слайда",
+        "Opened-workbook flow использует штатную ветку file_open и getRangeSelection",
+        "Формульный PASS/FAIL определяется выбранной ячейкой и видимой строкой формул; cell.f — только diagnostic evidence",
+        "Пустая ячейка компактного Excel-подобного листа нормализуется одинаково для null и пустой строки",
+        "Лицензионный UI открывается через #btn-info-slider и отдельный account-info frame; ключ не попадает в expression, evidence или логи",
+        "Диагностика активации хранит только терминальное UI-состояние и обезличенный network lifecycle без URL, headers, body и ключа",
+        "Pixel capture использует runtime Chart.js canvas, завершает анимацию и не обновляет baseline в обычном regression",
+        "Opened-workbook merge нажимается только после settlement компактного листа",
+        "Контекстное меню столбца выбирается по внутренним точкам сегмента 20/80%, чтобы не попадать в datalabel",
+        "Выбор всех, одного и нескольких столбцов проверяется реальными click/Ctrl-click и product-owner oracle минимального общего предела",
+        "Legacy OLE допускает изменение сериализованной модели только в migration-aware режиме; fixture защищён SHA-256 и OLE count",
+        "Коллизии подписей проверяются по финальным hitbox, сохранности видимых значений и границам canvas; PNG остаётся evidence до утверждения baseline",
+        "Разрыв шкалы применим только внутри фактического runtime stack и не на его начальной границе; persistence подтверждается model.scaleBreaks",
+        "Raw-лицензия Business сохраняется в evidence и детерминированно нормализуется в пользовательскую роль ENTERPRISE",
+        "Axis-label visual oracle измеряет фактически отрисованные тексты, polygon bounds и пересечения; внутренние options являются supporting evidence",
+        "Fill visual oracle измеряет фактические пиксели внутри runtime bar segment: directional gradient и periodic pattern",
+        "Формульный visual oracle сравнивает пиксели ячейки с литералами результата и прежнего значения",
+        "saveChart наблюдает закрытие уничтожаемого plugin iframe отдельными короткими CDP probes",
+        "Percent runtime seam читает видимую строку 100%= и фактическую пиксельную длину сегментов без копирования формулы нормализации продукта",
+        "Матрица XLSX использует штатный предпросмотр и подтверждение; выбор файла и диапазона остаётся интеграционным, не полным E2E",
+        "Ключ возвращается после CAS reservation в общем remote main; нет local fallback или TTL release",
+        "Hint ASCII prefix использует trusted rawKeyDown/char/keyUp и readback caret/token; observer удаляется finally; mock не доказывает GUI"
+      ],
+      "evidence": [
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "SliderDiagramDriver"
+        },
+        {
+          "path": "src/r7/slider/enterprise-key-pool.ts",
+          "symbol": "EnterpriseKeyPool"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "activateEnterpriseKey"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "deactivateEnterpriseLicense"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "openExistingChart"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "editDataCellThroughUi"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "undoDataEdit"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "setBarAnnotationType"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarAnnotationType"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "setBarAnnotationStyle"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarAnnotationStyle"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "resetBarFillColor"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarColumnFillState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarColumnBorderState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarColumnShadowState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarRoundedControl"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "setBarRounded"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarRoundedGeometry"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "importBarDataLinkFromXlsx"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "importBarDataLinkFromOpenedWorkbook"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarSpreadsheetCells"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "editFormulaCellThroughUi"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readFormulaCellState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readChartShapeFingerprint"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "captureChartPng"
+        },
+        {
+          "path": "src/r7/slider/r7-bar-regression-executor.ts",
+          "symbol": "R7BarRegressionExecutor"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarFormulaBar"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "refreshBarDataLinkFromXlsx"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "selectBarColumnsForRounding"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarRoundedRuntimeState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "closeChartEditorWithoutSaving"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarStackRuntimeState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "setBarSheetHidden"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarLabelCollisionState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readPresentationAccessState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarScaleBreakDecision"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarAxisLabelLayoutState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarFillPixelState"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readBarSpreadsheetCellVisualFingerprint"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "saveChart"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "readPercentChartRuntimeState"
+        },
+        {
+          "path": "src/r7/slider/xlsx-preview-driver.ts",
+          "symbol": "export class XlsxPreviewDriver"
+        },
+        {
+          "path": "src/r7/slider/shared-key-ledger.ts",
+          "symbol": "SharedKeyLedger"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "nativeDocumentSave"
+        },
+        {
+          "path": "src/r7/slider/hint-keyboard-probe.ts",
+          "symbol": "export async function probeHintKeyboard"
+        },
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "probeHintKeyboard(this.cdp"
+        },
+        {
+          "path": "tests/unit/r7/hint-keyboard-probe.spec.ts",
+          "symbol": "probeHintKeyboard("
+        }
+      ]
+    },
+    {
+      "id": "bar-model",
+      "path": "src/scenarios/bar",
+      "role": "Source-derived каталог из атомарных правил и obligations, transition catalog и независимые oracles Гистограммы с накоплением",
+      "entrypoints": [
+        "BAR_SCENARIOS",
+        "BAR_TRANSITION_CASES",
+        "ROUNDING_COLUMN_CHART_TYPES",
+        "inspectBarXlsxCells",
+        "BarRegressionRunner",
+        "barDataForCase",
+        "applicableRoundingCorners",
+        "expectedRoundingGeometry",
+        "BAR_ALGORITHM_RULES",
+        "BAR_SOURCE_SCOPE",
+        "BAR_TEST_CLAIMS",
+        "buildBarAlgorithmInventoryV3",
+        "USER_CHART_TYPE_CATALOG",
+        "FAMILY_ADAPTERS",
+        "CHART_CAPABILITY_MANIFESTS",
+        "PERCENT_ALGORITHM_RULES",
+        "normalizePositiveStack",
+        "PERCENT_AXIS_DECISIONS",
+        "relativeShares"
+      ],
+      "tests": [
+        "tests/unit/scenarios/bar-catalog.spec.ts",
+        "tests/unit/scenarios/bar-regression-runner.spec.ts",
+        "tests/unit/scenarios/bar-transition-inventory.spec.ts",
+        "tests/unit/scenarios/column-chart-types.spec.ts",
+        "tests/unit/scenarios/bar-xlsx-cell-oracle.spec.ts",
+        "tests/unit/scenarios/rounding-oracle.spec.ts",
+        "tests/unit/scenarios/bar-algorithm-inventory.spec.ts",
+        "tests/unit/scenarios/license-expiry-contract.spec.ts",
+        "tests/r7-desktop/bar-axis-label-layout.spec.ts",
+        "tests/r7-desktop/bar-fill-pixel-oracle.spec.ts",
+        "tests/unit/scenarios/chart-type-catalog.spec.ts",
+        "tests/unit/scenarios/chart-scaling-contracts.spec.ts",
+        "tests/unit/scenarios/percent-pilot.spec.ts"
+      ],
+      "constraints": [
+        "Текущий denominator ограничен Windows/R7/stacked-bar/FREE+ENTERPRISE",
+        "XLSX cell oracle сравнивает value/display/format/type",
+        "Expected failure не считается covered",
+        "Эквивалентные date format/type aliases принимаются только при совпадении value и display",
+        "Индивидуальное скругление разделено на selection modes, persistence и legacy migration transitions",
+        "Oracle скругления разделяет Element/Stack/Edge, применяет отдельную маску углов и исключает system datasets",
+        "Test claim активен только при существующем spec и точном marker; pending-retest и human-review не считаются covered",
+        "Контракт срока лицензии исполняет реальный read-only product-класс UserInfo; runtime/restart требуют подлинного истёкшего ENTERPRISE-состояния",
+        "BAR-A072 трассируется к CustomCategoryScale, rotation patch и callback ручного skip; autoSkip для bar выключен",
+        "BAR-A051/A052 трассируются к useGradientBars, toGradientCanvasColor и createHatchingPattern",
+        "94 source-derived правила и 306 obligations образуют актуальный знаменатель",
+        "Каждая пара rule × required criterion образует отдельное obligation",
+        "EXPECTED_FAILURE автоматизирован, но не является product PASS",
+        "Source-characterization без независимого oracle остаётся ORACLE_REQUIRED",
+        "BAR-A134 runtime/restart закрыты authentic двухдневным FREE evidence после полного restart",
+        "BAR-A135 остаётся NOT_RUN: унаследованный ENTERPRISE доказывает деактивацию, но не FREE → activation → restart",
+        "BAR-A135 подтверждён изолированным FREE → activation → ENTERPRISE → save → restart → ENTERPRISE с пользовательским watermark oracle",
+        "Каталог масштабирования содержит ровно 20 пользовательских типов; UNKNOWN и DEFERRED не считаются доказанным capability",
+        "Capability manifest fail-closed запрещает runtime до research gate и требует fixture, transition и oracle",
+        "Пробный набор 100% гистограммы содержит 3 правила и 11 проверяемых условий; подтверждены 9/11, два оставшихся условия не считаются покрытыми",
+        "Первичный каталог 100% гистограммы содержит 3 правила и 11 проверяемых условий; подтверждены 11/11, но полный функциональный каталог этапа 4 ещё расширяется",
+        "Специальный каталог 100% гистограммы содержит 6 правил и 24 проверяемых условия; подтверждены 24/24, общий каталог переноса продолжает расширяться"
+      ],
+      "evidence": [
+        {
+          "path": "src/scenarios/bar/bar-catalog.ts",
+          "symbol": "BAR_SCENARIOS"
+        },
+        {
+          "path": "src/scenarios/bar/bar-transition-inventory.ts",
+          "symbol": "BAR_TRANSITION_CASES"
+        },
+        {
+          "path": "src/scenarios/bar/column-chart-types.ts",
+          "symbol": "ROUNDING_COLUMN_CHART_TYPES"
+        },
+        {
+          "path": "src/scenarios/bar/bar-xlsx-cell-oracle.ts",
+          "symbol": "inspectBarXlsxCells"
+        },
+        {
+          "path": "src/scenarios/bar/bar-regression-runner.ts",
+          "symbol": "BarRegressionRunner"
+        },
+        {
+          "path": "src/scenarios/bar/rounding-oracle.ts",
+          "symbol": "expectedRoundingGeometry"
+        },
+        {
+          "path": "src/scenarios/bar/bar-algorithm-inventory.ts",
+          "symbol": "BAR_ALGORITHM_RULES"
+        },
+        {
+          "path": "src/scenarios/bar/bar-algorithm-inventory.ts",
+          "symbol": "buildBarAlgorithmInventoryV3"
+        },
+        {
+          "path": "tests/unit/scenarios/license-expiry-contract.spec.ts",
+          "symbol": "UserInfo применяет границы срока для ENTERPRISE и FREE"
+        },
+        {
+          "path": "src/scenarios/bar/bar-algorithm-inventory.ts",
+          "symbol": "BAR-A072"
+        },
+        {
+          "path": "src/scenarios/bar/bar-algorithm-inventory.ts",
+          "symbol": "BAR-A051"
+        },
+        {
+          "path": "src/scenarios/bar/bar-algorithm-inventory.ts",
+          "symbol": "BAR-A135"
+        },
+        {
+          "path": "src/scenarios/bar/bar-algorithm-inventory.ts",
+          "symbol": "BAR-A136"
+        },
+        {
+          "path": "src/scenarios/bar/bar-algorithm-inventory.ts",
+          "symbol": "BAR-A117"
+        },
+        {
+          "path": "src/scenarios/bar/bar-algorithm-inventory.ts",
+          "symbol": "BAR-A146"
+        },
+        {
+          "path": "src/scenarios/charts/chart-type-catalog.ts",
+          "symbol": "USER_CHART_TYPE_CATALOG"
+        },
+        {
+          "path": "docs/qa/chart-capability-catalog.json",
+          "symbol": "chartTypes"
+        },
+        {
+          "path": "src/scenarios/charts/family-adapters.ts",
+          "symbol": "FAMILY_ADAPTERS"
+        },
+        {
+          "path": "src/scenarios/charts/capability-manifest.ts",
+          "symbol": "CHART_CAPABILITY_MANIFESTS"
+        },
+        {
+          "path": "src/scenarios/percent/percent-algorithm-inventory.ts",
+          "symbol": "PERCENT_ALGORITHM_RULES"
+        },
+        {
+          "path": "src/scenarios/percent/percent-oracle.ts",
+          "symbol": "relativeShares"
+        },
+        {
+          "path": "src/scenarios/percent/percent-decisions.ts",
+          "symbol": "PERCENT_AXIS_DECISIONS"
+        }
+      ]
+    },
+    {
+      "id": "ooxml",
+      "path": "src/ooxml",
+      "role": "Независимая инспекция сохранённых PPTX/OLE",
+      "entrypoints": [
+        "inspectSliderShapes",
+        "createPptxSnapshot",
+        "observePptxFile",
+        "inspectSliderShapesFromSnapshot",
+        "inspectSlideImageFingerprintsFromSnapshot"
+      ],
+      "tests": [
+        "tests/unit/ooxml/pptx-inspector.spec.ts",
+        "tests/unit/framework/async-dependencies.spec.ts"
+      ],
+      "constraints": [
+        "Проверяет сохранённый артефакт, а не только UI",
+        "Strict ZIP/OOXML bounds применяются только additive snapshot API",
+        "Byte/model/dataset/image hashes различны и относятся к одному private snapshot",
+        "Lock observation read-only; отсутствие lock не доказывает normal close"
+      ],
+      "evidence": [
+        {
+          "path": "src/ooxml/pptx-inspector.ts",
+          "symbol": "inspectSliderShapes"
+        },
+        {
+          "path": "src/ooxml/async-archive.ts",
+          "symbol": "unzipArchive"
+        },
+        {
+          "path": "src/ooxml/pptx-snapshot.ts",
+          "symbol": "createPptxSnapshot"
+        },
+        {
+          "path": "src/ooxml/pptx-file-observation.ts",
+          "symbol": "observePptxFile"
+        },
+        {
+          "path": "src/ooxml/relationships.ts",
+          "symbol": "parseOoxmlRelationships"
+        }
+      ]
+    },
+    {
+      "id": "fixtures",
+      "path": "src/fixtures",
+      "role": "Playwright fixtures для R7 и WebView",
+      "entrypoints": [
+        "r7Test",
+        "test",
+        "validateLegacyRoundingFixture",
+        "getLegacyRoundingVisualFile",
+        "validateLicenseExpiryFixture",
+        "createSyntheticMSMigrationFixture",
+        "migrationDataHash",
+        "buildMsCfBatchFixtures",
+        "readLegacyCorpus",
+        "compareCorpusModels",
+        "qualifyCorpusLayoutRounding",
+        "prepareWarningFixture"
+      ],
+      "tests": [
+        "tests/r7-desktop/slider-ui-smoke.spec.ts",
+        "tests/webview/webview-bridge-mock.spec.ts",
+        "tests/unit/fixtures/legacy-rounding-fixture.spec.ts",
+        "tests/unit/fixtures/license-expiry-fixture.spec.ts",
+        "tests/unit/fixtures/synthetic-ms-migration-fixture.spec.ts",
+        "tests/r7-desktop/migration-size-release.spec.ts",
+        "tests/unit/fixtures/ms-cf-batch-fixture.spec.ts",
+        "tests/unit/fixtures/legacy-conversion-corpus.spec.ts",
+        "tests/r7-macos/legacy-corpus-conversion.spec.ts",
+        "tests/unit/framework/mac-fixture-scope.spec.ts",
+        "tests/unit/unsupported-formula-warning-fixture.spec.ts"
+      ],
+      "constraints": [
+        "Legacy migration fixture связывает PPTX, PNG и manifest через SHA-256/OLE count и требует visual approval",
+        "Authentic expiry fixture связывает время, PPTX hash и OLE count без ключей",
+        "Синтетическая MS metadata проверяет перенос общего JSON; не является оригинальным MS-файлом или доказательством продуктового PASS",
+        "MS CF batch TS fixture native NOT_RUN: unit/OOXML не доказывают native Microsoft Save",
+        "Warning XLSX cache — authored input; native qualification и actual warning lifecycle проверяются отдельно"
+      ],
+      "evidence": [
+        {
+          "path": "src/fixtures/r7-fixtures.ts",
+          "symbol": "r7Test"
+        },
+        {
+          "path": "src/fixtures/webview-fixtures.ts",
+          "symbol": "test"
+        },
+        {
+          "path": "src/fixtures/legacy-rounding-fixture.ts",
+          "symbol": "validateLegacyRoundingFixture"
+        },
+        {
+          "path": "src/fixtures/license-expiry-fixture.ts",
+          "symbol": "validateLicenseExpiryFixture"
+        },
+        {
+          "path": "src/fixtures/synthetic-ms-migration-fixture.ts",
+          "symbol": "createSyntheticMSMigrationFixture"
+        },
+        {
+          "path": "src/fixtures/synthetic-ms-migration-fixture.ts",
+          "symbol": "migrationDataHash"
+        },
+        {
+          "path": "tests/unit/fixtures/synthetic-ms-migration-fixture.spec.ts",
+          "symbol": "../../../src/fixtures/synthetic-ms-migration-fixture.js"
+        },
+        {
+          "path": "src/fixtures/ms-cf-batch-fixture.ts",
+          "symbol": "buildMsCfBatchFixtures"
+        },
+        {
+          "path": "tests/unit/fixtures/ms-cf-batch-fixture.spec.ts",
+          "symbol": "../../../src/fixtures/ms-cf-batch-fixture.js"
+        },
+        {
+          "path": "src/fixtures/legacy-conversion-corpus.ts",
+          "symbol": "readLegacyCorpus"
+        },
+        {
+          "path": "src/fixtures/legacy-conversion-corpus.ts",
+          "symbol": "compareCorpusModels"
+        },
+        {
+          "path": "src/fixtures/macos-gui-fixtures.ts",
+          "symbol": "createMacGuiTest"
+        },
+        {
+          "path": "src/fixtures/unsupported-formula-warning-fixture.ts",
+          "symbol": "export async function prepareWarningFixture"
+        },
+        {
+          "path": "tests/unit/unsupported-formula-warning-fixture.spec.ts",
+          "symbol": "prepareWarningFixture("
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "path": "src/contracts",
+      "role": "Схемы сообщений Office/WebView/RPC",
+      "entrypoints": [
+        "BrowserMessageSchema",
+        "OfficeShapeSchema",
+        "RpcCommandSchema",
+        "validatePercentPrecisionDecision",
+        "createOfficeRuntimeCase",
+        "REUSABLE_EDITOR_TRANSITION"
+      ],
+      "tests": [
+        "tests/contract/browser-message.spec.ts",
+        "tests/contract/office-shape.spec.ts",
+        "tests/contract/rpc.spec.ts",
+        "tests/unit/contracts/percent-precision-decision.spec.ts",
+        "tests/unit/scenarios/chart-scaling-contracts.spec.ts"
+      ],
+      "constraints": [
+        "Runtime payload должен проходить Zod-схему",
+        "BAR-A115 fail-closed без утверждённого product-owner evidence",
+        "BAR-A115 использует принятый Excel-like контракт сохранения raw value и остаётся expected failure на текущей сборке",
+        "Общий editor contract не утверждает chart-specific mapping без fixture и независимого oracle"
+      ],
+      "evidence": [
+        {
+          "path": "src/contracts/browser-message.ts",
+          "symbol": "BrowserMessageSchema"
+        },
+        {
+          "path": "src/contracts/rpc.ts",
+          "symbol": "RpcCommandSchema"
+        },
+        {
+          "path": "src/contracts/percent-precision-decision.ts",
+          "symbol": "validatePercentPrecisionDecision"
+        },
+        {
+          "path": "src/contracts/office-runtime-contract.ts",
+          "symbol": "createOfficeRuntimeCase"
+        },
+        {
+          "path": "src/contracts/chart-editor-contract.ts",
+          "symbol": "REUSABLE_EDITOR_TRANSITION"
+        }
+      ]
+    },
+    {
+      "id": "guards-inventory",
+      "path": "src/guards",
+      "role": "Read-only защита product source",
+      "entrypoints": [
+        "getProductRepoStatuses",
+        "buildGitStatusArgs",
+        "auditBarCompletionGates"
+      ],
+      "tests": [
+        "tests/inventory/product-repos-guard.spec.ts",
+        "tests/unit/inventory/bar-completion-gates.spec.ts",
+        "tests/unit/framework/async-dependencies.spec.ts"
+      ],
+      "constraints": [
+        "Product source должен оставаться clean",
+        "Git status использует command-local safe.directory без изменения глобального config",
+        "Каждый NOT_RUN/ORACLE_REQUIRED obligation обязан иметь один актуальный completion gate"
+      ],
+      "evidence": [
+        {
+          "path": "src/guards/product-repos.ts",
+          "symbol": "getProductRepoStatuses"
+        },
+        {
+          "path": "src/guards/git-status.ts",
+          "symbol": "buildGitStatusArgs"
+        },
+        {
+          "path": "src/inventory/bar-completion-gates.ts",
+          "symbol": "auditBarCompletionGates"
+        },
+        {
+          "path": "src/guards/git-status.ts",
+          "symbol": "getGitPorcelainStatus"
+        }
+      ]
+    },
+    {
+      "id": "r7-tests",
+      "path": "tests/r7-desktop",
+      "role": "GUI regression, transitions, rounding, formulas, XLSX и diagnostic specs",
+      "entrypoints": [
+        "bar-regression-smoke.spec.ts",
+        "bar-data-persistence-transitions.spec.ts",
+        "bar-rounded-percent-regression.spec.ts",
+        "bar-xlsx-number-formats.spec.ts",
+        "bar-xlsx-number-format-matrix.spec.ts",
+        "bar-xlsx-number-format-boundaries.spec.ts",
+        "bar-xlsx-conditional-formatting.spec.ts",
+        "bar-opened-excel-workbook-link.spec.ts",
+        "bar-formulas-regression.spec.ts",
+        "bar-xlsx-formulas.spec.ts",
+        "bar-lifecycle.spec.ts",
+        "bar-license-transitions.spec.ts",
+        "bar-license-deactivation.spec.ts",
+        "bar-visual-baseline.spec.ts",
+        "bar-crash-recovery.spec.ts",
+        "bar-fill-persistence-regression.spec.ts",
+        "bar-license-session-activation.spec.ts",
+        "bar-license-session-cleanup.spec.ts",
+        "bar-rounded-selection-regression.spec.ts",
+        "bar-label-collision.spec.ts",
+        "bar-scale-break-decision.spec.ts",
+        "bar-axis-label-layout.spec.ts",
+        "bar-fill-pixel-oracle.spec.ts",
+        "bar-license-expiry.spec.ts",
+        "chart-family-runtime-smoke.spec.ts",
+        "percent-core-runtime.spec.ts"
+      ],
+      "tests": [
+        "tests/r7-desktop/bar-regression-smoke.spec.ts",
+        "tests/r7-desktop/bar-data-persistence-transitions.spec.ts",
+        "tests/r7-desktop/bar-rounded-percent-regression.spec.ts",
+        "tests/r7-desktop/bar-xlsx-number-formats.spec.ts",
+        "tests/r7-desktop/bar-xlsx-number-format-matrix.spec.ts",
+        "tests/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts",
+        "tests/r7-desktop/bar-xlsx-conditional-formatting.spec.ts",
+        "tests/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+        "tests/r7-desktop/bar-formulas-regression.spec.ts",
+        "tests/r7-desktop/bar-xlsx-formulas.spec.ts",
+        "tests/r7-desktop/bar-lifecycle.spec.ts",
+        "tests/unit/framework/regression-portability.spec.ts",
+        "tests/r7-desktop/bar-license-transitions.spec.ts",
+        "tests/r7-desktop/bar-license-deactivation.spec.ts",
+        "tests/r7-desktop/bar-visual-baseline.spec.ts",
+        "tests/r7-desktop/bar-crash-recovery.spec.ts",
+        "tests/r7-desktop/bar-fill-persistence-regression.spec.ts",
+        "tests/r7-desktop/bar-license-session-activation.spec.ts",
+        "tests/r7-desktop/bar-license-session-cleanup.spec.ts",
+        "tests/r7-desktop/bar-rounded-selection-regression.spec.ts",
+        "tests/r7-desktop/bar-stack-algorithm-rules.spec.ts",
+        "tests/r7-desktop/bar-label-collision.spec.ts",
+        "tests/r7-desktop/bar-scale-break-decision.spec.ts",
+        "tests/r7-desktop/bar-axis-label-layout.spec.ts",
+        "tests/r7-desktop/bar-fill-pixel-oracle.spec.ts",
+        "tests/r7-desktop/bar-xlsx-color-hash.spec.ts",
+        "tests/r7-desktop/bar-license-expiry.spec.ts",
+        "tests/unit/framework/license-session-activation-policy.spec.ts",
+        "tests/r7-desktop/bar-license-invalid-key.spec.ts",
+        "tests/r7-desktop/chart-family-runtime-smoke.spec.ts",
+        "tests/r7-desktop/percent-core-runtime.spec.ts",
+        "tests/r7-desktop/free-label-position-regression.spec.ts",
+        "tests/r7-desktop/copy-style-data-invariants.spec.ts",
+        "tests/r7-desktop/conditional-priority-release.spec.ts",
+        "tests/r7-desktop/embedded-font-release.spec.ts",
+        "tests/r7-desktop/gantt-milestone-date-release.spec.ts",
+        "tests/r7-desktop/table-alignment-release.spec.ts",
+        "tests/r7-desktop/line-legend-color-release.spec.ts",
+        "tests/r7-desktop/line-segment-release.spec.ts",
+        "tests/r7-desktop/line-cell-fill-release.spec.ts",
+        "tests/r7-desktop/unavailable-link-release.spec.ts",
+        "tests/r7-desktop/gantt-task-date-selection-release.spec.ts",
+        "tests/r7-desktop/local-sheet-unavailable-release.spec.ts",
+        "tests/r7-desktop/r7-spreadsheet-local-probe.spec.ts",
+        "tests/r7-desktop/categories-data-links-release.spec.ts",
+        "tests/r7-desktop/conditional-chart-colors-release.spec.ts",
+        "tests/r7-desktop/copy-style-full-release.spec.ts",
+        "tests/r7-desktop/date-time-import-release.spec.ts",
+        "tests/r7-desktop/eyedropper-dom-release.spec.ts",
+        "tests/r7-desktop/eyedropper-domains-release.spec.ts",
+        "tests/r7-desktop/eyedropper-release.spec.ts",
+        "tests/r7-desktop/formulas-preview-release.spec.ts",
+        "tests/r7-desktop/line-arrows-native-release.spec.ts",
+        "tests/r7-desktop/line-arrows-release.spec.ts",
+        "tests/r7-desktop/linked-formula-move-release.spec.ts",
+        "tests/r7-desktop/linked-formula-move-state-release.spec.ts",
+        "tests/r7-desktop/linked-formula-original-example-release.spec.ts",
+        "tests/r7-desktop/mac-original-migration-release.spec.ts",
+        "tests/r7-desktop/migration-size-release.spec.ts",
+        "tests/r7-desktop/milestone-creation-release.spec.ts",
+        "tests/r7-desktop/partial-label-text-release.spec.ts",
+        "tests/r7-desktop/bar-arrows-native-release.spec.ts",
+        "tests/r7-desktop/copy-style-multiple-release.spec.ts",
+        "tests/r7-desktop/line-arrows-hide-release.spec.ts",
+        "tests/r7-desktop/arrows-family-regression-release.spec.ts",
+        "tests/r7-desktop/copy-style-incompatible-release.spec.ts",
+        "tests/r7-desktop/source-rebind-width-release.spec.ts",
+        "tests/r7-desktop/line-arrows-source-contract-release.spec.ts",
+        "tests/r7-desktop/line-arrows-lifecycle-release.spec.ts",
+        "tests/r7-desktop/conditional-rule-transitions-release.spec.ts",
+        "tests/r7-desktop/multiple-charts-native-identity-release.spec.ts",
+        "tests/r7-desktop/developer-cf-comments-release.spec.ts",
+        "tests/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+        "tests/r7-desktop/developer-refresh-comments-release.spec.ts",
+        "tests/r7-desktop/excel-1900-compatibility-release.spec.ts",
+        "tests/r7-desktop/multiline-label-editor-height-release.spec.ts",
+        "tests/r7-desktop/refresh-imported-link-durability-release.spec.ts",
+        "tests/r7-desktop/multiline-label-layout-integration-release.spec.ts",
+        "tests/unit/r7/hint-keyboard-probe.spec.ts",
+        "tests/r7-desktop/cf-four-host-release.spec.ts",
+        "tests/r7-desktop/cf-four-host-support.ts",
+        "tests/r7-desktop/cf-profile-recovery.spec.ts",
+        "tests/r7-desktop/empty-datasets-table-release.spec.ts",
+        "tests/r7-desktop/linked-formula-clear-release.spec.ts",
+        "tests/r7-desktop/multi-presentation-update-release.spec.ts",
+        "tests/r7-desktop/pivot-range-release.spec.ts"
+      ],
+      "constraints": [
+        "После полного прогона тестовые процессы Р-7 закрываются",
+        "Expected failure помечается только после прохождения setup и получения product result",
+        "Процентное скругление проверяется на 13 контрольных точках для девяти столбчатых типов; Бабочка исключена до решения владельца продукта",
+        "Visual baseline обновляется только явной update-командой и требует review",
+        "Crash-recovery проверяет неизменность PPTX SHA, runtime/OOXML read-back, точное число OLE и cleanup lock/process",
+        "Один дневной ENTERPRISE-сеанс использует максимум один ключ и всегда возвращается в FREE",
+        "Сегментная заливка проверяется в dataset.colors[], а defaultColor остаётся theme fallback",
+        "FREE visual regression проверяет canonical, границы, оси/легенду/таблицу, оформление и аннотации до сохранения и после restart",
+        "Selection rounding проверяет all/single/subset, save/reopen/restart и допускает ожидаемый геометрический пересчёт сотых долей",
+        "Selection rounding использует factor-data для независимого изменения верхнего сегмента, нижних сегментов и полной высоты",
+        "Label collision regression проверяет плотные, нулевые, отрицательные и пустые данные до сохранения и после полного restart",
+        "Scale-break decision проверяет допустимый midpoint stack и автоматически исключаемое значение за пределами всех stack",
+        "Opened-workbook regression отдельно проверяет HTTP 503 без открытой книги и успешные selection/merge/link/save/restart при открытой книге",
+        "XLSX lifecycle missing-source проверяет status error, полный restart, восстановление файла, no_changes и 32 runtime cells",
+        "Axis-label layout проверяется на отдельных слайдах до сохранения и после полного restart/reopen",
+        "Gradient/pattern проверяются на четырёх слайдах в vertical/horizontal до save и после restart",
+        "Visual baseline параметризован по FREE/ENTERPRISE; роль и watermark проверяются до save и после restart",
+        "Фаза arm требует явный SLIDER_R7_ALLOW_EXPIRY_ARM=true",
+        "Успешная активация и подтверждённый invalid-key зачёркивают ровно одну запись пула; прочие ошибки ключ не расходуют",
+        "FREE family smoke подтверждает persistence/restart пяти семейств; XY остаётся BUG-R7-XY-001 expected failure",
+        "Проверка 100% гистограммы охватывает шесть условий на четырёх отдельных слайдах: сохранение, повторное открытие и видимые процентные подписи обеих ориентаций; презентация и подтверждения сохраняются, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы охватывает восемь условий на четырёх отдельных слайдах: сохранение, повторное открытие, видимые процентные подписи и пиксели знака % обеих ориентаций; презентация и подтверждения сохраняются, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует десять отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена и знаковые значения; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует одиннадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, знаковые значения, пустые и текстовые ячейки; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует двенадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, знаковые значения, пустые и текстовые ячейки, добавление и удаление серии; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует тринадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, знаковые значения, пустые и текстовые ячейки, добавление и удаление серии и категории; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует четырнадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, знаковые значения, пустые и текстовые ячейки, добавление и удаление серии и категории, независимый разворот таблицы и диаграммы; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует пятнадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, знаковые значения, пустые и текстовые ячейки, серии и категории, независимый разворот таблицы и диаграммы, включение и отключение строки 100%=; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует семнадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, знаковые значения, пустые и текстовые ячейки, серии и категории, независимый разворот таблицы и диаграммы, включение и отключение строки 100%=, скрытие серии и категории; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует семнадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, непрерывный порядок положительных, нулевых и отрицательных частей стека, пустые и текстовые ячейки, серии и категории, независимый разворот таблицы и диаграммы, включение и отключение строки 100%=, скрытие серии и категории; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует восемнадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, непрерывный порядок положительных, нулевых и отрицательных частей стека, пустые и текстовые ячейки, серии и категории, независимый разворот таблицы и диаграммы, включение и отключение строки 100%=, скрытие серии и категории, ручные границы процентной шкалы; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует девятнадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, непрерывный порядок положительных, нулевых и отрицательных частей стека, пустые и текстовые ячейки, серии и категории, независимый разворот таблицы и диаграммы, включение и отключение строки 100%=, скрытие серии и категории, ручные границы процентной шкалы, все режимы сортировки сегментов с сохранением связи с исходными строками; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует двадцать отдельных слайдов: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, непрерывный порядок положительных, нулевых и отрицательных частей стека, пустые и текстовые ячейки, серии и категории, независимый разворот таблицы и диаграммы, включение и отключение строки 100%=, скрытие серии и категории, ручные границы процентной шкалы, все режимы сортировки сегментов и категорий с сохранением связи с исходными строками и столбцами; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Проверка 100% гистограммы использует двадцать три отдельных слайда: процентные пункты, итог 100%=, четыре направления, стрелки сравнения, параметры создания, отмена, непрерывный порядок положительных, нулевых и отрицательных частей стека, пустые и текстовые ячейки, серии и категории, независимый разворот таблицы и диаграммы, включение и отключение строки 100%=, скрытие серии и категории, ручные границы процентной шкалы, все режимы сортировки сегментов и категорий, маска скругления Stack в вертикальном, горизонтальном и обратном направлениях; сохранение, повторное открытие и перезапуск подтверждены, процессы Р-7 закрываются",
+        "Family smoke проверяет persistence/restart шести семейств и может выбирать любой из 20 типов; текущий payload проходит scatter и bubble",
+        "BAR-A112 hint keyboard evidence квалифицируется отдельно от вычисления формулы; отсутствие trusted input — TESTABILITY_GAP"
+      ],
+      "evidence": [
+        {
+          "path": "tests/r7-desktop/bar-regression-smoke.spec.ts",
+          "symbol": "test"
+        },
+        {
+          "path": "tests/r7-desktop/bar-data-persistence-transitions.spec.ts",
+          "symbol": "bar: property-переходы на отдельных слайдах"
+        },
+        {
+          "path": "tests/r7-desktop/bar-rounded-percent-regression.spec.ts",
+          "symbol": "скругление: 0–100 преобразуются с учётом геометрии диаграммы"
+        },
+        {
+          "path": "tests/r7-desktop/bar-xlsx-number-formats.spec.ts",
+          "symbol": "сохраняет числовые форматы реальной XLSX-привязки"
+        },
+        {
+          "path": "tests/r7-desktop/bar-xlsx-number-format-matrix.spec.ts",
+          "symbol": "сохраняет матрицу форматов Excel после перезапуска"
+        },
+        {
+          "path": "tests/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts",
+          "symbol": "bar: сохраняет граничные Excel formats после restart"
+        },
+        {
+          "path": "tests/r7-desktop/bar-xlsx-conditional-formatting.spec.ts",
+          "symbol": "переносит условные цвета XLSX на отдельные слайды"
+        },
+        {
+          "path": "tests/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+          "symbol": "создаёт привязку из уже открытой таблицы Р-7"
+        },
+        {
+          "path": "tests/r7-desktop/bar-formulas-regression.spec.ts",
+          "symbol": "формулы вычисляются и сохраняются"
+        },
+        {
+          "path": "tests/r7-desktop/bar-xlsx-formulas.spec.ts",
+          "symbol": "формулы из XLSX импортируются и сохраняются"
+        },
+        {
+          "path": "tests/r7-desktop/bar-lifecycle.spec.ts",
+          "symbol": "изменяет bar, выполняет undo/redo и повторно открывает редактор"
+        },
+        {
+          "path": "tests/unit/framework/regression-portability.spec.ts",
+          "symbol": "desktop regression не зависит от профиля конкретного пользователя"
+        },
+        {
+          "path": "tests/r7-desktop/bar-license-transitions.spec.ts",
+          "symbol": "Гистограмма с накоплением: FREE → ENTERPRISE → FREE"
+        },
+        {
+          "path": "tests/r7-desktop/bar-license-deactivation.spec.ts",
+          "symbol": "Гистограмма с накоплением: ENTERPRISE → FREE"
+        },
+        {
+          "path": "tests/r7-desktop/bar-visual-baseline.spec.ts",
+          "symbol": "claim: visual canonical FREE/ENTERPRISE"
+        },
+        {
+          "path": "tests/r7-desktop/bar-crash-recovery.spec.ts",
+          "symbol": "Гистограмма с накоплением: восстановление после аварийного закрытия Р-7"
+        },
+        {
+          "path": "tests/r7-desktop/bar-fill-persistence-regression.spec.ts",
+          "symbol": "пользовательская заливка сохраняется после перезапуска"
+        },
+        {
+          "path": "tests/r7-desktop/bar-license-session-activation.spec.ts",
+          "symbol": "один ключ открывает дневную ENTERPRISE-сессию"
+        },
+        {
+          "path": "tests/r7-desktop/bar-license-session-cleanup.spec.ts",
+          "symbol": "аварийно завершает дневную ENTERPRISE-сессию"
+        },
+        {
+          "path": "tests/r7-desktop/bar-rounded-selection-regression.spec.ts",
+          "symbol": "ROUNDING_COLUMN_CHART_TYPES"
+        },
+        {
+          "path": "tests/r7-desktop/bar-label-collision.spec.ts",
+          "symbol": "подписи не перекрываются до и после перезапуска"
+        },
+        {
+          "path": "tests/r7-desktop/bar-scale-break-decision.spec.ts",
+          "symbol": "разрыв шкалы только в допустимой части"
+        },
+        {
+          "path": "tests/r7-desktop/bar-axis-label-layout.spec.ts",
+          "symbol": "bar.axes.label-layout"
+        },
+        {
+          "path": "tests/r7-desktop/bar-fill-pixel-oracle.spec.ts",
+          "symbol": "bar.columns.fill-pixel-oracle"
+        },
+        {
+          "path": "tests/r7-desktop/bar-xlsx-color-hash.spec.ts",
+          "symbol": "bar.links.color-hash-update"
+        },
+        {
+          "path": "tests/r7-desktop/bar-license-expiry.spec.ts",
+          "symbol": "claim: authentic license expiry runtime/restart"
+        },
+        {
+          "path": "tests/r7-desktop/bar-license-session-activation.spec.ts",
+          "symbol": "claim: accepted ENTERPRISE persists through process restart"
+        },
+        {
+          "path": "tests/r7-desktop/bar-license-invalid-key.spec.ts",
+          "symbol": "claim: invalid key rejection remains FREE through process restart"
+        },
+        {
+          "path": "tests/r7-desktop/chart-family-runtime-smoke.spec.ts",
+          "symbol": "FAMILY_RUNTIME_REPRESENTATIVES"
+        },
+        {
+          "path": "tests/r7-desktop/percent-core-runtime.spec.ts",
+          "symbol": "процентные пункты и строка 100%="
+        },
+        {
+          "path": "tests/r7-desktop/free-label-position-regression.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/copy-style-data-invariants.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/conditional-priority-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/embedded-font-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/gantt-milestone-date-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/table-alignment-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/line-legend-color-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/line-segment-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/line-cell-fill-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/unavailable-link-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/gantt-task-date-selection-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/local-sheet-unavailable-release.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/r7-spreadsheet-local-probe.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/categories-data-links-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/conditional-chart-colors-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/conditional-priority-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/copy-style-full-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/date-time-import-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/embedded-font-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/eyedropper-dom-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/eyedropper-domains-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/eyedropper-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/formulas-preview-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/gantt-milestone-date-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/gantt-task-date-selection-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/line-arrows-native-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/line-arrows-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/line-cell-fill-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/line-legend-color-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/line-segment-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/linked-formula-move-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/linked-formula-move-state-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/linked-formula-original-example-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/local-sheet-unavailable-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/mac-original-migration-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/migration-size-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/milestone-creation-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/partial-label-text-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/table-alignment-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/unavailable-link-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/bar-arrows-native-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/copy-style-multiple-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/line-arrows-hide-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/arrows-family-regression-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/copy-style-incompatible-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/source-rebind-width-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/line-arrows-source-contract-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/line-arrows-lifecycle-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/conditional-rule-transitions-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/multiple-charts-native-identity-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/developer-cf-comments-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/developer-refresh-comments-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/excel-1900-compatibility-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/multiline-label-editor-height-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/refresh-imported-link-durability-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/multiline-label-layout-integration-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-release.spec.ts",
+          "symbol": "./cf-four-host-support.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-support.ts",
+          "symbol": "new R7Application("
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-release.spec.ts",
+          "symbol": "import"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-support.ts",
+          "symbol": "import"
+        },
+        {
+          "path": "tests/r7-desktop/cf-profile-recovery.spec.ts",
+          "symbol": "import"
+        },
+        {
+          "path": "tests/r7-desktop/empty-datasets-table-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/linked-formula-clear-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/multi-presentation-update-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/pivot-range-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        }
+      ]
+    },
+    {
+      "id": "runner-scripts",
+      "path": "scripts",
+      "role": "CLI запуск регрессов, генератор source-derived inventory и QA gates",
+      "entrypoints": [
+        "run-r7-regression.ts",
+        "run-r7-transitions.ts",
+        "run-r7-rounding.ts",
+        "run-r7-xlsx-formats.ts",
+        "run-r7-formulas.ts",
+        "run-r7-xlsx-number-matrix.ts",
+        "run-r7-xlsx-conditional.ts",
+        "run-r7-opened-workbook.ts",
+        "qa-guard.ts",
+        "run-r7-xlsx-formulas.ts",
+        "run-r7-license-transitions.ts",
+        "run-r7-license-deactivation.ts",
+        "run-r7-visual-regression.ts",
+        "run-r7-crash-recovery.ts",
+        "run-r7-enterprise-session.ts",
+        "run-r7-fill-persistence.ts",
+        "run-r7-rounding-selection.ts",
+        "write-bar-algorithm-inventory.ts",
+        "run-r7-label-collision.ts",
+        "run-r7-axis-label-layout.ts",
+        "run-r7-fill-pixel-oracle.ts",
+        "run-r7-xlsx-color-hash.ts",
+        "validate-r7-rounding-fixture.ts",
+        "run-r7-license-expiry.ts",
+        "validate-bar-a115-decision.ts",
+        "audit-bar-completion-gates.ts",
+        "run-r7-license-expiry-session.ts",
+        "run-r7-license-invalid-key.ts",
+        "write-chart-capability-catalog.ts",
+        "run-r7-percent-core.ts",
+        "qa:r7:mac:payload",
+        "run-r7-macos-windows-candidates.ts",
+        "scripts/macos/verify-ms-package.py",
+        "scripts/macos/probe-ms-service.py",
+        "audit-r7-macos-run.ts",
+        "scripts/build-ms-cf-batch-fixtures.ts",
+        "scripts/prepare-formula-warning-fixtures.ts",
+        "scripts/warning-observer-snapshot.ts",
+        "npx tsx scripts/run-fast-regression.ts --workers 6,2,2",
+        "npx tsx scripts/run-owned-windows-host.ts config.json sky-bridge.ts scenario.ts",
+        "npm run test:plan -- configs/regression-plan.framework.json",
+        "npm run test:ui -- --plan configs/regression-plan.framework.json",
+        "npm run qa:research -- --source ../slider-charts-core --base SHA",
+        "npm run qa:tools:setup -- --apply",
+        "node --import tsx scripts/qa/task-phase.ts status --state state.json",
+        "npm run test:core:headless"
+      ],
+      "tests": [
+        "tests/unit/scenarios/bar-algorithm-inventory.spec.ts",
+        "tests/unit/framework/license-expiry-session-script.spec.ts",
+        "tests/unit/scenarios/chart-type-catalog.spec.ts",
+        "scripts/macos/test_inspect_r7_package.py",
+        "scripts/macos/test_verify_ms_package.py",
+        "scripts/macos/test_probe_ms_service.py",
+        "tests/unit/fixtures/ms-cf-batch-fixture.spec.ts",
+        "tests/unit/unsupported-formula-warning-fixture.spec.ts",
+        "tests/unit/warning-observer.spec.ts",
+        "tests/unit/fast-regression-runner.spec.ts",
+        "tests/unit/qa-task-phase.spec.ts",
+        "tests/source-core/release-delta.spec.ts"
+      ],
+      "constraints": [
+        "Роли запускаются последовательно",
+        "Rounding phase явно разделяет legacy baseline и current regression",
+        "ENTERPRISE activation, regression и deactivation оркестрируются одной командой; isolated transition не входит в регулярный запуск",
+        "visual:add-missing создаёт только отсутствующие PNG и не перезаписывает существующие baselines",
+        "Source-derived JSON v3 генерируется только из исполняемой модели и проверяется unit-gate",
+        "Migration preflight завершается до запуска Р-7 при неполном или неутверждённом legacy fixture",
+        "Expiry arm переиспользует одну активацию для functional, visual, crash и authentic expiry",
+        "Все runners, изменяющие лицензию, занимают общий межпроцессный lock",
+        "XLSX format matrix принимает явный список case id для focused wave до трёх классов"
+      ],
+      "evidence": [
+        {
+          "path": "scripts/run-r7-regression.ts",
+          "symbol": "roles"
+        },
+        {
+          "path": "scripts/run-r7-transitions.ts",
+          "symbol": "bar-data-persistence-transitions.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-rounding.ts",
+          "symbol": "SLIDER_ROUNDING_PHASE"
+        },
+        {
+          "path": "scripts/run-r7-formulas.ts",
+          "symbol": "bar-formulas-regression.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-formats.ts",
+          "symbol": "bar-xlsx-number-formats.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-number-matrix.ts",
+          "symbol": "bar-xlsx-number-format-matrix.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-conditional.ts",
+          "symbol": "bar-xlsx-conditional-formatting.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-opened-workbook.ts",
+          "symbol": "bar-opened-excel-workbook-link.spec.ts"
+        },
+        {
+          "path": "scripts/qa-guard.ts",
+          "symbol": "getProductRepoStatuses"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-formulas.ts",
+          "symbol": "bar-xlsx-formulas.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-license-transitions.ts",
+          "symbol": "bar-license-transitions.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-license-deactivation.ts",
+          "symbol": "bar-license-deactivation.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-visual-regression.ts",
+          "symbol": "bar-visual-baseline.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-crash-recovery.ts",
+          "symbol": "bar-crash-recovery.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-enterprise-session.ts",
+          "symbol": "runSpec"
+        },
+        {
+          "path": "scripts/run-r7-fill-persistence.ts",
+          "symbol": "runSubprocess"
+        },
+        {
+          "path": "scripts/run-r7-rounding-selection.ts",
+          "symbol": "bar-rounded-selection-regression.spec.ts"
+        },
+        {
+          "path": "scripts/write-bar-algorithm-inventory.ts",
+          "symbol": "buildBarAlgorithmInventoryV3"
+        },
+        {
+          "path": "scripts/run-r7-stack-rules.ts",
+          "symbol": "bar-stack-algorithm-rules.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-label-collision.ts",
+          "symbol": "bar-label-collision.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-axis-label-layout.ts",
+          "symbol": "bar-axis-label-layout.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-fill-pixel-oracle.ts",
+          "symbol": "bar-fill-pixel-oracle.spec.ts"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-color-hash.ts",
+          "symbol": "bar-xlsx-color-hash.spec.ts"
+        },
+        {
+          "path": "scripts/validate-r7-rounding-fixture.ts",
+          "symbol": "validateLegacyRoundingFixture"
+        },
+        {
+          "path": "scripts/run-r7-license-expiry.ts",
+          "symbol": "runSubprocess"
+        },
+        {
+          "path": "scripts/validate-bar-a115-decision.ts",
+          "symbol": "validatePercentPrecisionDecision"
+        },
+        {
+          "path": "scripts/audit-bar-completion-gates.ts",
+          "symbol": "auditBarCompletionGates"
+        },
+        {
+          "path": "scripts/run-r7-license-expiry-session.ts",
+          "symbol": "runArmRegression"
+        },
+        {
+          "path": "scripts/run-r7-license-invalid-key.ts",
+          "symbol": "withLicenseRunLock"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-number-matrix.ts",
+          "symbol": "SLIDER_R7_FORMAT_MATRIX_CASES"
+        },
+        {
+          "path": "scripts/write-chart-capability-catalog.ts",
+          "symbol": "validateChartTypeCatalog"
+        },
+        {
+          "path": "scripts/run-r7-percent-core.ts",
+          "symbol": "runSubprocess"
+        },
+        {
+          "path": "scripts/macos/inspect-r7-package.py",
+          "symbol": "def inspect"
+        },
+        {
+          "path": "scripts/run-r7-macos-windows-candidates.ts",
+          "symbol": "transform"
+        },
+        {
+          "path": "scripts/macos/verify-ms-package.py",
+          "symbol": "run_gate"
+        },
+        {
+          "path": "scripts/macos/probe-ms-service.py",
+          "symbol": "probe"
+        },
+        {
+          "path": "scripts/audit-r7-macos-run.ts",
+          "symbol": "readMacCandidateRun"
+        },
+        {
+          "path": "scripts/build-ms-cf-batch-fixtures.ts",
+          "symbol": "buildMsCfBatchFixtures"
+        },
+        {
+          "path": "scripts/prepare-formula-warning-fixtures.ts",
+          "symbol": "prepareWarningFixture("
+        },
+        {
+          "path": "scripts/warning-observer-snapshot.ts",
+          "symbol": "observeMsWarning("
+        },
+        {
+          "path": "scripts/audit-mac-evidence.ts",
+          "symbol": "verifyMacEvidenceReceipt"
+        },
+        {
+          "path": "scripts/run-fast-regression.ts",
+          "symbol": "runFastRegression("
+        },
+        {
+          "path": "scripts/run-owned-windows-host.ts",
+          "symbol": "runOwnedWindowsHost"
+        },
+        {
+          "path": "scripts/qa/task-phase.ts",
+          "symbol": "main"
+        },
+        {
+          "path": "src/qa/task-phases.ts",
+          "symbol": "summarizePlatforms"
+        },
+        {
+          "path": "src/qa/task-phases.ts",
+          "symbol": "gatePhase"
+        },
+        {
+          "path": "scripts/run-core-headless.ts",
+          "symbol": "runSubprocess"
+        },
+        {
+          "path": "src/research/core-headless/source-runtime.ts",
+          "symbol": "loadCoreSource"
+        }
+      ]
+    },
+    {
+      "id": "codemap-generator",
+      "path": "scripts/generate-codemap.ts",
+      "role": "Собственный генератор карты фреймворка автотестов",
+      "entrypoints": [
+        "npm run docs:codemap"
+      ],
+      "tests": [
+        "tests/unit/async-codemap-migration.spec.ts"
+      ],
+      "constraints": [
+        "Изменяет только docs/codemap этого репозитория",
+        "Legacy evidence проверяет физическое тело и реальные import targets; одного compat wrapper недостаточно"
+      ],
+      "evidence": [
+        {
+          "path": "scripts/generate-codemap.ts",
+          "symbol": "fileURLToPath(import.meta.url)"
+        },
+        {
+          "path": "scripts/generate-codemap.ts",
+          "symbol": "readCodemapSource"
+        }
+      ]
+    },
+    {
+      "id": "markdown-graph",
+      "path": "scripts/markdown-graph.ts",
+      "role": "Проверяемый граф ссылок документов и материалов подтверждения",
+      "entrypoints": [
+        "buildMarkdownGraph"
+      ],
+      "tests": [
+        "tests/unit/framework/markdown-graph.spec.ts"
+      ],
+      "constraints": [
+        "Связь требует реальной Markdown-ссылки и строки источника"
+      ],
+      "evidence": [
+        {
+          "path": "scripts/markdown-graph.ts",
+          "symbol": "export function buildMarkdownGraph"
+        }
+      ]
+    },
+    {
+      "id": "r7-macos-runtime",
+      "path": "src/r7/macos",
+      "role": "Mac runtime Р-7 и общий GUI/workspace coordinator Р-7/MS Office",
+      "entrypoints": [
+        "MacR7Application.openPresentation",
+        "parseMacProcesses",
+        "parseMacListener",
+        "verifyMacPayload",
+        "MacR7Session.savePresentationThroughMenu",
+        "windows-candidate-application.R7Application",
+        "transformWindowsCandidate",
+        "MAC_CANDIDATE_CONFIGURATIONS",
+        "classifyMacCandidateResults",
+        "qualifyMacCategoryFormulaSlots",
+        "candidate-run-audit.ts",
+        "planMacCandidateResume",
+        "readMacCandidateRun",
+        "WindowsProcessBackend",
+        "recoverOwnedCandidateHang",
+        "readAppleSelectionPlatform",
+        "withMacSelectionModifiers",
+        "SliderDiagramDriver.selectBarColumnsForRounding (Mac)",
+        "runNativeSaveWriteBarrier",
+        "createNativeTextSelectAllDispatcher",
+        "readMacNativeTextFocus",
+        "observeMacNativeSaveWrite"
+      ],
+      "tests": [
+        "tests/unit/r7/macos-application.spec.ts",
+        "tests/r7-macos/bar-persistence.spec.ts",
+        "tests/unit/r7/macos-payload.spec.ts",
+        "tests/unit/r7/macos-candidate-source.spec.ts",
+        "tests/unit/r7/windows-candidate-results.spec.ts",
+        "tests/unit/r7/macos-persistence-model.spec.ts",
+        "tests/unit/r7/mac-candidate-run-audit.spec.ts",
+        "tests/unit/r7/mac-candidate-resume-plan.spec.ts",
+        "tests/unit/r7/mac-candidate-process-backend.spec.ts",
+        "tests/unit/r7/macos-slider-diagram-driver.spec.ts",
+        "tests/unit/r7/macos-selection-modifiers.spec.ts",
+        "tests/unit/r7/mac-candidate-hang-recovery.spec.ts",
+        "tests/unit/r7/mac-candidate-hang-runner.spec.ts",
+        "tests/unit/r7/macos-native-save-write-barrier.spec.ts",
+        "tests/unit/r7/native-text-select-all.spec.ts",
+        "tests/unit/r7/macos-application-capabilities.spec.ts",
+        "tests/unit/framework/mac-scenario-isolation.spec.ts",
+        "tests/unit/framework/mac-fixture-scope.spec.ts",
+        "tests/unit/framework/mac-evidence-verifier.spec.ts"
+      ],
+      "constraints": [
+        "Точный executable и время старта PID; только loopback CDP",
+        "Чужой процесс не завершается",
+        "Регистрационное окно закрывается только известной кнопкой Продолжить",
+        "Mac-verdict имеет собственный basis; Windows verdict не наследуется",
+        "Windows candidates — characterization до Mac review; COM/discovery не подменяются успехом",
+        "Mac modifier: только semantic selection; GUI qualification и model invariants учитываются раздельно"
+      ],
+      "evidence": [
+        {
+          "path": "src/r7/macos/r7-application.ts",
+          "symbol": "MacR7Application"
+        },
+        {
+          "path": "scripts/macos/r7-registration.swift",
+          "symbol": "AXUIElementPerformAction"
+        },
+        {
+          "path": "src/r7/macos/payload-identity.ts",
+          "symbol": "verifyMacPayload"
+        },
+        {
+          "path": "src/r7/macos/windows-candidate-application.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "src/r7/macos/windows-candidate-source.ts",
+          "symbol": "transformWindowsCandidate"
+        },
+        {
+          "path": "src/r7/macos/windows-candidate-configurations.ts",
+          "symbol": "MAC_CANDIDATE_CONFIGURATIONS"
+        },
+        {
+          "path": "src/r7/macos/windows-candidate-results.ts",
+          "symbol": "classifyMacCandidateResults"
+        },
+        {
+          "path": "src/r7/macos/persistence-model.ts",
+          "symbol": "qualifyMacCategoryFormulaSlots"
+        },
+        {
+          "path": "src/r7/macos/candidate-run-audit.ts",
+          "symbol": "auditMacCandidateRun"
+        },
+        {
+          "path": "src/r7/macos/candidate-resume-plan.ts",
+          "symbol": "planMacCandidateResume"
+        },
+        {
+          "path": "src/r7/macos/candidate-run-reader.ts",
+          "symbol": "readMacCandidateRun"
+        },
+        {
+          "path": "src/r7/macos/candidate-process-backend.ts",
+          "symbol": "WindowsProcessBackend"
+        },
+        {
+          "path": "src/r7/macos/slider-diagram-driver.ts",
+          "symbol": "selectBarColumnsForRounding"
+        },
+        {
+          "path": "src/r7/macos/selection-modifiers.ts",
+          "symbol": "withMacSelectionModifiers"
+        },
+        {
+          "path": "src/r7/macos/candidate-hang-recovery.ts",
+          "symbol": "recoverOwnedCandidateHang"
+        },
+        {
+          "path": "src/r7/macos/r7-application.ts",
+          "symbol": "readMacNativeTextFocus"
+        },
+        {
+          "path": "src/r7/macos/native-save-write-barrier.ts",
+          "symbol": "runNativeSaveWriteBarrier"
+        },
+        {
+          "path": "src/r7/macos/native-text-select-all.ts",
+          "symbol": "createNativeTextSelectAllDispatcher"
+        },
+        {
+          "path": "src/macos/gui-resource.ts",
+          "symbol": "createMacGuiCoordinator"
+        },
+        {
+          "path": "src/macos/scenario-workspace.ts",
+          "symbol": "withMacWorkspace"
+        },
+        {
+          "path": "src/macos/evidence-writer.ts",
+          "symbol": "createMacEvidenceWriter"
+        },
+        {
+          "path": "src/macos/evidence-verifier.ts",
+          "symbol": "verifyMacEvidenceReceipt"
+        },
+        {
+          "path": "src/macos/evidence-verifier.ts",
+          "symbol": "sealMacArtifactIndex"
+        }
+      ]
+    },
+    {
+      "id": "r7-macos-tests",
+      "path": "tests/r7-macos",
+      "role": "Независимые Mac integration:20типов, trusted keyboard, оформление и XLSX",
+      "entrypoints": [
+        "bar-persistence.spec.ts",
+        "chart-types.spec.ts",
+        "data-format-import.spec.ts",
+        "mac-test-support.ts",
+        "lifecycle-discard.spec.ts",
+        "formula-display.spec.ts",
+        "legacy-corpus-conversion.spec.ts",
+        "selection-modifiers.spec.ts",
+        "native-cell-replacement.spec.ts"
+      ],
+      "tests": [
+        "tests/r7-macos/bar-persistence.spec.ts",
+        "tests/r7-macos/chart-types.spec.ts",
+        "tests/r7-macos/data-format-import.spec.ts",
+        "tests/r7-macos/mac-test-support.ts",
+        "tests/r7-macos/lifecycle-discard.spec.ts",
+        "tests/r7-macos/formula-display.spec.ts",
+        "tests/r7-macos/selection-modifiers.spec.ts",
+        "tests/r7-macos/legacy-corpus-conversion.spec.ts",
+        "tests/r7-macos/native-cell-replacement.spec.ts"
+      ],
+      "constraints": [
+        "Запуск явно включается SLIDER_R7_MAC_ENABLED",
+        "Нельзя объявлять integration native data-entry E2E"
+      ],
+      "evidence": [
+        {
+          "path": "tests/r7-macos/bar-persistence.spec.ts",
+          "symbol": "test"
+        },
+        {
+          "path": "tests/r7-macos/chart-types.spec.ts",
+          "symbol": "test"
+        },
+        {
+          "path": "tests/r7-macos/data-format-import.spec.ts",
+          "symbol": "test"
+        },
+        {
+          "path": "tests/r7-macos/mac-test-support.ts",
+          "symbol": "MacCase"
+        },
+        {
+          "path": "tests/r7-macos/lifecycle-discard.spec.ts",
+          "symbol": "test"
+        },
+        {
+          "path": "tests/r7-macos/formula-display.spec.ts",
+          "symbol": "test"
+        },
+        {
+          "path": "tests/r7-macos/selection-modifiers.spec.ts",
+          "symbol": "selectBarColumnsForRounding"
+        },
+        {
+          "path": "tests/r7-macos/legacy-corpus-conversion.spec.ts",
+          "symbol": "readLegacyCorpus"
+        },
+        {
+          "path": "tests/r7-macos/native-cell-replacement.spec.ts",
+          "symbol": "Input.dispatchKeyEvent"
+        }
+      ]
+    },
+    {
+      "id": "ms-office-integration-tests",
+      "path": "tests/desktop-office",
+      "role": "Интеграционные проверки установленного Windows MS Office редактора",
+      "entrypoints": [
+        "multiline-label-layout-integration.spec.ts",
+        "ms-table-alignment-integration.spec.ts",
+        "ms-chart-algorithms-integration.spec.ts",
+        "ms-embedded-fonts-integration.spec.ts",
+        "ms-file-import-integration.spec.ts",
+        "ms-gantt-integration.spec.ts",
+        "ms-copy-style-integration.spec.ts",
+        "ms-cf-batch-integration.spec.ts",
+        "npx playwright test --project=unit tests/unit/ms-cf-fixtures.spec.ts tests/unit/ms-cf-artifact-verifier.spec.ts",
+        "npx playwright test --project=unit tests/unit/ms-cf-fixtures.spec.ts tests/unit/ms-cf-artifact-verifier.spec.ts tests/unit/ms-cf-capture.spec.ts",
+        "ms-formula-warning-integration.spec.ts"
+      ],
+      "tests": [
+        "tests/desktop-office/multiline-label-layout-integration.spec.ts",
+        "tests/desktop-office/ms-table-alignment-integration.spec.ts",
+        "tests/desktop-office/ms-chart-algorithms-integration.spec.ts",
+        "tests/desktop-office/ms-embedded-fonts-integration.spec.ts",
+        "tests/desktop-office/ms-file-import-integration.spec.ts",
+        "tests/desktop-office/ms-gantt-integration.spec.ts",
+        "tests/desktop-office/ms-copy-style-integration.spec.ts",
+        "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+        "tests/unit/ms-cf-fixtures.spec.ts",
+        "tests/unit/ms-cf-artifact-verifier.spec.ts",
+        "tests/unit/ms-cf-capture.spec.ts",
+        "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+        "tests/unit/warning-observer.spec.ts",
+        "tests/unit/ms-cf-priority-transition-oracle.spec.ts"
+      ],
+      "constraints": [
+        "Actual установленный MS editor; explicit opt-in, exact target/path и ownership guards",
+        "Переиспользуется generic CDP, без R7 host/driver и mocks",
+        "Ручной native opener — внешний DYNAMIC_RUNTIME precondition",
+        "Runtime API через evaluate — DYNAMIC_RUNTIME, не прямые AST imports продукта",
+        "Integration не означает native E2E, Save/restart или полную приёмку задачи",
+        "Изменяющие модель suites проверяют restore; fonts suite только читает",
+        "CF batch getSerializedData синхронизирует LS cache; facade integration не доказывает native Save/restart",
+        "Изолированные temporary directories; без GUI/COM/CDP",
+        "Конкурентная запись одного файла — намеренный race test",
+        "Warning integration: public preview opener и trusted clicks; OS picker/placement/Save/restart не аттестуются"
+      ],
+      "evidence": [
+        {
+          "path": "tests/desktop-office/multiline-label-layout-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-table-alignment-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-chart-algorithms-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-embedded-fonts-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-file-import-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-gantt-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-copy-style-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/unit/ms-cf-fixtures.spec.ts",
+          "symbol": "createMsCfFixture"
+        },
+        {
+          "path": "tests/unit/ms-cf-artifact-verifier.spec.ts",
+          "symbol": "verifyCfArtifact"
+        },
+        {
+          "path": "tests/unit/ms-cf-capture.spec.ts",
+          "symbol": "captureMsCfSnapshot"
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "../../src/r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "validateWarningObserverOptions("
+        }
+      ]
+    },
+    {
+      "id": "ms-office-native-diagnostics",
+      "path": "src/desktop-office",
+      "role": "Диагностика MS Office и устойчивый quarantine guard",
+      "entrypoints": [
+        "readMsNativeErrors",
+        "msCfQuarantinePath",
+        "compareSnapshot",
+        "createMsCfFixture",
+        "validateMsCfFixture",
+        "verifyCfArtifact",
+        "readCfSavedModel",
+        "runCfArtifactCommand",
+        "assertCfOwnership",
+        "captureMsCfSnapshot",
+        "runCfCaptureCommand",
+        "npx tsx src/desktop-office/ms-cf-capture.ts",
+        "observeMsWarning",
+        "validateWarningObserverOptions",
+        "WARNING_DIRECT_READ",
+        "WARNING_CLICK_TARGET_READ",
+        "WARNING_SOURCE_SHEETS_READ",
+        "verifyPriorityTransitions",
+        "runOwnedWindowsHost",
+        "qualifyWindowsShutdownMatrix",
+        "createWindowsNativeHostUi",
+        "skipOwnedR7Update",
+        "Invoke-OwnedPowerPointClose"
+      ],
+      "tests": [
+        "tests/unit/fixtures/ms-cf-batch-fixture.spec.ts",
+        "tests/unit/desktop-office/ms-cf-snapshot-oracle.spec.ts",
+        "tests/unit/ms-cf-fixtures.spec.ts",
+        "tests/unit/ms-cf-artifact-verifier.spec.ts",
+        "tests/unit/ms-cf-capture.spec.ts",
+        "tests/unit/warning-observer.spec.ts",
+        "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+        "tests/unit/ms-native-error-reader.spec.ts",
+        "tests/unit/ms-warning-completion-contract.spec.ts",
+        "tests/unit/ms-cf-priority-transition-oracle.spec.ts",
+        "tests/unit/owned-windows-host.spec.ts",
+        "tests/unit/sky-owned-host-ui.spec.ts",
+        "tests/unit/resource-lifecycle.spec.ts",
+        "tests/unit/async-native-host-cli.spec.ts",
+        "tests/unit/windows-native-host-ui.spec.ts",
+        "tests/unit/async-native-os-precision.spec.ts",
+        "tests/unit/async-windows-owned-updater-controls.spec.ts"
+      ],
+      "constraints": [
+        "Только чтение Application/Slider_AI; временная корреляция не доказывает host PID",
+        "Новые ошибки дают INCONCLUSIVE_NATIVE_ERROR, unit проверяет guard path",
+        "CF comparator проверяет предоставленный snapshot; unit/receipt flags не доказывают native выполнение",
+        "Новые книги NATIVE_NOT_RUN; unit/ExcelJS read не доказывают native Excel",
+        "remaining29 переиспользует прежний batch generator; wx и отдельные mkdtemp",
+        "NOT_PROVEN_BY_REPLAY; pure ownership receipt не является native producer",
+        "Capture/restart отсутствуют; XML extraction узкий, не универсальный validator",
+        "Только согласованный GUI/CDP слот и local9335 exact installed target/own ID",
+        "Direct serialize без facade setters; wx artifacts; close только своего socket",
+        "Unit mock не заменяет native import/Save/restart",
+        "Read-only warning snapshot не доказывает native ACK/count/Save lifecycle; local9335/exact installed target/sourceSHA/own ID обязательны",
+        "Native health читает EventLogReader без message resources; фильтрует ошибки до вывода; warning Cancel ждёт completion Promise false",
+        "Target13: stored и3opaque interior probes; controls12/14 MODEL_ONLY",
+        "Полная provenance и unrelated stored invariant; import correctness/native GUI не доказываются",
+        "Host binding PP9335/Excel9336: before/after OS parent chain и отдельный process-local WebView UDF",
+        "Owned Windows host: family lease, PID/exe/start/HWND, Sky AltF4, await exit; borrowed и unknown не закрываются; cleanup failure quarantine",
+        "Default Windows OS adapter в проекте: assert/close, PID/exe/start/HWND/document. Sky — optional integration; native scope квалифицируется отдельно.",
+        "Updater Skip отдельный version-pinned opt-in; notice-only не закрывает generic modal. PowerPoint bounded own-frame close допускает known LastSaved suffix, final exit проверяет backend."
+      ],
+      "evidence": [
+        {
+          "path": "src/desktop-office/ms-native-error-log.ts",
+          "symbol": "readMsNativeErrors"
+        },
+        {
+          "path": "tests/unit/fixtures/ms-cf-batch-fixture.spec.ts",
+          "symbol": "msCfQuarantinePath"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-snapshot-oracle.ts",
+          "symbol": "compareSnapshot"
+        },
+        {
+          "path": "tests/unit/desktop-office/ms-cf-snapshot-oracle.spec.ts",
+          "symbol": "../../../src/desktop-office/ms-cf-snapshot-oracle.js"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-fixtures.ts",
+          "symbol": "export async function createMsCfFixture"
+        },
+        {
+          "path": "tests/unit/ms-cf-fixtures.spec.ts",
+          "symbol": "Promise.allSettled"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-artifact-verifier.ts",
+          "symbol": "export async function verifyCfArtifact"
+        },
+        {
+          "path": "tests/unit/ms-cf-artifact-verifier.spec.ts",
+          "symbol": "duplicate OPC"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "export async function captureMsCfSnapshot"
+        },
+        {
+          "path": "tests/unit/ms-cf-capture.spec.ts",
+          "symbol": "runInNewContext"
+        },
+        {
+          "path": "src/desktop-office/warning-observer.ts",
+          "symbol": "export async function observeMsWarning"
+        },
+        {
+          "path": "tests/unit/warning-observer.spec.ts",
+          "symbol": "WARNING_DIRECT_READ"
+        },
+        {
+          "path": "src/desktop-office/ms-native-error-log.ts",
+          "symbol": "buildMsNativeErrorCommand"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-priority-transition-oracle.ts",
+          "symbol": "export function verifyPriorityTransitions"
+        },
+        {
+          "path": "tests/unit/ms-cf-priority-transition-oracle.spec.ts",
+          "symbol": "verifyPriorityTransitions"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "promisify(execFile)"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "from 'node:child_process'"
+        },
+        {
+          "path": "tests/unit/owned-windows-host.spec.ts",
+          "symbol": "import"
+        },
+        {
+          "path": "tests/unit/sky-owned-host-ui.spec.ts",
+          "symbol": "import"
+        },
+        {
+          "path": "tests/unit/resource-lifecycle.spec.ts",
+          "symbol": "import"
+        },
+        {
+          "path": "src/desktop-office/owned-windows-host.ts",
+          "symbol": "acquireWindowsHostLease"
+        },
+        {
+          "path": "src/scenarios/windows-owned-host-qualification.ts",
+          "symbol": "Promise.allSettled"
+        },
+        {
+          "path": "src/desktop-office/windows-owned-updater.ts",
+          "symbol": "skipOwnedR7Update"
+        },
+        {
+          "path": "scripts/windows/owned-powerpoint-close.ps1",
+          "symbol": "Invoke-OwnedPowerPointClose"
+        }
+      ]
+    },
+    {
+      "id": "ms-cf-python",
+      "path": "python/ms_cf",
+      "role": "Python CF: fixtures и oracle; native adapter пока не квалифицирован",
+      "entrypoints": [
+        "python -m ms_cf.scenario",
+        "create_fixture",
+        "compare_snapshot"
+      ],
+      "tests": [
+        "python/tests/test_ms_cf_fixtures.py",
+        "python/tests/test_ms_cf_oracle.py",
+        "python/tests/test_ms_cf_scenario.py"
+      ],
+      "constraints": [
+        "16 pure unittest не доказывают GUI/E2E",
+        "Native HWND binding требует квалификации до запуска",
+        "GUI только после команды пользователя и согласования слота"
+      ],
+      "evidence": [
+        {
+          "path": "python/ms_cf/scenario.py",
+          "symbol": "from .fixtures import create_fixture"
+        },
+        {
+          "path": "python/ms_cf/scenario.py",
+          "symbol": "from .oracle import compare_snapshot, read_saved_model"
+        },
+        {
+          "path": "python/ms_cf/capture.py",
+          "symbol": "capture_snapshot"
+        },
+        {
+          "path": "python/ms_cf/native_windows.py",
+          "symbol": "NativeOffice"
+        }
+      ]
+    },
+    {
+      "id": "ms-macos-python",
+      "path": "src/scenarios/ms-macos-save-restart.ts",
+      "role": "Асинхронные TypeScript-сценарии Office Mac; Python только технический helper",
+      "entrypoints": [
+        "npm run qa:ms:mac:save-restart -- --list",
+        "evaluateSaveRestart",
+        "officePythonHelper",
+        "editAndSaveMacOffice",
+        "readMacPowerPointModels",
+        "cancelKnownMacEditorDialog",
+        "replaceMacTestSourceB2",
+        "ensureMacOfficeAddin"
+      ],
+      "tests": [
+        "tests/unit/ms-macos-save-restart.spec.ts",
+        "tests/unit/ms-macos-native-helper.spec.ts"
+      ],
+      "constraints": [
+        "Receipt audit не запускает GUI",
+        "Неполные доказательства не дают PASS",
+        "PP native edit/save квалифицирован отдельно; Excel остаётся TESTABILITY_GAP",
+        "Native smoke не доказывает restart или release PASS"
+      ],
+      "evidence": [
+        {
+          "path": "scripts/audit-ms-macos-save-restart.ts",
+          "symbol": "evaluateSaveRestart"
+        },
+        {
+          "path": "scripts/prepare-ms-macos-addin.ts",
+          "symbol": "ensureMacOfficeAddin"
+        },
+        {
+          "path": "src/scenarios/ms-macos-addin-startup.ts",
+          "symbol": "withOfficeHelperSession"
+        },
+        {
+          "path": "src/scenarios/ms-macos-live.ts",
+          "symbol": "editAndSaveMacOffice"
+        },
+        {
+          "path": "src/ooxml/mac-powerpoint-tags.ts",
+          "symbol": "readMacPowerPointModels"
+        },
+        {
+          "path": "src/scenarios/ms-macos-known-dialog.ts",
+          "symbol": "cancelKnownMacEditorDialog"
+        },
+        {
+          "path": "src/scenarios/ms-macos-links.ts",
+          "symbol": "replaceMacTestSourceB2"
+        },
+        {
+          "path": "tests/unit/ms-macos-save-restart.spec.ts",
+          "symbol": "evaluateSaveRestart"
+        },
+        {
+          "path": "src/scenarios/ms-macos-python-helper.ts",
+          "symbol": "spawn"
+        },
+        {
+          "path": "scripts/macos/office/helper.py",
+          "symbol": "from native_office import NativeOffice"
+        }
+      ]
+    },
+    {
+      "id": "payload-source-binding",
+      "path": "src/payload/payload-source-binding.ts",
+      "role": "Fail-closed identity установленных product-компонентов и binding к закреплённому build provenance",
+      "entrypoints": [
+        "captureInstalledPayloadIdentity",
+        "verifyPayloadSourceBinding",
+        "npm run qa:payload:capture",
+        "buildQualificationReceiptV1",
+        "verifyQualificationReceiptV1",
+        "adaptLegacyQualificationReceiptV1",
+        "emitLegacyQualificationReceiptV1",
+        "buildAlgorithmResearchRecord",
+        "validateAlgorithmResearchRecord",
+        "npm run qa:reverse-engineering"
+      ],
+      "tests": [
+        "tests/unit/payload/payload-source-binding.spec.ts",
+        "tests/unit/payload/payload-capture-cli.spec.ts",
+        "tests/unit/qualification/qualification-receipt.spec.ts",
+        "tests/unit/reverse-engineering-research.spec.ts"
+      ],
+      "constraints": [
+        "OBSERVED_BYTES, DECLARED_METADATA и VERIFIED_BINDING не смешиваются",
+        "CONFIRMED требует отдельный trust-anchor digest и точный набор plugin/core/service",
+        "Пустой production trust registry оставляет реальный payload UNBOUND",
+        "Qualification parser не создаёт QUALIFIED; verifier проверяет target/scope и фактические bytes",
+        "normal Quit, forced cleanup, save barrier и reopen новым PID имеют отдельные observations",
+        "Qualification runners пишут sibling V1 после legacy JSON; сбой sibling не меняет legacy exit semantics",
+        "Payload без подтверждённого binding остаётся PAYLOAD_ANALYZED_SOURCE_UNBOUND",
+        "Text input в WebView/HTML/URL/CSS sink требует XSS obligation",
+        "Числовой input включает finite, boundary, NaN, infinity и extreme-value cases"
+      ],
+      "evidence": [
+        {
+          "path": "src/payload/payload-source-binding.ts",
+          "symbol": "captureInstalledPayloadIdentity"
+        },
+        {
+          "path": "src/payload/payload-source-binding.ts",
+          "symbol": "verifyPayloadSourceBinding"
+        },
+        {
+          "path": "src/qualification/qualification-receipt.ts",
+          "symbol": "verifyQualificationReceiptV1"
+        },
+        {
+          "path": "src/qualification/legacy-qualification-adapter.ts",
+          "symbol": "adaptLegacyQualificationReceiptV1"
+        },
+        {
+          "path": "src/qualification/qualification-emitter.ts",
+          "symbol": "emitLegacyQualificationReceiptV1"
+        },
+        {
+          "path": "src/research/reverse-engineering/algorithm-model.ts",
+          "symbol": "buildAlgorithmResearchRecord"
+        },
+        {
+          "path": "scripts/research-reverse-engineering.ts",
+          "symbol": "main"
+        },
+        {
+          "path": "src/research/reverse-engineering/dotnet-ilspy-adapter.ts",
+          "symbol": "runDotnetIlspyQuery"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "runner-scripts",
+      "to": "r7-tests",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/run-r7-regression.ts",
+          "symbol": "runSubprocess"
+        }
+      ]
+    },
+    {
+      "from": "r7-tests",
+      "to": "presentation",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-desktop/bar-regression-smoke.spec.ts",
+          "symbol": "createBlankPresentation"
+        }
+      ]
+    },
+    {
+      "from": "r7-tests",
+      "to": "r7-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-desktop/bar-regression-smoke.spec.ts",
+          "symbol": "R7Application"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-support.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-support.ts",
+          "symbol": "R7Application("
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-release.spec.ts",
+          "symbol": "../../src/r7/windows/r7-application.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-release.spec.ts",
+          "symbol": "WindowsTargetDiscovery("
+        }
+      ]
+    },
+    {
+      "from": "r7-tests",
+      "to": "slider-driver",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-desktop/bar-regression-smoke.spec.ts",
+          "symbol": "R7BarRegressionExecutor"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-support.ts",
+          "symbol": "../../src/r7/slider/slider-diagram-driver.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-support.ts",
+          "symbol": "SliderDiagramDriver("
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-release.spec.ts",
+          "symbol": "../../src/r7/slider/xlsx-preview-driver.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-release.spec.ts",
+          "symbol": "XlsxPreviewDriver("
+        }
+      ]
+    },
+    {
+      "from": "r7-tests",
+      "to": "bar-model",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-desktop/bar-regression-smoke.spec.ts",
+          "symbol": "BarRegressionRunner"
+        }
+      ]
+    },
+    {
+      "from": "r7-tests",
+      "to": "ooxml",
+      "type": "reads",
+      "evidence": [
+        {
+          "path": "tests/r7-desktop/bar-regression-smoke.spec.ts",
+          "symbol": "inspectSliderShapes"
+        }
+      ]
+    },
+    {
+      "from": "fixtures",
+      "to": "config",
+      "type": "imports",
+      "evidence": [
+        {
+          "path": "src/fixtures/r7-fixtures.ts",
+          "symbol": "loadR7Options"
+        }
+      ]
+    },
+    {
+      "from": "fixtures",
+      "to": "r7-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/fixtures/r7-fixtures.ts",
+          "symbol": "R7Application"
+        }
+      ]
+    },
+    {
+      "from": "fixtures",
+      "to": "slider-driver",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/fixtures/r7-fixtures.ts",
+          "symbol": "SliderDiagramDriver"
+        }
+      ]
+    },
+    {
+      "from": "r7-runtime",
+      "to": "cdp",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "CdpClient"
+        }
+      ]
+    },
+    {
+      "from": "slider-driver",
+      "to": "cdp",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/r7/slider/slider-diagram-driver.ts",
+          "symbol": "SliderCdp"
+        }
+      ]
+    },
+    {
+      "from": "slider-driver",
+      "to": "bar-model",
+      "type": "imports",
+      "evidence": [
+        {
+          "path": "src/r7/slider/r7-bar-regression-executor.ts",
+          "symbol": "barDataForCase"
+        }
+      ]
+    },
+    {
+      "from": "guards-inventory",
+      "to": "config",
+      "type": "imports",
+      "evidence": [
+        {
+          "path": "src/guards/product-repos.ts",
+          "symbol": "getWorkspacePaths"
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "guards-inventory",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/qa-guard.ts",
+          "symbol": "getProductRepoStatuses"
+        },
+        {
+          "path": "scripts/audit-bar-completion-gates.ts",
+          "symbol": "auditBarCompletionGates"
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "bar-model",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/write-bar-algorithm-inventory.ts",
+          "symbol": "buildBarAlgorithmInventoryV3"
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "fixtures",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/validate-r7-rounding-fixture.ts",
+          "symbol": "validateLegacyRoundingFixture"
+        },
+        {
+          "path": "scripts/run-r7-license-expiry.ts",
+          "symbol": "bar-license-expiry.spec.ts"
+        },
+        {
+          "path": "scripts/build-ms-cf-batch-fixtures.ts",
+          "symbol": "../src/fixtures/ms-cf-batch-fixture.js"
+        },
+        {
+          "path": "scripts/prepare-formula-warning-fixtures.ts",
+          "symbol": "../src/fixtures/unsupported-formula-warning-fixture.js"
+        },
+        {
+          "path": "scripts/prepare-formula-warning-fixtures.ts",
+          "symbol": "prepareWarningFixture("
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "contracts",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/validate-bar-a115-decision.ts",
+          "symbol": "validatePercentPrecisionDecision"
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "codemap-generator",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "package.json",
+          "symbol": "\"docs:codemap\""
+        }
+      ]
+    },
+    {
+      "from": "codemap-generator",
+      "to": "markdown-graph",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/generate-codemap.ts",
+          "symbol": "buildMarkdownGraph(root, tracked)"
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-tests",
+      "to": "r7-macos-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-macos/bar-persistence.spec.ts",
+          "symbol": "new MacR7Application"
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-tests",
+      "to": "slider-driver",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-macos/bar-persistence.spec.ts",
+          "symbol": "new SliderDiagramDriver"
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-tests",
+      "to": "presentation",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-macos/bar-persistence.spec.ts",
+          "symbol": "createBlankPresentation"
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-tests",
+      "to": "ooxml",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-macos/bar-persistence.spec.ts",
+          "symbol": "inspectSliderShapes"
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-runtime",
+      "to": "cdp",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/r7/macos/r7-application.ts",
+          "symbol": "CdpClient.connect"
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-runtime",
+      "to": "runner-scripts",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/r7/macos/r7-application.ts",
+          "symbol": "r7-registration.swift"
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "r7-macos-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/run-r7-macos-windows-candidates.ts",
+          "symbol": "transformWindowsCandidate"
+        },
+        {
+          "path": "scripts/run-r7-macos-windows-candidates.ts",
+          "symbol": "../src/r7/macos/windows-candidate-bundle.js"
+        },
+        {
+          "path": "scripts/run-r7-macos-windows-candidates.ts",
+          "symbol": "prepareWindowsCandidateSources("
+        }
+      ]
+    },
+    {
+      "from": "ms-office-integration-tests",
+      "to": "cdp",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/desktop-office/multiline-label-layout-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        },
+        {
+          "path": "tests/desktop-office/ms-table-alignment-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        },
+        {
+          "path": "tests/desktop-office/ms-chart-algorithms-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        },
+        {
+          "path": "tests/desktop-office/ms-embedded-fonts-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        },
+        {
+          "path": "tests/desktop-office/ms-file-import-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        },
+        {
+          "path": "tests/desktop-office/ms-gantt-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        },
+        {
+          "path": "tests/desktop-office/ms-copy-style-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        },
+        {
+          "path": "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "CdpClient.connect"
+        }
+      ]
+    },
+    {
+      "from": "ms-office-integration-tests",
+      "to": "fixtures",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+          "symbol": "../../src/fixtures/ms-cf-batch-fixture.js"
+        }
+      ]
+    },
+    {
+      "from": "ms-office-integration-tests",
+      "to": "ms-office-native-diagnostics",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+          "symbol": "../../src/desktop-office/ms-native-error-log.js"
+        },
+        {
+          "path": "tests/unit/ms-cf-fixtures.spec.ts",
+          "symbol": "../../src/desktop-office/ms-cf-fixtures.js"
+        },
+        {
+          "path": "tests/unit/ms-cf-fixtures.spec.ts",
+          "symbol": "createMsCfFixture("
+        },
+        {
+          "path": "tests/unit/ms-cf-artifact-verifier.spec.ts",
+          "symbol": "../../src/desktop-office/ms-cf-artifact-verifier.js"
+        },
+        {
+          "path": "tests/unit/ms-cf-artifact-verifier.spec.ts",
+          "symbol": "verifyCfArtifact("
+        },
+        {
+          "path": "tests/unit/ms-cf-capture.spec.ts",
+          "symbol": "../../src/desktop-office/ms-cf-capture.js"
+        },
+        {
+          "path": "tests/unit/ms-cf-capture.spec.ts",
+          "symbol": "captureMsCfSnapshot("
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "../../src/desktop-office/warning-observer.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "validateWarningObserverOptions("
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "../../src/desktop-office/ms-cf-artifact-verifier.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "isCfInstalledEditorTarget("
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "../../src/desktop-office/ms-native-error-log.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "readMsNativeErrors("
+        },
+        {
+          "path": "tests/unit/ms-cf-priority-transition-oracle.spec.ts",
+          "symbol": "../../src/desktop-office/ms-cf-priority-transition-oracle.js"
+        },
+        {
+          "path": "tests/unit/ms-cf-priority-transition-oracle.spec.ts",
+          "symbol": "verifyPriorityTransitions("
+        },
+        {
+          "path": "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+          "symbol": "../../src/desktop-office/resource-lifecycle.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+          "symbol": "withResourceLifecycle("
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "../../src/desktop-office/resource-lifecycle.js"
+        },
+        {
+          "path": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+          "symbol": "withResourceLifecycle("
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-runtime",
+      "to": "slider-driver",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/r7/macos/slider-diagram-driver.ts",
+          "symbol": "super.selectBarColumnsForRounding"
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-tests",
+      "to": "fixtures",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-macos/legacy-corpus-conversion.spec.ts",
+          "symbol": "readLegacyCorpus"
+        }
+      ]
+    },
+    {
+      "from": "fixtures",
+      "to": "ooxml",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/fixtures/legacy-conversion-corpus.ts",
+          "symbol": "inspectSliderShapes"
+        }
+      ]
+    },
+    {
+      "from": "ms-office-native-diagnostics",
+      "to": "fixtures",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/desktop-office/ms-cf-fixtures.ts",
+          "symbol": "../fixtures/ms-cf-batch-fixture.js"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-fixtures.ts",
+          "symbol": "buildMsCfBatchFixtures("
+        }
+      ]
+    },
+    {
+      "from": "ms-office-native-diagnostics",
+      "to": "ms-office-native-diagnostics",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/desktop-office/ms-cf-artifact-verifier.ts",
+          "symbol": "./ms-cf-fixtures.js"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-artifact-verifier.ts",
+          "symbol": "createMsCfFixture("
+        },
+        {
+          "path": "src/desktop-office/ms-cf-artifact-verifier.ts",
+          "symbol": "./ms-cf-snapshot-oracle.js"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-artifact-verifier.ts",
+          "symbol": "compareSnapshot("
+        },
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "./ms-cf-artifact-verifier.js"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "verifyCfArtifact("
+        },
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "isCfInstalledEditorTarget("
+        },
+        {
+          "path": "src/desktop-office/warning-observer.ts",
+          "symbol": "./ms-cf-artifact-verifier.js"
+        },
+        {
+          "path": "src/desktop-office/warning-observer.ts",
+          "symbol": "isCfInstalledEditorTarget("
+        },
+        {
+          "path": "src/desktop-office/owned-windows-host.ts",
+          "symbol": "./resource-lifecycle.js"
+        },
+        {
+          "path": "src/desktop-office/owned-windows-host.ts",
+          "symbol": "withResourceLifecycle("
+        },
+        {
+          "path": "src/desktop-office/sky-owned-host-ui.ts",
+          "symbol": "./owned-windows-host.js"
+        },
+        {
+          "path": "src/desktop-office/sky-owned-host-ui.ts",
+          "symbol": "WindowsOwnedHostBackend("
+        },
+        {
+          "path": "src/scenarios/windows-owned-host-qualification.ts",
+          "symbol": "../desktop-office/owned-windows-host.js"
+        },
+        {
+          "path": "src/scenarios/windows-owned-host-qualification.ts",
+          "symbol": "runOwnedWindowsHost("
+        }
+      ]
+    },
+    {
+      "from": "ms-office-native-diagnostics",
+      "to": "cdp",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "../r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "CdpClient.connect("
+        },
+        {
+          "path": "src/desktop-office/warning-observer.ts",
+          "symbol": "../r7/cdp/cdp-client.js"
+        },
+        {
+          "path": "src/desktop-office/warning-observer.ts",
+          "symbol": "CdpClient.connect("
+        }
+      ]
+    },
+    {
+      "from": "fixtures",
+      "to": "r7-macos-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/fixtures/macos-gui-fixtures.ts",
+          "symbol": "coordinator.fixture"
+        }
+      ]
+    },
+    {
+      "from": "ms-macos-python",
+      "to": "r7-macos-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/scenarios/ms-macos-python-helper.ts",
+          "symbol": "macGui.operation"
+        },
+        {
+          "path": "src/scenarios/ms-macos-save-restart.ts",
+          "symbol": "verifyMacEvidenceReceipt"
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "ms-office-native-diagnostics",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/warning-observer-snapshot.ts",
+          "symbol": "../src/desktop-office/warning-observer.js"
+        },
+        {
+          "path": "scripts/warning-observer-snapshot.ts",
+          "symbol": "observeMsWarning("
+        },
+        {
+          "path": "scripts/run-owned-windows-host.ts",
+          "symbol": "../src/desktop-office/owned-windows-host.js"
+        },
+        {
+          "path": "scripts/run-owned-windows-host.ts",
+          "symbol": "runOwnedWindowsHost("
+        },
+        {
+          "path": "scripts/qualify-owned-windows-host.ts",
+          "symbol": "../src/desktop-office/windows-native-host-ui.js"
+        },
+        {
+          "path": "scripts/qualify-owned-windows-host.ts",
+          "symbol": "createWindowsNativeHostUi("
+        },
+        {
+          "path": "scripts/qualify-owned-windows-host.ts",
+          "symbol": "../src/scenarios/windows-owned-host-qualification.js"
+        },
+        {
+          "path": "scripts/qualify-owned-windows-host.ts",
+          "symbol": "qualifyOwnedHostShutdown("
+        },
+        {
+          "path": "scripts/qualify-r7-windows-default.ts",
+          "symbol": "../src/desktop-office/windows-owned-updater.js"
+        }
+      ]
+    },
+    {
+      "from": "ms-office-native-diagnostics",
+      "to": "r7-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "../r7/windows/r7-application.js"
+        },
+        {
+          "path": "src/desktop-office/ms-cf-capture.ts",
+          "symbol": "WindowsTargetDiscovery("
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "config",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/run-fast-regression.ts",
+          "symbol": "../src/config/fast-regression-runner.js"
+        },
+        {
+          "path": "scripts/run-fast-regression.ts",
+          "symbol": "runFastRegression("
+        },
+        {
+          "path": "scripts/run-r7-percent-grid.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-grid.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-axis-visibility.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-axis-visibility.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-legend.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-legend.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-legend-item.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-legend-item.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-data-table.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-data-table.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-external-legend.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-external-legend.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-annotation-lines.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-annotation-lines.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-annotation-edit.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-annotation-edit.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-annotation-delete.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-annotation-delete.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-gap-connector.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-gap-connector.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-core.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-core.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-label-format.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-label-format.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-label-layout.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-label-layout.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-scale-range.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-scale-range.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-lifecycle.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-lifecycle.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-regression.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-regression.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-close-without-save.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-close-without-save.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-data-undo-redo.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-data-undo-redo.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-crash-recovery.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-crash-recovery.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-free-watermark.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-free-watermark.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-break-restore.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-break-restore.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-formulas.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-formulas.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-invalid-key.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-invalid-key.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-opened-workbook.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-opened-workbook.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-visual.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-visual.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-color-hash.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-color-hash.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-format-matrix.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-format-matrix.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-formulas.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-formulas.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-local-link.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-local-link.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-path-change.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-xlsx-path-change.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-test-suite.ts",
+          "symbol": "../src/config/architecture-runner.js"
+        },
+        {
+          "path": "scripts/run-test-suite.ts",
+          "symbol": "runArchitectureSuite("
+        },
+        {
+          "path": "scripts/migrate-test-layout.ts",
+          "symbol": "../src/config/test-architecture.js"
+        },
+        {
+          "path": "scripts/migrate-test-layout.ts",
+          "symbol": "loadArchitectureRules("
+        },
+        {
+          "path": "scripts/run-regression-plan.ts",
+          "symbol": "../src/config/regression-plan.js"
+        },
+        {
+          "path": "scripts/run-regression-plan.ts",
+          "symbol": "runRegressionPlan("
+        },
+        {
+          "path": "scripts/open-test-ui.ts",
+          "symbol": "../src/config/project-ui.js"
+        },
+        {
+          "path": "scripts/open-test-ui.ts",
+          "symbol": "startProjectUi("
+        },
+        {
+          "path": "scripts/research-context.ts",
+          "symbol": "../src/config/research-context.js"
+        },
+        {
+          "path": "scripts/research-context.ts",
+          "symbol": "createResearchContext("
+        },
+        {
+          "path": "scripts/check-executor-independence.ts",
+          "symbol": "../src/config/executor-independence.js"
+        },
+        {
+          "path": "scripts/check-executor-independence.ts",
+          "symbol": "executorDependencies("
+        },
+        {
+          "path": "scripts/run-r7-axis-label-layout.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-axis-label-layout.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-column-style-reuse.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-column-style-reuse.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-crash-recovery.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-crash-recovery.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-fill-persistence.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-fill-persistence.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-fill-pixel-oracle.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-fill-pixel-oracle.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-formula-language-matrix.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-formula-language-matrix.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-formulas.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-formulas.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-annotation-transitions.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-annotation-transitions.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-axes.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-axes.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-column-style.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-column-style.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-core.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-core.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-creation.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-creation.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-data-structure.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-data-structure.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-data-transitions.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-data-transitions.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-fill.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-fill.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-labels-legend-table.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-labels-legend-table.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-manual-formulas.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-manual-formulas.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-sorting-annotations.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-sorting-annotations.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-xlsx-conditional.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-xlsx-conditional.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-xlsx-formats-formulas.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-xlsx-formats-formulas.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-xlsx-inputs-update.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-xlsx-inputs-update.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-xlsx-path-recovery.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-xlsx-path-recovery.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-label-collision.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-label-collision.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-license-deactivation.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-license-deactivation.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-license-expiry.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-license-expiry.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-license-invalid-key.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-license-invalid-key.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-license-role-probe.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-license-role-probe.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-license-transitions.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-license-transitions.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-microsoft-excel-copy-paste.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-microsoft-excel-copy-paste.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-opened-microsoft-excel-workbook.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-opened-microsoft-excel-workbook.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-opened-workbook.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-opened-workbook.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-rounding-selection.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-rounding-selection.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-rounding.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-rounding.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-scale-break-decision.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-scale-break-decision.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-stack-rules.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-stack-rules.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-transitions.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-transitions.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-visual-regression.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-visual-regression.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-xlsx-color-hash.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-color-hash.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-xlsx-conditional.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-conditional.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-xlsx-formats.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-formats.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-xlsx-formulas.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-formulas.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-xlsx-number-boundaries.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-number-boundaries.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-xlsx-number-matrix.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-xlsx-number-matrix.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-enterprise-session.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-enterprise-session.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-enterprise-session.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-enterprise-session.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-license-expiry-session.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-license-expiry-session.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-percent-license-expiry-session.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-percent-license-expiry-session.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-label-style-layout.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-label-style-layout.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-labels-external-legend.ts",
+          "symbol": "../src/config/async-subprocess.js"
+        },
+        {
+          "path": "scripts/run-r7-grouped-bar-labels-external-legend.ts",
+          "symbol": "runSubprocess("
+        }
+      ]
+    },
+    {
+      "from": "config",
+      "to": "config",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/unit/fast-regression-runner.spec.ts",
+          "symbol": "../../src/config/fast-regression-runner.js"
+        },
+        {
+          "path": "tests/unit/fast-regression-runner.spec.ts",
+          "symbol": "runFastRegression("
+        },
+        {
+          "path": "src/config/fast-regression-runner.ts",
+          "symbol": "./async-subprocess.js"
+        },
+        {
+          "path": "src/config/fast-regression-runner.ts",
+          "symbol": "runSubprocess("
+        },
+        {
+          "path": "src/config/architecture-runner.ts",
+          "symbol": "./test-architecture.js"
+        },
+        {
+          "path": "src/config/architecture-runner.ts",
+          "symbol": "classifyInventory("
+        },
+        {
+          "path": "src/config/project-ui.ts",
+          "symbol": "./regression-plan.js"
+        },
+        {
+          "path": "src/config/project-ui.ts",
+          "symbol": "parseRegressionPlan("
+        }
+      ]
+    },
+    {
+      "from": "r7-tests",
+      "to": "ooxml",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-desktop/cf-four-host-support.ts",
+          "symbol": "../../src/ooxml/async-archive.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-support.ts",
+          "symbol": "unzipArchive("
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "presentation",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/prepare-owned-host-qualification.ts",
+          "symbol": "../src/presentation/blank-presentation.js"
+        },
+        {
+          "path": "scripts/prepare-owned-host-qualification.ts",
+          "symbol": "createBlankPresentation("
+        }
+      ]
+    },
+    {
+      "from": "r7-tests",
+      "to": "ms-office-native-diagnostics",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "tests/r7-desktop/cf-four-host-release.spec.ts",
+          "symbol": "../../src/desktop-office/resource-lifecycle.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-four-host-release.spec.ts",
+          "symbol": "withResourceLifecycle("
+        },
+        {
+          "path": "tests/r7-desktop/cf-profile-recovery.spec.ts",
+          "symbol": "../../src/desktop-office/resource-lifecycle.js"
+        },
+        {
+          "path": "tests/r7-desktop/cf-profile-recovery.spec.ts",
+          "symbol": "withResourceLifecycle("
+        }
+      ]
+    },
+    {
+      "from": "codemap-generator",
+      "to": "config",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/generate-codemap.ts",
+          "symbol": "../src/config/scenario-source.js"
+        },
+        {
+          "path": "scripts/generate-codemap.ts",
+          "symbol": "resolveScenarioSources("
+        }
+      ]
+    },
+    {
+      "from": "r7-macos-runtime",
+      "to": "config",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/r7/macos/windows-candidate-bundle.ts",
+          "symbol": "../../config/scenario-source.js"
+        },
+        {
+          "path": "src/r7/macos/windows-candidate-bundle.ts",
+          "symbol": "resolveScenarioSources("
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "r7-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/run-r7-linux-chart-types.ts",
+          "symbol": "../src/r7/linux/owned-session.js"
+        },
+        {
+          "path": "scripts/run-r7-linux-chart-types.ts",
+          "symbol": "withLinuxRunSessions("
+        },
+        {
+          "path": "scripts/qualify-r7-linux-host.ts",
+          "symbol": "../src/r7/linux/owned-session.js"
+        },
+        {
+          "path": "scripts/qualify-r7-linux-host.ts",
+          "symbol": "withLinuxRunSessions("
+        },
+        {
+          "path": "scripts/linux/run-with-accessibility.ts",
+          "symbol": "../../src/r7/linux/process-backend.js"
+        },
+        {
+          "path": "scripts/linux/diagnose-host-startup.ts",
+          "symbol": "../../src/r7/linux/owned-session.js"
+        }
+      ]
+    },
+    {
+      "from": "r7-runtime",
+      "to": "ms-office-native-diagnostics",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/r7/linux/owned-session.ts",
+          "symbol": "../../desktop-office/resource-lifecycle.js"
+        },
+        {
+          "path": "src/r7/linux/owned-session.ts",
+          "symbol": "withResourceLifecycle("
+        }
+      ]
+    },
+    {
+      "from": "r7-runtime",
+      "to": "r7-runtime",
+      "type": "imports",
+      "evidence": [
+        {
+          "path": "src/r7/windows/r7-application.ts",
+          "symbol": "./registration-notice.js"
+        }
+      ]
+    },
+    {
+      "from": "r7-runtime",
+      "to": "config",
+      "type": "imports",
+      "evidence": [
+        {
+          "path": "src/r7/linux/known-notice.ts",
+          "symbol": "../../config/async-subprocess.js"
+        }
+      ]
+    },
+    {
+      "from": "r7-runtime",
+      "to": "ms-office-native-diagnostics",
+      "type": "imports",
+      "evidence": [
+        {
+          "path": "src/r7/windows/registration-notice.ts",
+          "symbol": "../../desktop-office/windows-native-host-ui.js"
+        }
+      ]
+    },
+    {
+      "from": "config",
+      "to": "r7-macos-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/config/platform-portability.ts",
+          "symbol": "../r7/macos/windows-candidate-source.js"
+        }
+      ]
+    },
+    {
+      "from": "runner-scripts",
+      "to": "payload-source-binding",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "scripts/capture-payload-identity.ts",
+          "symbol": "captureInstalledPayloadIdentity"
+        }
+      ]
+    },
+    {
+      "from": "payload-source-binding",
+      "to": "r7-macos-runtime",
+      "type": "calls",
+      "evidence": [
+        {
+          "path": "src/payload/payload-source-binding.ts",
+          "symbol": "readMacEvidenceFile"
+        }
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "trigger": "npm run test:r7:<role>",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Итоговая PPTX и JSON evidence для функционального регресса"
+    },
+    {
+      "trigger": "Playwright R7 fixture",
+      "steps": [
+        "fixtures",
+        "config",
+        "r7-runtime",
+        "cdp",
+        "slider-driver"
+      ],
+      "outcome": "Управляемая сессия SliderDiagram в WebView Р-7"
+    },
+    {
+      "trigger": "npm run qa:guard",
+      "steps": [
+        "runner-scripts",
+        "guards-inventory",
+        "config"
+      ],
+      "outcome": "Подтверждение clean-состояния product source"
+    },
+    {
+      "trigger": "Проверка сохранённого deck",
+      "steps": [
+        "r7-tests",
+        "ooxml"
+      ],
+      "outcome": "Независимое подтверждение OLE-моделей после save/reopen"
+    },
+    {
+      "trigger": "npm run test:r7:transitions",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Property-transition deck: data/persistence, annotation type и style-position с history/restart"
+    },
+    {
+      "trigger": "npm run test:r7:rounding",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "ooxml"
+      ],
+      "outcome": "Геометрическая шкала 0..100 и dependency-матрица Element / Stack / Edge для девяти UI-типов; Бабочка и legacy migration исключены отдельными решениями"
+    },
+    {
+      "trigger": "npm run test:r7:formulas",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver"
+      ],
+      "outcome": "Вычисление, локализованный ввод, подсказки, ошибки и persistence формул в редакторе данных"
+    },
+    {
+      "trigger": "npm run test:r7:xlsx-formats",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "XLSX import/update, invalid sheet/range/corrupted file и missing-file → restart → restore с runtime/OOXML oracle"
+    },
+    {
+      "trigger": "npm run test:r7:xlsx-conditional",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Трёхслайдовый threshold/color-scale regression с runtime color и OOXML oracles"
+    },
+    {
+      "trigger": "npm run test:r7:xlsx-number-matrix",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "12-слайдовая матрица Excel formats: import, save, process restart, reopen всех OLE и OOXML expected-failure oracle"
+    },
+    {
+      "trigger": "npm run test:r7:xlsx-number-boundaries",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "6-слайдовая граничная матрица formats с UI editor oracle и restart/reopen"
+    },
+    {
+      "trigger": "npm run test:r7:xlsx-opened-workbook",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model"
+      ],
+      "outcome": "Без открытой книги: HTTP 503 без merge/link; с открытой XLSX: выбранный диапазон → Office bridge → merge/link → save → restart/read-back"
+    },
+    {
+      "trigger": "npm run test:r7:xlsx-formulas",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model"
+      ],
+      "outcome": "XLSX formula import, supported/unsupported oracle, save/reopen и полный restart Р-7"
+    },
+    {
+      "trigger": "npm run test:r7:license-transitions",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "FREE → ENTERPRISE → restart → ENTERPRISE → deactivate → FREE → restart; требует доступный одноразовый ключ"
+    },
+    {
+      "trigger": "npm run test:r7:visual",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "ooxml"
+      ],
+      "outcome": "FREE pixel baselines canonical, границ, осей/легенды/таблицы, оформления и аннотаций до сохранения и после restart"
+    },
+    {
+      "trigger": "npm run test:r7:license-deactivation",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Активный ENTERPRISE → restart → deactivate → FREE → restart с watermark и OOXML oracle"
+    },
+    {
+      "trigger": "npm run test:r7:crash-recovery",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "ooxml"
+      ],
+      "outcome": "FREE crash-recovery: несохранённое изменение отбрасывается после forced termination, сохранённое состояние переживает два restart"
+    },
+    {
+      "trigger": "npm run test:r7:enterprise",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Одна дневная активация, functional + ENTERPRISE visual + crash regression и гарантированная деактивация"
+    },
+    {
+      "trigger": "npm run test:r7:fill-persistence",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "ooxml"
+      ],
+      "outcome": "Сегментная заливка сохраняется в dataset.colors после save и полного restart"
+    },
+    {
+      "trigger": "npm run test:r7:rounding-selection",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Element/Stack/Edge oracle, corner mask, factor-data, all/single/subset и persistence для девяти типов"
+    },
+    {
+      "trigger": "npm run qa:bar-algorithms",
+      "steps": [
+        "runner-scripts",
+        "bar-model"
+      ],
+      "outcome": "94 source-derived правила и 306 obligations; matcher раздельно считает automation coverage, rule coverage, product pass rate, expected failures, unknown и stale claims"
+    },
+    {
+      "trigger": "npm run test:r7:stack-rules",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model"
+      ],
+      "outcome": "Пользовательские серии и служебная прозрачная геометрия stack проверяются независимо на текущем R7 runtime"
+    },
+    {
+      "trigger": "npm run test:r7:label-collision",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "ooxml"
+      ],
+      "outcome": "Bounding-box oracle плотных и boundary-подписей до сохранения и после полного restart; PNG сохраняются как evidence"
+    },
+    {
+      "trigger": "npm run test:r7:scale-break-decision",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "ooxml"
+      ],
+      "outcome": "Допустимый разрыв внутри фактического stack сохраняется, а значение за пределами stack отсутствует в runtime renderer и OOXML"
+    },
+    {
+      "trigger": "npm run test:r7:axis-label-layout",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Два слайда wide/narrow: rotation, ручной skip, видимые тексты, polygon bounds и restart/reopen evidence"
+    },
+    {
+      "trigger": "npm run test:r7:fill-pixel-oracle",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Vertical/horizontal gradient и diagonallyUp/Down pattern с pixel metrics, save и restart/reopen"
+    },
+    {
+      "trigger": "npm run test:r7:xlsx-color-hash",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Color-only/value-only XLSX refresh: hash decision, compact-sheet runtime, save и restart read-back; BUG-R7-BAR-022 остаётся expected failure только для runtime"
+    },
+    {
+      "trigger": "npm run qa:r7:rounding-fixture",
+      "steps": [
+        "runner-scripts",
+        "fixtures",
+        "ooxml"
+      ],
+      "outcome": "Fail-closed проверка schema v2, build identity, PPTX/PNG hashes, OLE count и visual approval без запуска Р-7"
+    },
+    {
+      "trigger": "npm run test:r7:license-expiry:arm|verify",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "fixtures",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Одна активация → functional/visual/crash ENTERPRISE regression → authentic expiry arm → natural expiry → FREE → restart → FREE"
+    },
+    {
+      "trigger": "npm run qa:r7:bar-a115-decision",
+      "steps": [
+        "runner-scripts",
+        "contracts",
+        "bar-model"
+      ],
+      "outcome": "Fail-closed проверка принятого Excel-like oracle для raw percentage precision"
+    },
+    {
+      "trigger": "npm run qa:bar-completion-gates",
+      "steps": [
+        "runner-scripts",
+        "guards-inventory",
+        "bar-model"
+      ],
+      "outcome": "0 unresolved obligations; READY_100 либо fail-closed при unmapped/stale gate"
+    },
+    {
+      "trigger": "npm run test:r7:license-invalid-key",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model"
+      ],
+      "outcome": "Изолированный invalid-key → FREE → process restart → FREE с watermark, без доступа к пулу ключей"
+    },
+    {
+      "trigger": "npm run test:r7:percent:core",
+      "steps": [
+        "runner-scripts",
+        "r7-tests",
+        "presentation",
+        "r7-runtime",
+        "cdp",
+        "slider-driver",
+        "bar-model",
+        "ooxml"
+      ],
+      "outcome": "Двадцать три слайда 100% гистограммы → процентные пункты и итог 100%= → четыре направления → стрелки и параметры создания → знаковые и ошибочные значения → серии и категории → независимый разворот таблицы и диаграммы → обратное отключение 100%= → скрытие серии и категории → ручные границы процентной шкалы → сортировка сегментов и категорий → маска внешних углов Stack в трёх направлениях → сохранение, повторное открытие и перезапуск"
+    },
+    {
+      "trigger": "npm run docs:codemap",
+      "steps": [
+        "runner-scripts",
+        "codemap-generator"
+      ],
+      "outcome": "Согласованные codemap.html, codemap.json и codemap.lock фреймворка"
+    },
+    {
+      "trigger": "npm run test:r7:mac",
+      "steps": [
+        "r7-macos-tests",
+        "r7-macos-runtime",
+        "cdp",
+        "slider-driver",
+        "ooxml"
+      ],
+      "outcome": "Проверка изменённых данных в PPTX и после полного restart Р-7 на Mac"
+    },
+    {
+      "trigger": "Ручное открытие собственного MS fixture → opt-in desktop-office integration",
+      "steps": [
+        "ms-office-integration-tests",
+        "cdp"
+      ],
+      "outcome": "Actual MS observations и JSON/PNG evidence; opener внешний, native lifecycle/persistence требуют отдельного evidence"
+    },
+    {
+      "trigger": "Генерация MS CF batch → ручной native импорт → facade cache-sync integration",
+      "steps": [
+        "runner-scripts",
+        "fixtures",
+        "ms-office-integration-tests",
+        "cdp",
+        "ms-office-native-diagnostics"
+      ],
+      "outcome": "TS XLSX/manifest и opt-in snapshot/raster/diagnostics; native импорт внешний DYNAMIC_RUNTIME, native Save не доказан"
+    },
+    {
+      "trigger": "MS CF async prepare CLI",
+      "steps": [
+        "ms-office-native-diagnostics",
+        "fixtures"
+      ],
+      "outcome": "Новый XLSX/manifest; no-overwrite, source SHA, native qualification ещё нужна"
+    },
+    {
+      "trigger": "MS CF artifact replay CLI",
+      "steps": [
+        "ms-office-native-diagnostics"
+      ],
+      "outcome": "Source/OPC/metadata gates и bounded snapshot verdict; native NOT_PROVEN_BY_REPLAY"
+    },
+    {
+      "trigger": "MS CF read-only capture согласованного installed target",
+      "steps": [
+        "ms-office-native-diagnostics",
+        "cdp",
+        "ms-office-native-diagnostics"
+      ],
+      "outcome": "Own exact ID/source stable, direct raster/PNG без setters; native Save/restart требуют отдельной проверки"
+    },
+    {
+      "trigger": "Mac physical evidence audit без GUI",
+      "steps": [
+        "runner-scripts",
+        "r7-macos-runtime"
+      ],
+      "outcome": "Фактические SHA256, current-run identity/freshness и file guards; VERIFIED не является product PASS"
+    },
+    {
+      "trigger": "Fast headless CLI: три async child groups",
+      "steps": [
+        "runner-scripts",
+        "config"
+      ],
+      "outcome": "runFastRegression → default spawnFastChild → Node spawn; close/allSettled, UUID outputs, SKIP не product PASS"
+    },
+    {
+      "trigger": "Owned Windows native runtime: success/body-error четырёх hosts",
+      "steps": [
+        "runner-scripts",
+        "ms-office-native-diagnostics"
+      ],
+      "outcome": "Общий lifecycle и Sky callback DYNAMIC_RUNTIME; real shutdown scope отдельно от продуктового release verdict"
+    },
+    {
+      "trigger": "Классифицированный регресс: collect → identity audit → exact selection",
+      "steps": [
+        "runner-scripts",
+        "config"
+      ],
+      "outcome": "Framework/product и Windows/macOS независимы; UUID evidence; missing/skip/expected failure не PASS; native lifecycle/locks сохраняются"
+    },
+    {
+      "trigger": "Проектные CLI и HTTP GUI: единый async план",
+      "steps": [
+        "runner-scripts",
+        "config"
+      ],
+      "outcome": "Фиксированный DAG/locks, isolated reports/progress, await siblings; CLI/GUI не требуют agent runtime; SKIP/missing/cleanup не PASS"
+    },
+    {
+      "trigger": "npm run qa:payload:capture",
+      "steps": [
+        "runner-scripts",
+        "payload-source-binding",
+        "r7-macos-runtime"
+      ],
+      "outcome": "Observed component hashes и VERIFIED_BINDING; без закреплённого origin evidence — UNBOUND"
+    },
+    {
+      "trigger": "QualificationReceiptV1 verification",
+      "steps": [
+        "runner-scripts",
+        "payload-source-binding"
+      ],
+      "outcome": "QUALIFIED только при согласованном target/scope и совпавших evidence bytes; иначе именованные blockers"
+    },
+    {
+      "trigger": "npm run qa:reverse-engineering",
+      "steps": [
+        "runner-scripts",
+        "payload-source-binding"
+      ],
+      "outcome": "Read-only payload observation → input-domain/XSS obligations; source binding и user oracle остаются отдельными gates"
+    }
+  ]
+}

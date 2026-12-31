@@ -1,0 +1,20 @@
+{
+  "rule_id": "BAR-A111",
+  "chart_type": "100% гистограмма с накоплением",
+  "transition": "валидный диапазон → пустой диапазон → валидный диапазон",
+  "expected": "Пустой диапазон не заменяет последний корректный набор; повторная привязка восстанавливает рабочее состояние",
+  "actual": {
+    "preservation": "EXPECTED_FAILURE: последний корректный набор временно очищается",
+    "recovery": "PASS: возврат к исходному диапазону восстанавливает связь и значение 34%"
+  },
+  "bug": "BUG-R7-BAR-007",
+  "manifest": {
+    "path": "artifacts/100percent-xlsx-number-formats-1787826283793.json",
+    "sha256": "5921FFF90826A44F47A06376E9045F11587AD4E6B1E21162A384F619DF19C208"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-xlsx-number-formats-1787826283793.pptx",
+    "sha256": "D51D2C9A6827AB6A9262D5571C380B05B643C213C84210BC3E7F48F3033EC17A"
+  },
+  "fallback_reason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

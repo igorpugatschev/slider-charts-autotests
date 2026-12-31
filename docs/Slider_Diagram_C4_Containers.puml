@@ -1,0 +1,50 @@
+@startuml
+!theme plain
+title Slider Diagram - C4 Containers для QA/SDET
+actor "QA/SDET" as qa
+actor "Пользователь Office" as user
+rectangle "charts-autotests" as tests {
+  component "TypeScript contract tests" as contract
+  component "Playwright editor smoke" as pw
+  component "Windows Office E2E harness" as e2e
+  component "Reports/Allure artifacts" as reports
+}
+rectangle "slider-charts-ms-office" as office {
+  component "PowerPointAddIn4" as ppt
+  component "ExcelAddIn1" as excel
+  component "PowerPointAddIn4.ChartEditor" as host
+  component "WebCommunicationService" as webcom
+  component "Slider.Common" as common
+  component "Slider.Setup / Inno" as setup
+}
+rectangle "slider-charts-core" as core {
+  component "Svelte chart editor" as editor
+  component "OfficeMediator" as mediator
+  component "RPC client/server" as rpc
+  component "ChartsUpdateService" as update
+  component "DataLinksView" as links
+}
+cloud "Microsoft Office" as msoffice
+node "WebView2 Runtime" as webview
+user --> msoffice
+msoffice --> ppt
+msoffice --> excel
+ppt --> host
+excel --> host
+host --> webview
+webview --> editor
+webcom <--> mediator : BrowserMessage JSON
+mediator <--> rpc : BroadcastChannel
+rpc --> update
+update --> links
+host --> common
+setup --> ppt
+setup --> excel
+qa --> tests
+contract --> mediator
+contract --> rpc
+contract --> update
+pw --> editor
+e2e --> msoffice
+tests --> reports
+@enduml

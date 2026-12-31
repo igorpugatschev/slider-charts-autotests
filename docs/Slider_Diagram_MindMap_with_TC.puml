@@ -1,0 +1,30 @@
+@startmindmap
+* Slider Diagram QA/SDET
+** Source guard
+*** TC-SRC-001 read-only repos
+*** TC-SRC-002 key files inventory
+** Host/editor contract
+*** TC-CON-001 OfficeMediatorMessagesMap inventory
+*** TC-CON-002 BrowserMessage shape
+*** TC-CON-003 sendRequest Id correlation
+*** TC-CON-004 RPC command correlation
+** Geometry
+*** TC-GEO-001 px2office/office2px
+*** TC-GEO-002 paste payload geometry
+** Linked data
+*** TC-LINK-001 requestSheetSelection
+*** TC-LINK-002 requestSheetData type mapping
+*** TC-LINK-003 linkChangeResponse
+*** TC-LINK-004 failed charts
+** Browser/editor smoke
+*** TC-UI-001 bootstrap with mocked WebView2
+*** TC-UI-002 error forwarding
+** Desktop Office E2E
+*** TC-OFFICE-001 PowerPoint add-in launch
+*** TC-OFFICE-002 insert chart
+*** TC-OFFICE-003 Excel linked update
+** Build/installer
+*** build-lib smoke
+*** VSTO solution smoke
+*** installer rollback smoke
+@endmindmap

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "result": "PASS",
+  "rules": {
+    "BAR-A072": {
+      "result": "PASS",
+      "userOracle": "При достаточном и ограниченном месте видны ожидаемые подписи категорий; поворот 0°/45° и шаг 1/2 дают заданное подмножество без пересечений и выхода за холст.",
+      "transition": "создание → поворот и шаг → сохранение → закрытие Р-7 → новый запуск → повторное открытие",
+      "manifest": "artifacts/groupedBar-axis-label-layout-1788156979166.json",
+      "presentation": "artifacts/groupedBar-axis-label-layout-1788156979166.pptx",
+      "presentationSha256": "7B906B814B53C1BC4CE4284FB2F11A84AE615F622E61C4D118BE5F4897CBE38A"
+    },
+    "BAR-A074": {
+      "result": "PASS",
+      "userOracle": "Разрыв внутри достаточно длинной части шкалы отображается, а значение за пределами шкалы не создаёт разрыв.",
+      "supportingReadback": "Допустимый разрыв присутствует в сохранённой OLE-модели и после нового запуска; запрещённый отсутствует.",
+      "manifest": "artifacts/groupedBar-scale-break-decision-1788157043894.json",
+      "presentation": "artifacts/groupedBar-scale-break-decision-1788157043894.pptx",
+      "presentationSha256": "D3C1DBCDB40E60B36F3703433768C3B33D2AD3606BE05E846FD9D13939F1547C"
+    }
+  },
+  "processCleanup": "PASS"
+}

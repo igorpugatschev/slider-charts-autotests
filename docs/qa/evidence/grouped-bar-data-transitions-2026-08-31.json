@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "command": "npm run test:r7:grouped-bar:data-transitions",
+  "result": "PASS",
+  "rules": {
+    "BAR-A015": {
+      "result": "PASS",
+      "transition": "исходная таблица → развернуть таблицу → развернуть диаграмму → сохранить → повторно открыть",
+      "userOracle": "Разворот таблицы меняет размещение данных на компактном листе, но не диаграмму; отдельный разворот диаграммы меняет категории и серии без потери значений."
+    },
+    "BAR-A016": {
+      "result": "PASS",
+      "transition": "итоговая строка выключена → включить → выключить → сохранить → повторно открыть",
+      "userOracle": "Служебная итоговая строка появляется и исчезает по команде, не становясь пользовательской серией диаграммы."
+    },
+    "BAR-A017": {
+      "result": "PASS",
+      "transition": "скрыть строку или столбец → сохранить → повторно открыть",
+      "userOracle": "Скрытая строка исключает соответствующую серию, а скрытый столбец — соответствующую категорию; остальные подписи и значения сохраняют взаимное соответствие."
+    }
+  },
+  "runtimeManifest": "artifacts/groupedBar-data-transitions-1788159692171.json",
+  "presentation": "artifacts/groupedBar-data-transitions-1788159692171.pptx",
+  "presentationSha256": "89DC4BA4B00E77B81C113C8638F0268E5CDAC97BE2D71322EC94016A5233B76E",
+  "processCleanup": "PASS"
+}

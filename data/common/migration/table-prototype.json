@@ -1,0 +1,217 @@
+{
+  "id": "qa-synthetic-migration",
+  "contexts": {
+    "theme": {},
+    "data": {
+      "layout": 0
+    },
+    "spreadsheet": {
+      "sizes": [],
+      "conditionFormats": [
+        []
+      ]
+    }
+  },
+  "dependencies": [],
+  "version": 16,
+  "editorVersion": "11.0.1",
+  "locale": "ru-RU",
+  "themeColors": {
+    "accent1": "#4472C4",
+    "accent2": "#ED7D31",
+    "accent3": "#A5A5A5",
+    "accent4": "#FFC000",
+    "accent5": "#5B9BD5",
+    "accent6": "#70AD47",
+    "dk1": "#000",
+    "dk2": "#44546A",
+    "lt1": "#954F72",
+    "lt2": "#0563C1",
+    "tx1": "#FFF",
+    "tx2": "#E7E6E6"
+  },
+  "customPalette": [],
+  "dataLinks": [],
+  "chartType": "table",
+  "data": {
+    "values": [
+      [
+        {
+          "value": {
+            "v": "A",
+            "m": "A",
+            "ct": {
+              "t": "s"
+            }
+          },
+          "customFormat": {
+            "background": {
+              "type": "solid",
+              "colors": [
+                {
+                  "value": "#b63854"
+                }
+              ]
+            },
+            "border": {
+              "all": null,
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            }
+          }
+        },
+        {
+          "value": {
+            "v": "B",
+            "m": "B",
+            "ct": {
+              "t": "s"
+            }
+          },
+          "customFormat": {
+            "background": {
+              "type": "solid",
+              "colors": [
+                {
+                  "value": "#b63854"
+                }
+              ]
+            },
+            "border": {
+              "all": null,
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            }
+          }
+        },
+        {
+          "value": {
+            "v": "C",
+            "m": "C",
+            "ct": {
+              "t": "s"
+            }
+          },
+          "customFormat": {
+            "background": {
+              "type": "solid",
+              "colors": [
+                {
+                  "value": "#b63854"
+                }
+              ]
+            },
+            "border": {
+              "all": null,
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            }
+          }
+        }
+      ],
+      [
+        {
+          "value": {
+            "v": "11",
+            "m": "11",
+            "ct": {
+              "t": "s"
+            }
+          },
+          "customFormat": {
+            "background": {
+              "type": "solid",
+              "colors": [
+                {
+                  "value": "#b63854"
+                }
+              ]
+            },
+            "border": {
+              "all": null,
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            }
+          }
+        },
+        {
+          "value": {
+            "v": "22",
+            "m": "22",
+            "ct": {
+              "t": "s"
+            }
+          },
+          "customFormat": {
+            "background": {
+              "type": "solid",
+              "colors": [
+                {
+                  "value": "#b63854"
+                }
+              ]
+            },
+            "border": {
+              "all": null,
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            }
+          }
+        },
+        {
+          "value": {
+            "v": "33",
+            "m": "33",
+            "ct": {
+              "t": "s"
+            }
+          },
+          "customFormat": {
+            "background": {
+              "type": "solid",
+              "colors": [
+                {
+                  "value": "#b63854"
+                }
+              ]
+            },
+            "border": {
+              "all": null,
+              "top": null,
+              "right": null,
+              "bottom": null,
+              "left": null
+            }
+          }
+        }
+      ]
+    ],
+    "rows": {
+      "offset": 0,
+      "sizes": [
+        40,
+        40
+      ],
+      "init": 2
+    },
+    "columns": {
+      "offset": 0,
+      "sizes": [
+        120,
+        120,
+        120
+      ],
+      "init": 3
+    }
+  }
+}

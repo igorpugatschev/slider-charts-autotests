@@ -1,0 +1,17 @@
+{
+  "jobId":"cf",
+  "inputs":[
+    {"file":"developer-cf-fixtures/backward.xlsx","sheet":"Sheet2","range":"A1:C3","sha256":"ae920096792724af9e10c548948174041033c5864e5b5a2f8b6dced6d93221fe"},
+    {"file":"developer-cf-fixtures/boolean.xlsx","sheet":"Sheet1","range":"A1:E7","oracle":true,"sha256":"65dc9c0f87eb0d9ce4622de36d35c105a5d65a4702d29b1a6c4dfe6756f9090b"},
+    {"file":"developer-cf-fixtures/computed.xlsx","sheet":"Sheet1","range":"A1:E7","oracle":true,"sha256":"28df297ea5a3471602cd62c4743e9a7322d4261347c941d503838641bc8c6e2d"},
+    {"file":"developer-cf-fixtures/forward.xlsx","sheet":"Sheet1","range":"A1:E7","sha256":"b3efcb28859b260b5a66a36311f515957db3536c4ce29ec7b1e028b677cbda5c"},
+    {"file":"developer-cf-fixtures/literal.xlsx","sheet":"Sheet1","range":"A1:E7","sha256":"441b050ab88d75b63e839b500454e4fe0a65f28f3e35ec6a06594f3863759a32"},
+    {"file":"developer-cf-fixtures/missing.xlsx","sheet":"Sheet1","range":"A1:E7","sha256":"2ff5e2b3f7cc0c40f6401687ba5c362ca050dd3fcf8b5b01b5809c51e30a16eb"},
+    {"file":"developer-cf-fixtures/numeric.xlsx","sheet":"Sheet1","range":"A1:E7","oracle":true,"sha256":"29f665913bfacf497b00b2152837d71be47f397e12c7cc1a2a879354f5f21472"},
+    {"file":"developer-cf-fixtures/original-rules.xlsx","sheet":"Лист1","range":"A1:D9","oracle":true,"sha256":"2c9a7b7d910ffd1b7ce7fe417ab1f6283fbff86862d5ee488d0b80b9106c3218"},
+    {"file":"developer-cf-fixtures/original.xlsx","sheet":"Sheet1","range":"A1:E4","oracle":true,"sha256":"8fb049ad6db86bc135aeac259a3780a91ce6984a331b0d3c6398e96a4d9b8422"},
+    {"file":"developer-cf-fixtures/quoted-numeric.xlsx","sheet":"Sheet1","range":"A1:E7","oracle":true,"sha256":"3d2c495d6297913de92d2a12a5df28f8ea6db1793a7d0b392bb3554c62be8563"},
+    {"file":"developer-cf-fixtures/quoted-text.xlsx","sheet":"Sheet1","range":"A1:E7","oracle":true,"sha256":"f07f6c0914958a5317c71fa2e9eb76d90a10964f8bfa935fa0853c01dae34cb6"},
+    {"file":"developer-cf-fixtures/self.xlsx","sheet":"Sheet1","range":"A1:E7","sha256":"24b7d3f5fd175a02de6efa46c1a900c9793417a499722ebb5bb991482c733168"}
+  ]
+}

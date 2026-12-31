@@ -1,0 +1,47 @@
+{
+  "commit": "5c0673f4fe1760d64285355859b816922b0c4ce9",
+  "working_tree_dirty": true,
+  "generation_time": "2026-12-22T06:30:23.029Z",
+  "generated_at": "2026-12-22T06:30:23.029Z",
+  "scanned_scope": [
+    "src",
+    "scripts",
+    "tests",
+    "python",
+    "framework-tests",
+    "product-tests",
+    "shared-tests"
+  ],
+  "excluded_directories": [
+    "node_modules",
+    "artifacts",
+    "dist",
+    "build",
+    "coverage",
+    "playwright-report",
+    "test-results",
+    ".git"
+  ],
+  "fingerprint_algorithm": "sha256(sorted git tracked path + NUL + sha256(current content), joined by LF)",
+  "module_fingerprints": {
+    "framework-tests": "94279dc8717a1a486791b6c7b1e11d142e766d91dd81d028655e301c0ed417f2",
+    "product-tests": "459060dd0193f28a83dae85ba60341a4ec8f4a2718dfdb19ec2f3071a3b793e3",
+    "python": "7ced5baa1696b6caf4860a1599a69753ac91d43a517692b30baeeddacc32c576",
+    "scripts": "10a860afd8f62d5c75ffba1e8e44fea9bad2e670bc0eab0756c57de557df8720",
+    "shared-tests": "7b83faf88c2a836708acd059705693359a3ce9efed91f051926289b13b47c86e",
+    "src/adapters": "0c16e752623c92682ca7cff5db66f8d249b80380bca8819e8688bfa64cf9fdd1",
+    "src/assertions": "b046c99515f3a48ae7c8a38d5cb31dc8908bec48677c28b74230dd56afafbf02",
+    "src/config": "ac6f74fc47d9b5ba457f926301957524fbbfb6d705106028d875190de1c6f4f9",
+    "src/contracts": "04df088cad98c5625a97f01412c17975749e2301a7f4a0b48cb50812162474b9",
+    "src/fixtures": "1e2277137fc28d992938fa490a497c7b968ca7597f7de93a8b82845a68db3144",
+    "src/guards": "b21af96e5d995731bf3ee0bb509a8d58f7ee9a363b8d038816ef5414def08d3e",
+    "src/inventory": "b33e4151375cbf4efa59f770ef169f3f364e5752fce5b69980c6c28a81a78039",
+    "src/ooxml": "2e06ac047fc6759abb79555cd1c0856a361c0304127fd35a9e78cba45d2f42e2",
+    "src/pages": "6167c48a3748b5aeec436abb303ee55c5f5b3a2e6d2aeb1bd29806b762b8a438",
+    "src/presentation": "e81503399c861b5f0e690ece8f904726a5874991fb8408de4a08cbc1f26835eb",
+    "src/r7": "1f5114fa9f4600da0a2932a28493be3e4b25c29268a98c0f0e66fd6b3a7ff585",
+    "src/reporters": "58109806946378a815737b5747223740ea810c0d5c3ccfebde83d1b632ebe6e7",
+    "src/scenarios": "f1b9000bfaf200f3624bb14b0da02f81a05f986bb83591ae5c4d9e2513f70aa5",
+    "tests": "8fabf82b94f2dcf0080263c650093638636b39845551265b8685186ad5772313"
+  }
+}

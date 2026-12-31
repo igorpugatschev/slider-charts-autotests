@@ -1,0 +1,41 @@
+@startuml
+title Slider Diagram - Sequence Diagrams
+participant "Office Host" as Host
+participant "WebCommunicationService" as WCS
+participant "WebView2" as WV
+participant "OfficeMediator" as OM
+participant "Editor" as Editor
+== Editor load and config replay ==
+Host -> WCS: SendMessage(configuration/ppShapeInfo/setChartData)
+WCS -> WCS: enqueue while editor not loaded
+WV -> OM: DOMContentLoaded
+OM -> WCS: BrowserMessage(Type=loaded, Data={})
+WCS -> WCS: OnEditorLoaded()
+WCS -> WV: PostWebMessageAsJson(queued messages)
+WV -> OM: message event
+OM -> Editor: dispatch listener by Type
+== Save chart ==
+Editor -> OM: sendMessage(paste, payload)
+OM -> WCS: postMessage JSON
+WCS -> Host: MessageReceived(BrowserMessage)
+Host -> Host: update Office shape/image/data
+== RPC linked update ==
+participant "DataLinksView" as DLV
+participant "RPCClient" as Client
+participant "BroadcastChannel" as BC
+participant "RPCServer" as Server
+participant "ChartsUpdateService" as CUS
+DLV -> Client: update({type, charts})
+Client -> BC: rpc.request(command=update, id)
+BC -> Server: message
+Server -> CUS: service.update(options)
+CUS -> OM: paste/update status messages
+CUS --> Server: {failed}
+Server -> BC: rpc.response(command=update, id, options)
+BC -> Client: message
+Client --> DLV: Promise resolved
+== Error propagation ==
+Editor -> OM: console.error(Error)
+OM -> WCS: BrowserMessage(Type=error, Data={message, stack, handled})
+WCS -> Host: MessageReceived(error)
+@enduml

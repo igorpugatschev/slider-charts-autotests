@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "rule": "BAR-A023",
+  "decision": "NOT_APPLICABLE",
+  "reason": "Гистограмма с группировкой строит независимые столбцы непосредственно из диапазонов [0, значение] и не вызывает алгоритм обрезания stackData из базового сервиса накопленных диаграмм.",
+  "sourceEvidence": [
+    "src/charts/chartjs/bar/groupedBarChartDataService.ts#GroupedBarChartDataService.getDatasets",
+    "src/charts/chartjs/base/bar/barChartDataServiceBase.ts#getStackInfo"
+  ],
+  "characterization": {
+    "input": "ручная шкала 30..50 при значениях 25..75",
+    "observation": "шкала принимает границы 30..50, но stackBounds остаётся 0..исходное значение; это подтверждает отсутствие stackData-ветви groupedBar",
+    "productVerdict": "не дефект: правило относится к накопленному стеку"
+  },
+  "replacementCoverage": "Общее пользовательское поведение ручных границ groupedBar покрывает BAR-A071; видимое ограничение выполняет механизм шкалы Chart.js."
+}

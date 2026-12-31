@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="session-nonce" content="__SESSION_NONCE__">
+<title>Slider Diagram — регресс</title>
+<style>
+:root{font:16px system-ui;color:#172338;background:#f3f5f8}body{max-width:1050px;margin:32px auto;padding:0 20px}h1{font-size:26px}button{font:inherit;background:#1762c4;color:white;border:0;border-radius:6px;padding:10px 18px;cursor:pointer}button:disabled{opacity:.5;cursor:wait}section{background:white;padding:20px;margin:18px 0;border-radius:9px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;max-height:340px;overflow:auto}.pass{color:#177245}.fail{color:#ad263d}table{width:100%;border-collapse:collapse}td,th{text-align:left;border-bottom:1px solid #e0e5eb;padding:8px;vertical-align:top}small{color:#546279}
+</style>
+<h1>Slider Diagram — регрессионная проверка</h1>
+<p>План выбран при запуске сервера. Независимые сценарии выполняются параллельно; общие ресурсы и зависимые шаги сохраняют очередность.</p>
+<button id="start">Запустить выбранный план</button> <strong id="status">Загрузка состояния…</strong>
+<p id="error" class="fail" role="alert"></p>
+<section><h2>Сценарии</h2><table><thead><tr><th>ID</th><th>Зависимости / ресурсы</th><th>Результат</th></tr></thead><tbody id="jobs"></tbody></table></section>
+<section><h2>Результаты и файлы</h2><pre id="result">Прогон ещё не выполнен. Открытие GUI не является PASS.</pre></section>
+<section><h2>Ход выполнения</h2><small id="dropped"></small><pre id="progress"></pre></section>
+<script nonce="__SESSION_NONCE__">
+const nonce=document.querySelector('meta[name="session-nonce"]').content;
+const start=document.getElementById('start');
+function cell(row,text){const node=document.createElement('td');node.textContent=text;row.appendChild(node);}
+async function refresh(){
+ const response=await fetch('/api/state');if(!response.ok)throw Error('Не удалось прочитать состояние: '+response.status);
+ const state=await response.json();start.disabled=state.phase==='RUNNING';
+ const status=document.getElementById('status');status.textContent=state.result?state.result.status:state.phase;status.className=state.result?.status==='PASS'?'pass':state.phase==='ERROR'||state.result?.status==='FAIL'?'fail':'';
+ document.getElementById('error').textContent=state.error||'';
+ const jobs=document.getElementById('jobs');jobs.replaceChildren();
+ for(const job of state.plan.jobs){const row=document.createElement('tr');cell(row,job.id);cell(row,'После: '+(job.dependsOn.join(', ')||'—')+'; ресурсы: '+(job.resources.join(', ')||'—'));const result=state.result?.results.find(value=>value.id===job.id);const event=state.events.findLast(value=>value.id===job.id&&value.type!=='output');cell(row,result?result.status:event?.status|| (event?'RUNNING':'NOT_RUN'));jobs.appendChild(row);}
+ document.getElementById('result').textContent=state.result?JSON.stringify(state.result,null,2):'Прогон ещё не завершён; итоговый вердикт отсутствует.';
+ document.getElementById('progress').textContent=state.events.map(event=>`${event.at} ${event.id} ${event.type}${event.status?' '+event.status:''}${event.text?' '+event.text:''}`).join('\n');
+ document.getElementById('dropped').textContent=state.droppedEvents?'Ранние события скрыты: '+state.droppedEvents+'. Полный progress.ndjson сохранён в каталоге прогона.':'';
+}
+start.addEventListener('click',()=>{start.disabled=true;fetch('/api/start',{method:'POST',headers:{'content-type':'application/json','x-session-nonce':nonce},body:'{}'}).then(async response=>{if(!response.ok)throw Error((await response.json()).error);await refresh();}).catch(error=>{document.getElementById('error').textContent=String(error);start.disabled=false;});});
+async function poll(){try{await refresh();}catch(error){document.getElementById('error').textContent=String(error);}setTimeout(()=>{poll().catch(error=>{document.getElementById('error').textContent=String(error);});},500);}
+poll().catch(error=>{document.getElementById('error').textContent=String(error);});
+</script>
+</html>

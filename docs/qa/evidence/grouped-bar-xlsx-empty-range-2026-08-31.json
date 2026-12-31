@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "rule": "BAR-A111",
+  "transition": "валидный диапазон → пустой диапазон → повторный валидный импорт",
+  "result": "EXPECTED_FAILURE",
+  "failedCriteria": ["runtime", "negative"],
+  "bug": "BUG-R7-BAR-007",
+  "userOracle": "После неудачного выбора пустого диапазона видимый компактный лист и диаграмма продолжают показывать последний корректный набор данных; повторный валидный импорт восстанавливает рабочую связь.",
+  "actual": "Пустой диапазон очищает последний корректный набор данных; повторный валидный импорт восстанавливает связь.",
+  "automation": "tests/r7-desktop/bar-xlsx-number-formats.spec.ts через npm run test:r7:grouped-bar:xlsx-inputs-update",
+  "priorEvidence": "docs/qa/evidence/grouped-bar-xlsx-inputs-update-2026-08-31.json",
+  "processCleanup": "PASS"
+}

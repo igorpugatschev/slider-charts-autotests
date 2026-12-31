@@ -1,0 +1,32 @@
+// TEST_MIGRATION_COMPAT_ENTRY
+import { test } from "@playwright/test";
+import { register010,register011,register016,register017 } from "../../../framework-tests/component-integration/shared/unit/r7/r7-application.spec.js";
+import { register001,register002,register003,register004,register005,register006,register007,register008,register009,register012,register013,register014,register015,register018,register019,register020,register021,register022,register023,register024,register025,register026 } from "../../../framework-tests/unit/shared/unit/r7/r7-application.spec.js";
+
+register001();
+register002();
+register003();
+register004();
+register005();
+register006();
+register007();
+register008();
+register009();
+register010();
+register011();
+test.describe.configure({ mode: "serial" });
+register012();
+register013();
+register014();
+register015();
+register016();
+register017();
+register018();
+register019();
+register020();
+register021();
+register022();
+register023();
+register024();
+register025();
+register026();

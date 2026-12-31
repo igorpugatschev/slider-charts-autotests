@@ -1,0 +1,33 @@
+{
+  "дата": "2026-08-27",
+  "диаграмма": "100% гистограмма с накоплением",
+  "правило": "BAR-A080",
+  "результат": "PASS",
+  "проверено": [
+    "легенду можно скрыть и снова показать",
+    "положение снизу и выравнивание по правому краю применены",
+    "шрифт Arial 16 полужирный курсив применён",
+    "на canvas присутствуют реальные подписи серий",
+    "легенда находится ниже области построения",
+    "состояние восстановлено после полного перезапуска Р-7"
+  ],
+  "runtime_manifest": {
+    "path": "artifacts/100percent-legend-1787818345529.json",
+    "sha256": "663A0F7E76976236EB1679D31E4B30AA8192914B256C0A2DF0F8F5A3E834180D"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-legend-1787818345529.pptx",
+    "sha256": "226D81A5956EA38515CBC6221E74FC45447E57C89B40FA065F4184DCA5D9C5DB"
+  },
+  "oracle": "Пользователь видит легенду с подписями процентных серий в выбранном месте и оформлении; после нового запуска Р-7 вид, тексты и сохранённые параметры не меняются.",
+  "source_research": {
+    "socraticode": "PASS через штатный одноразовый клиент",
+    "evidence": [
+      "slider-charts-core/src/menus/legend/legendMenu.ts:LegendMenu",
+      "slider-charts-core/src/menus/options/legend/selectLegendPosition.ts:SelectLegendPosition",
+      "slider-charts-core/src/menus/options/legend/selectLegendAlign.ts:SelectLegendAlign",
+      "slider-charts-core/src/chartjs/plugins/legendExtender.ts:drawLegend"
+    ]
+  },
+  "дефекты": []
+}

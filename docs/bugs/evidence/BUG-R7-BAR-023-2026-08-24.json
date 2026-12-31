@@ -1,0 +1,34 @@
+{
+  "bug_id": "BUG-R7-BAR-023",
+  "verdict": "INVALIDATED_TEST_RUN",
+  "invalidation_reason": "global runner lock did not prove absence of external or already-running R7/license-state owners",
+  "observed_at": "2026-08-24",
+  "scenario": "FREE -> activation accepted -> ENTERPRISE -> full R7 restart -> FREE",
+  "isolation": {
+    "license_lock": "enterprise-session",
+    "parallel_license_runs": "NOT_PROVEN",
+    "initial_role": "FREE",
+    "cleanup_role": "FREE",
+    "r7_processes_after_cleanup": 0
+  },
+  "activation": {
+    "accepted": true,
+    "role_before_restart": "ENTERPRISE",
+    "key_consumed": true,
+    "key_value_recorded": false
+  },
+  "restart": {
+    "expected_role": "ENTERPRISE",
+    "actual_role": "FREE",
+    "result": "INVALID_ENVIRONMENT_INTERFERENCE"
+  },
+  "key_pool": {
+    "total": 300,
+    "used_before": 20,
+    "used_after": 21,
+    "remaining_after": 279
+  },
+  "runtime_manifest": "artifacts/bar-license-session-activation-1787558527426.json",
+  "automated_test": "tests/r7-desktop/bar-license-session-activation.spec.ts",
+  "source_rule": "BAR-A135"
+}

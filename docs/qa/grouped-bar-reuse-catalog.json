@@ -1,0 +1,2246 @@
+{
+  "schemaVersion": 1,
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "purpose": "Сопоставление правил Гистограммы с накоплением и отдельного groupedBar oracle",
+  "snapshot": {
+    "inheritedRules": 95,
+    "applicableInheritedRules": 82,
+    "excludedInheritedRules": 13,
+    "specialRules": 6,
+    "inheritedObligations": 271,
+    "specialObligations": 29,
+    "totalObligations": 300,
+    "automatedObligations": 208,
+    "remainingObligations": 92
+  },
+  "assessments": [
+    {
+      "sourceRuleId": "BAR-A001",
+      "family": "creation",
+      "behavior": "направление задаёт indexAxis и порядок шкалы",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A002",
+      "family": "creation",
+      "behavior": "параметры rounded, gradient, axes и theme переходят из диалога в модель",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A003",
+      "family": "creation",
+      "behavior": "отмена создания не добавляет OLE",
+      "decision": "reuse-unchanged",
+      "rationale": "Отмена создания не должна добавлять объект диаграммы независимо от выбранного типа.",
+      "requiredCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A004",
+      "family": "creation",
+      "behavior": "повторное открытие восстанавливает параметры создания",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A010",
+      "family": "data",
+      "behavior": "числовые positive, negative и zero классифицируются отдельно",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "GroupedBarChartDataService"
+        },
+        {
+          "file": "src/menus/groupedChart/groupedBarContextMenu.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A011",
+      "family": "data",
+      "behavior": "пустые и нечисловые ячейки не образуют числовой сегмент",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "GroupedBarChartDataService"
+        },
+        {
+          "file": "src/menus/groupedChart/groupedBarContextMenu.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A013",
+      "family": "data",
+      "behavior": "в стандартной раскладке добавление и удаление строк изменяет серии без потери связи с исходной строкой",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "GroupedBarChartDataService"
+        },
+        {
+          "file": "src/menus/groupedChart/groupedBarContextMenu.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A014",
+      "family": "data",
+      "behavior": "в стандартной раскладке добавление и удаление столбцов изменяет категории без потери связи с исходной ячейкой",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "GroupedBarChartDataService"
+        },
+        {
+          "file": "src/menus/groupedChart/groupedBarContextMenu.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A015",
+      "family": "data",
+      "behavior": "transpose table и transpose chart являются независимыми переходами",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "GroupedBarChartDataService"
+        },
+        {
+          "file": "src/menus/groupedChart/groupedBarContextMenu.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A016",
+      "family": "data",
+      "behavior": "total row включается и исключается из расчёта по контексту",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "GroupedBarChartDataService"
+        },
+        {
+          "file": "src/menus/groupedChart/groupedBarContextMenu.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A017",
+      "family": "data",
+      "behavior": "скрытые строки и столбцы исключаются из отображаемых datasets",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "GroupedBarChartDataService"
+        },
+        {
+          "file": "src/menus/groupedChart/groupedBarContextMenu.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A020",
+      "family": "stack",
+      "behavior": "stack bottom/top вычисляются из упорядоченных частей",
+      "decision": "not-applicable",
+      "rationale": "Гистограмма с группировкой показывает независимые столбцы и не использует положение части внутри накопленного столбца.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "sortedDatasets"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A021",
+      "family": "stack",
+      "behavior": "положительные, нулевые и отрицательные части имеют определённый порядок",
+      "decision": "not-applicable",
+      "rationale": "Гистограмма с группировкой показывает независимые столбцы и не использует положение части внутри накопленного столбца.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "sortedDatasets"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A022",
+      "family": "stack",
+      "behavior": "system stack bar используется как служебная геометрия, а не пользовательская серия",
+      "decision": "not-applicable",
+      "rationale": "Гистограмма с группировкой показывает независимые столбцы и не использует положение части внутри накопленного столбца.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "sortedDatasets"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A023",
+      "family": "stack",
+      "behavior": "manual axis bounds обрезают stackData на границах шкалы",
+      "decision": "not-applicable",
+      "rationale": "Гистограмма с группировкой показывает независимые столбцы и не использует положение части внутри накопленного столбца.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "sortedDatasets"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A024",
+      "family": "stack",
+      "behavior": "сортировка сегментов сохраняет связь с исходными ячейками",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "sortedDatasets"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A025",
+      "family": "stack",
+      "behavior": "сортировка столбцов меняет порядок категорий, но не значения",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "sortedDatasets"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A030",
+      "family": "rounding",
+      "behavior": "target None отключает применимые скруглённые углы",
+      "decision": "not-applicable",
+      "rationale": "Для groupedBar применяется цель Element со всеми углами отдельного столбца; ветви None, Stack, Edge и их направленные маски недостижимы.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A031",
+      "family": "rounding",
+      "behavior": "target Element скругляет каждый выбранный сегмент",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A032",
+      "family": "rounding",
+      "behavior": "target Stack ограничивает углы внешними краями стека",
+      "decision": "not-applicable",
+      "rationale": "Для groupedBar применяется цель Element со всеми углами отдельного столбца; ветви None, Stack, Edge и их направленные маски недостижимы.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A033",
+      "family": "rounding",
+      "behavior": "target Edge учитывает первую/последнюю категорию и направление",
+      "decision": "not-applicable",
+      "rationale": "Для groupedBar применяется цель Element со всеми углами отдельного столбца; ветви None, Stack, Edge и их направленные маски недостижимы.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A034",
+      "family": "rounding",
+      "behavior": "горизонтальная и вертикальная ориентации меняют маску углов",
+      "decision": "not-applicable",
+      "rationale": "Для groupedBar применяется цель Element со всеми углами отдельного столбца; ветви None, Stack, Edge и их направленные маски недостижимы.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A035",
+      "family": "rounding",
+      "behavior": "reversePixels меняет верхний и нижний применимый край",
+      "decision": "not-applicable",
+      "rationale": "Для groupedBar применяется цель Element со всеми углами отдельного столбца; ветви None, Stack, Edge и их направленные маски недостижимы.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A036",
+      "family": "rounding",
+      "behavior": "0–100% преобразуются в пиксели с учётом геометрии сегмента",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A037",
+      "family": "rounding",
+      "behavior": "при выборе всех столбцов общий максимум равен минимальному геометрическому пределу",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A038",
+      "family": "rounding",
+      "behavior": "при частичном выборе максимум равен максимальному пределу выбранных столбцов",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A039",
+      "family": "rounding",
+      "behavior": "индивидуальное скругление столбцов сохраняет разные значения",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "visual"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A040",
+      "family": "rounding",
+      "behavior": "верхний сегмент независимо влияет на доступный радиус",
+      "decision": "not-applicable",
+      "rationale": "Гистограмма с группировкой показывает независимые столбцы и не использует положение части внутри накопленного столбца.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A041",
+      "family": "rounding",
+      "behavior": "изменение нижних сегментов при фиксированном верхнем отличает stack и element geometry",
+      "decision": "not-applicable",
+      "rationale": "Гистограмма с группировкой показывает независимые столбцы и не использует положение части внутри накопленного столбца.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A042",
+      "family": "rounding",
+      "behavior": "legacy pixel value мигрирует в процент без изменения изображения",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "migration",
+        "visual",
+        "persistence"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BorderRadiusTarget.Element"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A050",
+      "family": "columns",
+      "behavior": "theme/custom/transparent fill разрешаются по selection context",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A051",
+      "family": "columns",
+      "behavior": "gradient bounds вычисляются из index/value scales для вертикальной и горизонтальной ориентации",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A052",
+      "family": "columns",
+      "behavior": "diagonallyUp/diagonallyDown pattern обрабатывается как повторяемая штриховка отдельно от linear gradient",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A053",
+      "family": "columns",
+      "behavior": "border применяет цвет, толщину и стиль с fallback темы",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A054",
+      "family": "columns",
+      "behavior": "shadow разрешается по типу и selection",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A055",
+      "family": "columns",
+      "behavior": "условные цвета ячеек импортируются и сохраняют приоритет data pipeline после restart",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A056",
+      "family": "columns",
+      "behavior": "bar width меняет геометрию, не значения",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A060",
+      "family": "labels",
+      "behavior": "segment и total labels выбираются по положению в стеке",
+      "decision": "not-applicable",
+      "rationale": "Гистограмма с группировкой показывает независимые столбцы и не использует положение части внутри накопленного столбца.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/menus/barContextMenu.ts",
+          "symbol": "isGrouped"
+        },
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "labelOptions"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A061",
+      "family": "labels",
+      "behavior": "формат number/currency/percent следует шаблону и precision",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "runtime",
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/menus/barContextMenu.ts",
+          "symbol": "isGrouped"
+        },
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "labelOptions"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A062",
+      "family": "labels",
+      "behavior": "multiplier, negative style, separator и postfix образуют итоговый текст",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/menus/barContextMenu.ts",
+          "symbol": "isGrouped"
+        },
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "labelOptions"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A063",
+      "family": "labels",
+      "behavior": "ручное перемещение и reset восстанавливают вычисляемое положение",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/menus/barContextMenu.ts",
+          "symbol": "isGrouped"
+        },
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "labelOptions"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A064",
+      "family": "labels",
+      "behavior": "коллизии подписей разрешаются без перекрытия или потери данных",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "visual",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/menus/barContextMenu.ts",
+          "symbol": "isGrouped"
+        },
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "labelOptions"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A065",
+      "family": "labels",
+      "behavior": "скрытие и восстановление групп не удаляет исходные значения",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/menus/barContextMenu.ts",
+          "symbol": "isGrouped"
+        },
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "labelOptions"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A070",
+      "family": "axes",
+      "behavior": "category/value visibility и opposite меняют только представление шкалы",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "GroupCategoryScale"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A071",
+      "family": "axes",
+      "behavior": "manual min/max/step применяются к value scale и обратимы к auto",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "GroupCategoryScale"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A072",
+      "family": "axes",
+      "behavior": "перенос и геометрия category labels зависят от доступного места и rotation, а ручной skip показывает детерминированное подмножество",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "GroupCategoryScale"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A073",
+      "family": "axes",
+      "behavior": "horizontal/vertical grid независимы и сохраняются",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "GroupCategoryScale"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A074",
+      "family": "axes",
+      "behavior": "scale break создаётся только для валидного диапазона",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "GroupCategoryScale"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A080",
+      "family": "legend",
+      "behavior": "visibility, position, align и font сохраняются",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "DataTableMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A081",
+      "family": "legend",
+      "behavior": "удаление и восстановление item меняет visibility, не данные",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "DataTableMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A082",
+      "family": "legend",
+      "behavior": "external legend сохраняет зависимости от chart и series",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "DataTableMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A083",
+      "family": "legend",
+      "behavior": "data table отражает текущие серии и форматы",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "DataTableMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A090",
+      "family": "annotations",
+      "behavior": "diff arrows разрешают горизонтальную и вертикальную геометрию",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getBarDiffArrows"
+        },
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getTrendLines"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A091",
+      "family": "annotations",
+      "behavior": "level/vertical/trend lines привязаны к шкалам и данным",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getBarDiffArrows"
+        },
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getTrendLines"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A092",
+      "family": "annotations",
+      "behavior": "gap и connector вычисляются из выбранных элементов",
+      "decision": "not-applicable",
+      "rationale": "Контроллер намеренно возвращает пустой набор соединителей; объединённое правило разрыва и соединителя неприменимо.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getBarDiffArrows"
+        },
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getTrendLines"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A093",
+      "family": "annotations",
+      "behavior": "edit/move/style сохраняют идентичность аннотации",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getBarDiffArrows"
+        },
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getTrendLines"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A094",
+      "family": "annotations",
+      "behavior": "delete через menu/key и undo/redo восстанавливает сериализуемое состояние",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getBarDiffArrows"
+        },
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "getTrendLines"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A100",
+      "family": "links",
+      "behavior": "локальный XLSX создаёт link и импортирует выбранный range",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A101",
+      "family": "links",
+      "behavior": "открытая таблица Р-7 является отдельным входным каналом",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A147",
+      "family": "links",
+      "behavior": "открытая книга Microsoft Excel передаёт выбранный диапазон и формат ячеек",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A102",
+      "family": "links",
+      "behavior": "update сравнивает hash значений и форматов",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A103",
+      "family": "links",
+      "behavior": "смена пути сохраняет диапазон либо откатывается при ошибке",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "negative"
+      ],
+      "knownFailureCriteria": [
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A104",
+      "family": "links",
+      "behavior": "missing file/sheet/corrupted source получают приоритетный status и допускают recovery",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A105",
+      "family": "links",
+      "behavior": "break удаляет зависимость, restore создаёт новую проверяемую связь",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A106",
+      "family": "links",
+      "behavior": "числовые форматы Excel видны в редакторе данных после restart",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart",
+        "negative"
+      ],
+      "knownFailureCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A107",
+      "family": "links",
+      "behavior": "формула показывается результатом в ячейке и выражением в formula bar",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "runtime",
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A108",
+      "family": "links",
+      "behavior": "поддерживаемая импортированная формула сохраняется как формула",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A109",
+      "family": "links",
+      "behavior": "неподдерживаемая импортированная формула заменяется вычисленным значением",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A110",
+      "family": "links",
+      "behavior": "ручная неизвестная формула отображает #NAME? до сохранения",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A111",
+      "family": "links",
+      "behavior": "пустой выбранный диапазон сохраняется и допускает восстановление непустого",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A112",
+      "family": "links",
+      "behavior": "при вводе поддерживаемой функции видна подсказка с описанием и аргументами",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime"
+      ],
+      "knownFailureCriteria": [
+        "decision",
+        "runtime"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A113",
+      "family": "links",
+      "behavior": "ручная неизвестная формула сохраняет исходное выражение после reopen и restart",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "negative",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "negative",
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A114",
+      "family": "links",
+      "behavior": "integer Excel format #,##0 сохраняется после reopen и restart",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A115",
+      "family": "links",
+      "behavior": "импорт процента применяет утверждённый контракт точности raw value",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A116",
+      "family": "links",
+      "behavior": "изменение фона ячейки входит в hash и инициирует update привязки",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A117",
+      "family": "links",
+      "behavior": "decimal Excel format #,##0.00 сохраняется после reopen и restart",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A120",
+      "family": "workflow",
+      "behavior": "save сериализует модель, reopen выполняет restore/resolve",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A121",
+      "family": "workflow",
+      "behavior": "close without save не переносит неподтверждённое изменение",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A122",
+      "family": "workflow",
+      "behavior": "undo/redo восстанавливает наблюдаемое состояние и таблицу",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A123",
+      "family": "workflow",
+      "behavior": "аварийное завершение процесса не выдаёт неподтверждённое состояние за сохранённое",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "runtime",
+        "restart",
+        "negative",
+        "persistence"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A124",
+      "family": "workflow",
+      "behavior": "legacy rounding мигрирует без visual drift",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "migration",
+        "runtime",
+        "persistence",
+        "visual"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A130",
+      "family": "license",
+      "behavior": "FREE экспорт содержит watermark",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "runtime",
+        "role",
+        "visual",
+        "persistence"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A131",
+      "family": "license",
+      "behavior": "BUSINESS нормализуется в ENTERPRISE",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A132",
+      "family": "license",
+      "behavior": "ENTERPRISE экспорт не содержит FREE watermark",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "runtime",
+        "role",
+        "visual",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A133",
+      "family": "license",
+      "behavior": "деактивация переводит ENTERPRISE в FREE в открытой и новой сессии",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "runtime",
+        "role",
+        "visual",
+        "restart",
+        "negative"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A134",
+      "family": "license",
+      "behavior": "истёкшая лицензия запрещает ENTERPRISE состояние",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "role",
+        "negative",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A135",
+      "family": "license",
+      "behavior": "успешно активированная однодневная ENTERPRISE-лицензия сохраняется после полного перезапуска Р-7 до истечения срока",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "runtime",
+        "persistence",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A136",
+      "family": "license",
+      "behavior": "отклонённый невалидный ключ не создаёт частичное ENTERPRISE-состояние и после полного перезапуска сохраняет FREE",
+      "decision": "reuse-parameterized",
+      "rationale": "Пользовательское правило сохраняется, но запуск, модель и визуальное подтверждение должны быть параметризованы типом groupedBar.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/groupedBarChartController.ts",
+          "symbol": "GroupedBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A140",
+      "family": "visual",
+      "behavior": "каноническая FREE диаграмма совпадает с утверждённым pixel baseline",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "visual",
+        "restart"
+      ],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "groupcategory"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A141",
+      "family": "visual",
+      "behavior": "negative/zero/long labels не обрезаются и не перекрываются",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "negative",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "groupcategory"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A142",
+      "family": "visual",
+      "behavior": "axes/legend/table composition стабильна после restart",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "groupcategory"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A143",
+      "family": "visual",
+      "behavior": "каноническая ENTERPRISE диаграмма совпадает с утверждённым pixel baseline без FREE watermark",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "groupcategory"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A144",
+      "family": "visual",
+      "behavior": "ENTERPRISE negative/zero/long labels сохраняют пользовательскую геометрию после restart",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "negative",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "groupcategory"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A145",
+      "family": "visual",
+      "behavior": "ENTERPRISE axes/legend/table composition стабильна после restart",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/chartjs/scales/groupCategoryScale.js",
+          "symbol": "groupcategory"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A146",
+      "family": "links",
+      "behavior": "после ручного ввода поддерживаемой формулы ячейка перерисовывается вычисленным результатом",
+      "decision": "new-oracle",
+      "rationale": "Технический путь частично общий, но независимые столбцы, их исходные ячейки или групповая шкала меняют пользовательский результат; нужен отдельный oracle.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart",
+        "visual"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "groupedBarSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/groupedBarChartDataService.ts",
+          "symbol": "origin"
+        }
+      ]
+    }
+  ]
+}

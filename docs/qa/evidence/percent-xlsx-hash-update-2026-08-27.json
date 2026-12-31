@@ -1,0 +1,27 @@
+{
+  "ruleId": "BAR-A102",
+  "chartType": "100% гистограмма с накоплением",
+  "chartTypeId": "100percent",
+  "criteria": ["decision", "runtime", "persistence"],
+  "status": "PASS",
+  "test": "tests/r7-desktop/bar-xlsx-number-formats.spec.ts",
+  "command": "npm run test:r7:percent:xlsx-lifecycle",
+  "runtimeEvidence": "artifacts/100percent-xlsx-number-formats-1787826283793.json",
+  "presentation": "artifacts/100percent-xlsx-number-formats-1787826283793.pptx",
+  "sha256": {
+    "runtimeEvidence": "5921FFF90826A44F47A06376E9045F11587AD4E6B1E21162A384F619DF19C208",
+    "presentation": "D51D2C9A6827AB6A9262D5571C380B05B643C213C84210BC3E7F48F3033EC17A"
+  },
+  "observedHashes": {
+    "valueChanged": "cef6a7a21f6b9c32bed090a1f3fbfb5057d62d5faa904180769ed806fe9cc886",
+    "formatChanged": "6fd4ad556f2041963aa4682acf6c18e429ead2c754e556bb25def8b942505f9d"
+  },
+  "sourceEvidence": [
+    "slider-charts-core/src/utils/chartDataUtils.ts:getDataHash",
+    "slider-charts-core/src/controllers/dataLinks/chartDataLinksController.ts:updateLinksStatus",
+    "slider-charts-core/src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts:HundredPercentChartSpreadsheetAdapter"
+  ],
+  "oracle": "Изменение значения и изменение только отображаемого числового формата должны давать разные хеши; сохранённая модель должна содержать хеш последней валидной версии после перезапуска.",
+  "relatedExpectedFailure": "BUG-R7-BAR-007",
+  "fallbackReason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

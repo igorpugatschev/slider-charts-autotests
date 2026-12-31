@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "rules": {
+    "BAR-A053": {
+      "result": "PASS",
+      "checks": [
+        "изменение толщины, типа линии и цвета границы",
+        "сброс, отмена и повтор действия",
+        "сохранение и восстановление после нового запуска Р-7"
+      ],
+      "userOracle": "Внешний вид границы изменяется независимо от данных, а выбранные параметры восстанавливаются из сохранённой презентации."
+    },
+    "BAR-A054": {
+      "result": "PASS",
+      "checks": [
+        "мягкая тень, обычная тень и отсутствие тени",
+        "сброс, отмена и повтор действия",
+        "сохранение и восстановление после нового запуска Р-7"
+      ],
+      "userOracle": "Видимая тень меняется согласно выбранному режиму и сохраняется в презентации."
+    },
+    "BAR-A055": {
+      "result": "EXPECTED_FAILURE",
+      "bug": "BUG-R7-BAR-008",
+      "checks": [
+        "пороговые правила Excel",
+        "цветовая шкала Excel",
+        "цветовая шкала Р-7",
+        "повторное открытие диаграммы и новый запуск Р-7"
+      ],
+      "userOracle": "Вычисленные цвета исходных ячеек должны быть видны в соответствующих ячейках компактного редактора данных и использоваться соответствующими независимыми столбцами.",
+      "actualResult": "В двух диапазонах все числовые ячейки белые; в диапазоне Р-7 вычисленные фоновые цвета отсутствуют."
+    }
+  },
+  "commands": [
+    "npm run test:r7:grouped-bar:column-style",
+    "npm run test:r7:grouped-bar:xlsx-conditional"
+  ],
+  "artifacts": {
+    "styleManifest": "artifacts/groupedBar-column-style-reuse-1788163737346.json",
+    "stylePresentation": "artifacts/groupedBar-column-style-reuse-1788163737346.pptx",
+    "stylePresentationSha256": "3A07B1C44E473FCF013B7CEF906086846FBC7993732C87F947E569ABD0CAB107",
+    "conditionalManifest": "artifacts/groupedBar-xlsx-conditional-1788163788973.json",
+    "conditionalPresentation": "artifacts/groupedBar-xlsx-conditional-1788163788973.pptx",
+    "conditionalPresentationSha256": "64CB53E0E8C35FEE3DD5AB4B09B0B90FE5C0121E5C66A8233D68D9B432FF42CD"
+  },
+  "processCleanup": "PASS"
+}

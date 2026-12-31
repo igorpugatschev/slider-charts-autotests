@@ -1,0 +1,63 @@
+{
+  "generated_at": "2026-08-27",
+  "chart_type_id": "100percent",
+  "chart_type_name": "100% гистограмма с накоплением",
+  "rule_id": "BAR-A055",
+  "status": "EXPECTED_FAILURE",
+  "checked": [
+    "выбор поведения по типу входного форматирования",
+    "перенос цветов при импорте",
+    "сохранение в презентации",
+    "восстановление после полного перезапуска Р-7"
+  ],
+  "independent_oracle": {
+    "description": "В исходных XLSX подтверждены вычисленные цвета условного форматирования; после импорта цвета исходных ячеек должны быть различимы в компактном редакторе данных. Служебные ячейки процентной диаграммы в сравнение не входят.",
+    "excel_fixture": {
+      "conditional_rules": 7,
+      "threshold_range": "B3:I6",
+      "color_scale_range": "L3:S6",
+      "result": "подтверждено несколько вычисленных цветов"
+    },
+    "r7_fixture": {
+      "conditional_rules": 4,
+      "color_scale_range": "J2:Q5",
+      "result": "подтверждено несколько вычисленных цветов"
+    }
+  },
+  "actual_result": [
+    {
+      "case": "правила пороговых значений Excel",
+      "imported_colors": ["FFFFFF"],
+      "after_restart_colors": ["FFFFFF"]
+    },
+    {
+      "case": "цветовая шкала Excel",
+      "imported_colors": ["FFFFFF"],
+      "after_restart_colors": ["FFFFFF"]
+    },
+    {
+      "case": "цветовая шкала Р-7",
+      "imported_colors": [],
+      "after_restart_colors": []
+    }
+  ],
+  "product_flow": [
+    "фон ячейки XLSX",
+    "свойство bg компактного редактора данных",
+    "таблица цветов ячеек",
+    "цвет набора данных диаграммы",
+    "заливка сегмента",
+    "сохранение OLE и восстановление"
+  ],
+  "socraticode": {
+    "status": "TOOL_UNAVAILABLE",
+    "reason": "два семантических запроса превысили 15 секунд до и после перезапуска Docker-компонента Qdrant; точные пути и символы проверены чтением исходников"
+  },
+  "runtime_artifacts": {
+    "json": "artifacts/100percent-xlsx-conditional-1787809250114.json",
+    "json_sha256": "2AF9B2C0B75219F526189AED4AA589504F009AC49FE5CE59B6933B1CA24C2116",
+    "pptx": "artifacts/100percent-xlsx-conditional-1787809250114.pptx",
+    "pptx_sha256": "08943A3307E96C1F2191AE899BF33A9EF1377B886422D518639A0CF1209F0111"
+  },
+  "related_bug": "BUG-R7-BAR-008"
+}

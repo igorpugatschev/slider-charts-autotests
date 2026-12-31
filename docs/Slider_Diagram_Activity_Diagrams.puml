@@ -1,0 +1,26 @@
+@startuml
+title Slider Diagram - Activity Diagrams
+start
+:Проверить read-only status product repos;
+:Запустить source inventory checks;
+if (Контракты изменились?) then (да)
+  :Обновить docs/fixtures baseline;
+  :Добавить contract tests;
+else (нет)
+  :Продолжить smoke;
+endif
+:Запустить TypeScript contract suite;
+if (Есть Playwright harness?) then (да)
+  :Запустить editor smoke с mock WebView2;
+else (нет)
+  :Зафиксировать manual gap;
+endif
+if (Есть Windows+Office runner?) then (да)
+  :Запустить PowerPoint/Excel smoke;
+else (нет)
+  :Отметить OFFICE gap;
+endif
+:Собрать reports/artifacts;
+:Проверить product repos clean after run;
+stop
+@enduml

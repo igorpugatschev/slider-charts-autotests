@@ -1,0 +1,3839 @@
+{
+ "revision": "platform-parity-v2-6028c853dd6b",
+ "source": "platform-parity-manifest-2026-10-30.json (состояние, принятое контролёром к проверке D1–D4)",
+ "variants": 1065,
+ "scenarios": {
+  "r7-desktop:01f70b369b679aaf2c7b-695ae25da9e8e1bf816b": {
+   "SLIDER_CLOSE_CHART_TYPE=bar": {
+    "SLIDER_CLOSE_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_CLOSE_CHART_TYPE=100percent": {
+    "SLIDER_CLOSE_CHART_TYPE": "100percent"
+   }
+  },
+  "r7-desktop:029588d56b64f83caa5c-09d42d5e0444c08cf87d": {
+   "default": {}
+  },
+  "r7-desktop:03d0a04cde6425dfa5e0-b26f97f584ae657921d7": {
+   "default": {}
+  },
+  "r7-desktop:03d0a04cde6425dfa5e0-cfb452cf87210a6066c4": {
+   "default": {}
+  },
+  "r7-desktop:03d0a04cde6425dfa5e0-e6aa39eb75c3e662ac81": {
+   "default": {}
+  },
+  "r7-desktop:03d0a04cde6425dfa5e0-f3067d32ddbf113ffedc": {
+   "default": {}
+  },
+  "r7-desktop:0658a3a77a24fb5be723-f1459cae7609a7bf0b0d": {
+   "default": {}
+  },
+  "r7-desktop:09325a1a81c6318d4cc2-13ac0de3b31c5a999748": {
+   "SLIDER_FORMULA_CHART_TYPE=bar": {
+    "SLIDER_FORMULA_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_FORMULA_CHART_TYPE=groupedBar": {
+    "SLIDER_FORMULA_CHART_TYPE": "groupedBar"
+   },
+   "SLIDER_FORMULA_CHART_TYPE=100percent": {
+    "SLIDER_FORMULA_CHART_TYPE": "100percent"
+   }
+  },
+  "r7-desktop:0a7ffc3bd0204fc9995e-268f1b24f4d0dfba0e14": {
+   "default": {}
+  },
+  "r7-desktop:0a7ffc3bd0204fc9995e-9c0647229437b29f6a45": {
+   "default": {}
+  },
+  "r7-desktop:0a7ffc3bd0204fc9995e-e98cf5a0ece0f2a35f34": {
+   "default": {}
+  },
+  "r7-desktop:0b25d010fb3bce456b99-260085e682272182b6c0": {
+   "default": {}
+  },
+  "r7-desktop:0b25d010fb3bce456b99-50a117cd3dd0c21ac82f": {
+   "default": {}
+  },
+  "r7-desktop:0b25d010fb3bce456b99-6e06a1c5c65e1fa4f67f": {
+   "default": {}
+  },
+  "r7-desktop:0b9b65c5f06305cb7345-85fd02b82010637df280": {
+   "SLIDER_SCALE_BREAK_CHART_TYPE=bar": {
+    "SLIDER_SCALE_BREAK_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_SCALE_BREAK_CHART_TYPE=groupedBar": {
+    "SLIDER_SCALE_BREAK_CHART_TYPE": "groupedBar"
+   },
+   "SLIDER_SCALE_BREAK_CHART_TYPE=line": {
+    "SLIDER_SCALE_BREAK_CHART_TYPE": "line"
+   }
+  },
+  "r7-desktop:0cf264d3dfa69cccec24-29291f2a4b1283c77138": {
+   "default": {}
+  },
+  "r7-desktop:115000a57ef9b682c339-22af8f9755861aca1bec": {
+   "default": {}
+  },
+  "r7-desktop:11f74930e4c95778818a-217eaf67131fe8c64e2f": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-253b3da895967fd37d2a": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-2e0432641bfd47c5aaba": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-450cf4542b3ecf563616": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-4beba6d0c07dac05d663": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-51fac469d06a24996b2f": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-81b5deda6d8c0673474a": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-8dece53a1e1abfd313b2": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-adec23aeba39bedba3e5": {
+   "default": {}
+  },
+  "r7-desktop:1214261e4adcd57600b7-e7e8383cb889d7dc0227": {
+   "default": {}
+  },
+  "r7-desktop:12b849b3a033957b1926-2f443596870abe3122fd": {
+   "SLIDER_XLSX_FORMULA_CHART_TYPE=bar": {
+    "SLIDER_XLSX_FORMULA_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_XLSX_FORMULA_CHART_TYPE=groupedBar": {
+    "SLIDER_XLSX_FORMULA_CHART_TYPE": "groupedBar"
+   },
+   "SLIDER_XLSX_FORMULA_CHART_TYPE=100percent": {
+    "SLIDER_XLSX_FORMULA_CHART_TYPE": "100percent"
+   }
+  },
+  "r7-desktop:1403faddc22e6f7a23ed-cd93480afce7417c94d6": {
+   "default": {}
+  },
+  "r7-desktop:16bae1308e3b463cc5fa-cb491ddbfe90049f265e": {
+   "default": {}
+  },
+  "r7-desktop:196dfde8b1752387c7c2-3c1d0debb4ca1ca037f8": {
+   "default": {}
+  },
+  "r7-desktop:19a39cdb80e05b86d435-61dbf885072bf9610251": {
+   "default": {}
+  },
+  "r7-desktop:19a39cdb80e05b86d435-9f3586031dc6d054f9b8": {
+   "default": {}
+  },
+  "r7-desktop:19a39cdb80e05b86d435-b3cb32c7e34dfdeb8807": {
+   "default": {}
+  },
+  "r7-desktop:1a4b63bf094aae9c50c4-19fb4e3210db5d873b13": {
+   "default": {}
+  },
+  "r7-desktop:1a4b63bf094aae9c50c4-4238aa7cab7bb3ca68bc": {
+   "default": {}
+  },
+  "r7-desktop:1a4b63bf094aae9c50c4-5c82b809bc51624dd560": {
+   "default": {}
+  },
+  "r7-desktop:1a4b63bf094aae9c50c4-a3f28e836cd21bb7cab2": {
+   "default": {}
+  },
+  "r7-desktop:1a4b63bf094aae9c50c4-b65f6206b7d1a692f49b": {
+   "default": {}
+  },
+  "r7-desktop:1a4b63bf094aae9c50c4-ef4afd98ca27b80c9e72": {
+   "default": {}
+  },
+  "r7-desktop:1af440b9373fec6e23db-449cf45a68230bec8c8f": {
+   "SLIDER_TEXT_NATIVE_ENTER=false": {
+    "SLIDER_TEXT_NATIVE_ENTER": "false"
+   },
+   "SLIDER_TEXT_NATIVE_ENTER=1": {
+    "SLIDER_TEXT_NATIVE_ENTER": "1"
+   }
+  },
+  "r7-desktop:1af440b9373fec6e23db-4c8c78f3b957ae7ecd9c": {
+   "SLIDER_TEXT_NATIVE_ENTER=false": {
+    "SLIDER_TEXT_NATIVE_ENTER": "false"
+   },
+   "SLIDER_TEXT_NATIVE_ENTER=1": {
+    "SLIDER_TEXT_NATIVE_ENTER": "1"
+   }
+  },
+  "r7-desktop:1af440b9373fec6e23db-62850e6c33480bd18efa": {
+   "SLIDER_TEXT_NATIVE_ENTER=false": {
+    "SLIDER_TEXT_NATIVE_ENTER": "false"
+   },
+   "SLIDER_TEXT_NATIVE_ENTER=1": {
+    "SLIDER_TEXT_NATIVE_ENTER": "1"
+   }
+  },
+  "r7-desktop:1af440b9373fec6e23db-e89fd9ac765e268525eb": {
+   "SLIDER_TEXT_NATIVE_ENTER=false": {
+    "SLIDER_TEXT_NATIVE_ENTER": "false"
+   },
+   "SLIDER_TEXT_NATIVE_ENTER=1": {
+    "SLIDER_TEXT_NATIVE_ENTER": "1"
+   }
+  },
+  "r7-desktop:1af440b9373fec6e23db-f62b10765691fedba109": {
+   "SLIDER_TEXT_NATIVE_ENTER=false": {
+    "SLIDER_TEXT_NATIVE_ENTER": "false"
+   },
+   "SLIDER_TEXT_NATIVE_ENTER=1": {
+    "SLIDER_TEXT_NATIVE_ENTER": "1"
+   }
+  },
+  "r7-desktop:1c314191f1fe8cec708a-2e0620fd2572012257f1": {
+   "SLIDER_R7_CHART_TYPE=false": {
+    "SLIDER_R7_CHART_TYPE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_CHART_TYPE=100percent": {
+    "SLIDER_R7_CHART_TYPE": "100percent"
+   }
+  },
+  "r7-desktop:1de0d6b12caa05d522b2-efd11c5d730247ff6171": {
+   "default": {}
+  },
+  "r7-desktop:1de8d4e120594fc63e2f-26b5bfcc36387e869c48": {
+   "default": {}
+  },
+  "r7-desktop:1de8d4e120594fc63e2f-41ffa46bc3a6bae51077": {
+   "default": {}
+  },
+  "r7-desktop:1de8d4e120594fc63e2f-d50f78c0f51536aa384c": {
+   "default": {}
+  },
+  "r7-desktop:1de8d4e120594fc63e2f-e651a3fd8e50042c1fc6": {
+   "default": {}
+  },
+  "r7-desktop:1e946b9dcd3ce1bad5b7-33b5f67e4c71008abbdc": {
+   "default": {}
+  },
+  "r7-desktop:2085bdd53e1e75efde57-59f05d2545ea5fc904a2": {
+   "default": {}
+  },
+  "r7-desktop:215085c143374086b13e-f162351b7935dce00856": {
+   "SLIDER_LABEL_LAYOUT_CHART_TYPE=100percent": {
+    "SLIDER_LABEL_LAYOUT_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_LABEL_LAYOUT_CHART_TYPE=groupedBar": {
+    "SLIDER_LABEL_LAYOUT_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:24965ad3401f13095fcc-c0750d83d6e59353b6bb": {
+   "default": {}
+  },
+  "r7-desktop:26435379b2b385469a3e-073d9ed3ffc1900aab52": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   }
+  },
+  "r7-desktop:26435379b2b385469a3e-2e6dd309309fd93a358f": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   }
+  },
+  "r7-desktop:26435379b2b385469a3e-a6e9dd2ac0d1a3d00a85": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   }
+  },
+  "r7-desktop:2cd6dc666aa61fecf472-9026f9efd19c135146a9": {
+   "SLIDER_R7_ROLE=FREE": {
+    "SLIDER_R7_ROLE": "FREE"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   }
+  },
+  "r7-desktop:30ba71497ec22ed6fe82-eb3d40e8a1e44c0ecefb": {
+   "SLIDER_XLSX_CHART_TYPE=bar": {
+    "SLIDER_XLSX_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_XLSX_CHART_TYPE=groupedBar": {
+    "SLIDER_XLSX_CHART_TYPE": "groupedBar"
+   },
+   "SLIDER_XLSX_CHART_TYPE=100percent": {
+    "SLIDER_XLSX_CHART_TYPE": "100percent"
+   },
+   "SLIDER_R7_FORMAT_MATRIX_CASES=literal ; value,case B|SLIDER_XLSX_CHART_TYPE=bar": {
+    "SLIDER_R7_FORMAT_MATRIX_CASES": "literal ; value,case B",
+    "SLIDER_XLSX_CHART_TYPE": "bar"
+   }
+  },
+  "r7-desktop:387ed52068673508e9b2-8598be2addfcfea3f222": {
+   "default": {}
+  },
+  "r7-desktop:392425c28f4ba62a1515-80fd3afd81a17b357e98": {
+   "default": {}
+  },
+  "r7-desktop:3984c3b6067edd4f8526-68e15985ce1a8f9cdb84": {
+   "default": {}
+  },
+  "r7-desktop:3bdcd3f7a2079e17623a-2b61193a2249f7719b5b": {
+   "SLIDER_XLSX_CHART_TYPE=bar": {
+    "SLIDER_XLSX_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_XLSX_CHART_TYPE=groupedBar": {
+    "SLIDER_XLSX_CHART_TYPE": "groupedBar"
+   },
+   "SLIDER_XLSX_CHART_TYPE=100percent": {
+    "SLIDER_XLSX_CHART_TYPE": "100percent"
+   }
+  },
+  "r7-desktop:3db3d8f43c442b83e859-47d8868bef970dd5f442": {
+   "default": {}
+  },
+  "r7-desktop:3e074a871c4af15d3b0f-de89dca28f59b6be950b": {
+   "SLIDER_AXES_CHART_TYPE=100percent": {
+    "SLIDER_AXES_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_AXES_CHART_TYPE=groupedBar": {
+    "SLIDER_AXES_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:429248e62fe9d3215c97-3b1ad79086102bc22e2e": {
+   "default": {}
+  },
+  "r7-desktop:43b7040469fda8a846b2-5817a772eeb81036d3e2": {
+   "SLIDER_PARTIAL_TYPES=bar": {
+    "SLIDER_PARTIAL_TYPES": "bar"
+   },
+   "SLIDER_PARTIAL_TYPES=table": {
+    "SLIDER_PARTIAL_TYPES": "table"
+   },
+   "default": {}
+  },
+  "r7-desktop:43b7040469fda8a846b2-6df4e270c4edff8743ea": {
+   "SLIDER_PARTIAL_TYPES=bar": {
+    "SLIDER_PARTIAL_TYPES": "bar"
+   },
+   "SLIDER_PARTIAL_TYPES=table": {
+    "SLIDER_PARTIAL_TYPES": "table"
+   },
+   "default": {}
+  },
+  "r7-desktop:43b7040469fda8a846b2-c7def4d117476deb3f94": {
+   "SLIDER_PARTIAL_TYPES=bar": {
+    "SLIDER_PARTIAL_TYPES": "bar"
+   },
+   "SLIDER_PARTIAL_TYPES=table": {
+    "SLIDER_PARTIAL_TYPES": "table"
+   },
+   "default": {}
+  },
+  "r7-desktop:43b7040469fda8a846b2-d64bdbf01e089c0dce0d": {
+   "SLIDER_PARTIAL_TYPES=bar": {
+    "SLIDER_PARTIAL_TYPES": "bar"
+   },
+   "SLIDER_PARTIAL_TYPES=table": {
+    "SLIDER_PARTIAL_TYPES": "table"
+   },
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-09b01f5875d8eae015ec": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-0abae05bec24da7f76a7": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-1cbb2058fca1f1c6b95c": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-2d98cdd5050691fbe6a2": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-3727f013855c75deb884": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-49cdb85694c4898fd866": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-4d652a7436029c9f4009": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-556e87fa5fb2cc53a0ed": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-83f3e2c486c858aa8a57": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-96c108c75ca3681c1432": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-9aa7156713bacf559532": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-9cbb4aaeeffb8a6736e8": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-a1865f82f6fb46faf277": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-a67ee59b19eb826624e0": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-ce8a818956eaf70a9ce9": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-cec82154c3669a80e76a": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-d3b4a89e3e9fed992345": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-d89667c09f736bc49955": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-f3196ec0933348757db0": {
+   "default": {}
+  },
+  "r7-desktop:44f7da172f62b2b5ad3f-f379c6c439e9b0bb8ff5": {
+   "default": {}
+  },
+  "r7-desktop:4bdf64f19aaf85a7f768-03ad14310997afb0a668": {
+   "default": {}
+  },
+  "r7-desktop:4bdf64f19aaf85a7f768-2a21edade8c20bdcdabf": {
+   "default": {}
+  },
+  "r7-desktop:4bdf64f19aaf85a7f768-edd365f0f49acd8ee535": {
+   "default": {}
+  },
+  "r7-desktop:4c7fee066c8d7d6866ac-4e70d8878355446c7fbc": {
+   "default": {}
+  },
+  "r7-desktop:4c7fee066c8d7d6866ac-642ab115b4bbcb2810e5": {
+   "default": {}
+  },
+  "r7-desktop:4c7fee066c8d7d6866ac-8440e8b8f13687b14bda": {
+   "default": {}
+  },
+  "r7-desktop:4c7fee066c8d7d6866ac-cb34c7895b2454eb34c5": {
+   "default": {}
+  },
+  "r7-desktop:4de642793a08a158c557-08e29e426002a3bc756e": {
+   "default": {}
+  },
+  "r7-desktop:4de642793a08a158c557-a4a9a5fa69f9982d8b54": {
+   "default": {}
+  },
+  "r7-desktop:4de642793a08a158c557-af85c99afa7e4bf2c439": {
+   "default": {}
+  },
+  "r7-desktop:4de642793a08a158c557-dc53f15ba53acc3c61b0": {
+   "default": {}
+  },
+  "r7-desktop:4de642793a08a158c557-eda680d37a4dcebdde3b": {
+   "default": {}
+  },
+  "r7-desktop:4ecb8984a012c69a100f-0db628297bfc75e52873": {
+   "SLIDER_LINK_COUNT=false": {
+    "SLIDER_LINK_COUNT": "false"
+   },
+   "SLIDER_LINK_COUNT=2": {
+    "SLIDER_LINK_COUNT": "2"
+   }
+  },
+  "r7-desktop:4ecb8984a012c69a100f-1580bfd0efcace664f2b": {
+   "SLIDER_LINK_COUNT=false": {
+    "SLIDER_LINK_COUNT": "false"
+   },
+   "SLIDER_LINK_COUNT=2": {
+    "SLIDER_LINK_COUNT": "2"
+   }
+  },
+  "r7-desktop:4ecb8984a012c69a100f-a369e57259f46a047a5c": {
+   "SLIDER_LINK_COUNT=false": {
+    "SLIDER_LINK_COUNT": "false"
+   },
+   "SLIDER_LINK_COUNT=2": {
+    "SLIDER_LINK_COUNT": "2"
+   }
+  },
+  "r7-desktop:4ecb8984a012c69a100f-a5b2e45779e72fe68a72": {
+   "SLIDER_LINK_COUNT=false": {
+    "SLIDER_LINK_COUNT": "false"
+   },
+   "SLIDER_LINK_COUNT=2": {
+    "SLIDER_LINK_COUNT": "2"
+   }
+  },
+  "r7-desktop:4fc95d5b1e55bc54baf1-90638caf184591580b08": {
+   "default": {}
+  },
+  "r7-desktop:55b56c9a74202b9ab6e6-cc67f5efa0b0a4bb47eb": {
+   "SLIDER_LINK_PATH_CHART_TYPE=100percent": {
+    "SLIDER_LINK_PATH_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_LINK_PATH_CHART_TYPE=groupedBar": {
+    "SLIDER_LINK_PATH_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:55bcf42f0f7b0a18a582-273c42e9f10ffd743542": {
+   "default": {}
+  },
+  "r7-desktop:55bcf42f0f7b0a18a582-7ad23e209b07f9303ac4": {
+   "default": {}
+  },
+  "r7-desktop:55bcf42f0f7b0a18a582-ae5a86421f63ff36ef06": {
+   "default": {}
+  },
+  "r7-desktop:55bcf42f0f7b0a18a582-c290ee850c28f3cdb08a": {
+   "default": {}
+  },
+  "r7-desktop:55bcf42f0f7b0a18a582-d4100e9393e82d6a920f": {
+   "default": {}
+  },
+  "r7-desktop:55bcf42f0f7b0a18a582-d7ef7b86552b6e8c2fd8": {
+   "default": {}
+  },
+  "r7-desktop:55dc11aa759751cea30e-2bd25bd38576400a8fd4": {
+   "default": {}
+  },
+  "r7-desktop:55dc11aa759751cea30e-69d22117ae3a2c1a900b": {
+   "default": {}
+  },
+  "r7-desktop:55dc11aa759751cea30e-8ef6cb8089b0220979cb": {
+   "default": {}
+  },
+  "r7-desktop:55dc11aa759751cea30e-df1b7977aa1af0b884d9": {
+   "default": {}
+  },
+  "r7-desktop:5754bc950e3c7f25d944-22c71a8702cb4ba1b25c": {
+   "default": {}
+  },
+  "r7-desktop:5754bc950e3c7f25d944-28337ea8d127fb804799": {
+   "default": {}
+  },
+  "r7-desktop:5754bc950e3c7f25d944-4c332704da4dd7d233ae": {
+   "default": {}
+  },
+  "r7-desktop:5754bc950e3c7f25d944-7ccfe4d90fe68ddd0955": {
+   "default": {}
+  },
+  "r7-desktop:5f563581f4b4f04800c0-2254b006b5127136e43e": {
+   "default": {}
+  },
+  "r7-desktop:5f563581f4b4f04800c0-451dc073cf6a94dcb998": {
+   "default": {}
+  },
+  "r7-desktop:5f563581f4b4f04800c0-d8c1ba61c2f2eef0e296": {
+   "default": {}
+  },
+  "r7-desktop:622bef2e680663d01078-8f2a26283440faa89f83": {
+   "default": {}
+  },
+  "r7-desktop:63c0fa945cf8a21d5380-58c857615b414d33e4fb": {
+   "default": {}
+  },
+  "r7-desktop:69a80da2c4a22c5e6027-479d26a7d048b791c801": {
+   "default": {}
+  },
+  "r7-desktop:69c59b22b1e253fd6a94-d5b49fd6313d5a159f87": {
+   "default": {}
+  },
+  "r7-desktop:69e7bb57b46ba3b3680d-379c005987061c120db0": {
+   "default": {}
+  },
+  "r7-desktop:69e7bb57b46ba3b3680d-47c6985ae6f63e4219b5": {
+   "default": {}
+  },
+  "r7-desktop:69e7bb57b46ba3b3680d-79f0c58bc026728a130d": {
+   "default": {}
+  },
+  "r7-desktop:69e7bb57b46ba3b3680d-852220bbf3200b3bd64e": {
+   "default": {}
+  },
+  "r7-desktop:69e7bb57b46ba3b3680d-f2f92f7f29c75d2e0202": {
+   "default": {}
+  },
+  "r7-desktop:6c210860cb2689e4e83b-f3f2240872275ce067b4": {
+   "default": {}
+  },
+  "r7-desktop:727a85b3565660a191b4-213f3c46ff3f44c59abd": {
+   "default": {}
+  },
+  "r7-desktop:72b57ccdb16ffdab19d9-167318aace7ff04e5e93": {
+   "SLIDER_ANNOTATION_CHART_TYPE=100percent": {
+    "SLIDER_ANNOTATION_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_ANNOTATION_CHART_TYPE=groupedBar": {
+    "SLIDER_ANNOTATION_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:73b66f9aad8b0cb2b3d0-079fe25d18bc6639ca73": {
+   "default": {}
+  },
+  "r7-desktop:743fe46599f10c329f50-2263e1646dc0451c0b06": {
+   "default": {}
+  },
+  "r7-desktop:743fe46599f10c329f50-5cf9538e53aad6f21ea9": {
+   "default": {}
+  },
+  "r7-desktop:743fe46599f10c329f50-7c00c9d07f0637ecfa97": {
+   "default": {}
+  },
+  "r7-desktop:743fe46599f10c329f50-9b70ba2c9f9208e94389": {
+   "default": {}
+  },
+  "r7-desktop:743fe46599f10c329f50-a19842face83df5b7459": {
+   "default": {}
+  },
+  "r7-desktop:743fe46599f10c329f50-ccf1f37457efdd2babf7": {
+   "default": {}
+  },
+  "r7-desktop:77992cb2a1846c265350-27fd11dd02c30f5d77a9": {
+   "SLIDER_XLSX_COLOR_CHART_TYPE=bar": {
+    "SLIDER_XLSX_COLOR_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_XLSX_COLOR_CHART_TYPE=100percent": {
+    "SLIDER_XLSX_COLOR_CHART_TYPE": "100percent"
+   }
+  },
+  "r7-desktop:78bdb1beeb7033e9657e-7e604da5fd5d4b8ad7d5": {
+   "default": {}
+  },
+  "r7-desktop:7c5e9aa21f7323f3c1d7-0b402492020f0f23ee61": {
+   "default": {}
+  },
+  "r7-desktop:7c5e9aa21f7323f3c1d7-48c11f212766703ddd04": {
+   "default": {}
+  },
+  "r7-desktop:7c5e9aa21f7323f3c1d7-8a7b49ba66181e0c652f": {
+   "default": {}
+  },
+  "r7-desktop:7c5e9aa21f7323f3c1d7-c89d01ea3b37e87b6da9": {
+   "default": {}
+  },
+  "r7-desktop:7c70dccb922849f9a980-c429119694fefb8da75f": {
+   "SLIDER_STYLE_CHART_TYPE=bar": {
+    "SLIDER_STYLE_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_STYLE_CHART_TYPE=groupedBar": {
+    "SLIDER_STYLE_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:7ca137ddcf4badc4c9a2-5f7dcaf9106e5e67f4fc": {
+   "default": {}
+  },
+  "r7-desktop:81a2f990ec39abf8a305-523d1fef853bc9c29cfa": {
+   "default": {}
+  },
+  "r7-desktop:833128dfc8720e7436e0-db4d4c95e6f34d0c27e3": {
+   "default": {}
+  },
+  "r7-desktop:86ee64325f1428062da6-dbfebf5dd152eafe0956": {
+   "default": {}
+  },
+  "r7-desktop:8740a084e1bb61462137-768c6c5ab5b3cd172938": {
+   "default": {}
+  },
+  "r7-desktop:8740a084e1bb61462137-d558ef018e8bd590ebc9": {
+   "default": {}
+  },
+  "r7-desktop:89e90db9b20164f374d5-08c99ffea3943a6aa393": {
+   "default": {}
+  },
+  "r7-desktop:89e90db9b20164f374d5-10d1017ff277b3638d79": {
+   "default": {}
+  },
+  "r7-desktop:89e90db9b20164f374d5-39f6b2bbb0f271a17947": {
+   "default": {}
+  },
+  "r7-desktop:89e90db9b20164f374d5-3e5fa67f6288cac23c89": {
+   "default": {}
+  },
+  "r7-desktop:89e90db9b20164f374d5-5995ab10648c4dbb7f87": {
+   "default": {}
+  },
+  "r7-desktop:89e90db9b20164f374d5-d8146df93ed0b12e4875": {
+   "default": {}
+  },
+  "r7-desktop:89e90db9b20164f374d5-f36ccc9bf548eebb2898": {
+   "default": {}
+  },
+  "r7-desktop:8afb93249b222bcdff3f-1fa6720d41bba4c02ead": {
+   "default": {}
+  },
+  "r7-desktop:8afb93249b222bcdff3f-59894243c214e6f7ef16": {
+   "default": {}
+  },
+  "r7-desktop:8afb93249b222bcdff3f-6e1475d1616044944e29": {
+   "default": {}
+  },
+  "r7-desktop:8afb93249b222bcdff3f-898d0aab23a81b5b3120": {
+   "default": {}
+  },
+  "r7-desktop:8afb93249b222bcdff3f-ac3ed0bfceb8439cea5c": {
+   "default": {}
+  },
+  "r7-desktop:8afb93249b222bcdff3f-e18b8888e8bb088cad40": {
+   "default": {}
+  },
+  "r7-desktop:8b8902009876055ecd52-e31dde4d5e3124c1c6d3": {
+   "default": {}
+  },
+  "r7-desktop:8d717e7c05075bd34f44-96f5741606243f672cb0": {
+   "default": {}
+  },
+  "r7-desktop:90e23ca18144b873ba18-5bfb490474e5ed1a8032": {
+   "CF_RELEASE_PROFILE_RECOVERY=false": {
+    "CF_RELEASE_PROFILE_RECOVERY": "false"
+   },
+   "CF_RELEASE_PROFILE_RECOVERY=1": {
+    "CF_RELEASE_PROFILE_RECOVERY": "1"
+   }
+  },
+  "r7-desktop:90e23ca18144b873ba18-810cc28a32d940b8f918": {
+   "CF_RELEASE_PROFILE_RECOVERY=false": {
+    "CF_RELEASE_PROFILE_RECOVERY": "false"
+   },
+   "CF_RELEASE_PROFILE_RECOVERY=1": {
+    "CF_RELEASE_PROFILE_RECOVERY": "1"
+   }
+  },
+  "r7-desktop:90e23ca18144b873ba18-84f92f3e3dd5642d052d": {
+   "CF_RELEASE_PROFILE_RECOVERY=false": {
+    "CF_RELEASE_PROFILE_RECOVERY": "false"
+   },
+   "CF_RELEASE_PROFILE_RECOVERY=1": {
+    "CF_RELEASE_PROFILE_RECOVERY": "1"
+   }
+  },
+  "r7-desktop:90e23ca18144b873ba18-a0caba385f55b54dcfaa": {
+   "CF_RELEASE_PROFILE_RECOVERY=false": {
+    "CF_RELEASE_PROFILE_RECOVERY": "false"
+   },
+   "CF_RELEASE_PROFILE_RECOVERY=1": {
+    "CF_RELEASE_PROFILE_RECOVERY": "1"
+   }
+  },
+  "r7-desktop:90e23ca18144b873ba18-a20308a039ec35df656e": {
+   "CF_RELEASE_PROFILE_RECOVERY=false": {
+    "CF_RELEASE_PROFILE_RECOVERY": "false"
+   },
+   "CF_RELEASE_PROFILE_RECOVERY=1": {
+    "CF_RELEASE_PROFILE_RECOVERY": "1"
+   }
+  },
+  "r7-desktop:90e23ca18144b873ba18-ac6e67f003fb733e3082": {
+   "CF_RELEASE_PROFILE_RECOVERY=false": {
+    "CF_RELEASE_PROFILE_RECOVERY": "false"
+   },
+   "CF_RELEASE_PROFILE_RECOVERY=1": {
+    "CF_RELEASE_PROFILE_RECOVERY": "1"
+   }
+  },
+  "r7-desktop:90f16d174d9e69572fa1-4cd787ad9be428230b0a": {
+   "default": {}
+  },
+  "r7-desktop:910e324e9db74b14be3a-d8559df3ac71f85c0146": {
+   "default": {}
+  },
+  "r7-desktop:917665d2ca3cf5ab613c-07300ea1e0dbf53dd8fe": {
+   "default": {}
+  },
+  "r7-desktop:9189b89b3f5c9fd66bb1-93245c79866dc9935b50": {
+   "SLIDER_ANNOTATION_CHART_TYPE=100percent": {
+    "SLIDER_ANNOTATION_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_ANNOTATION_CHART_TYPE=groupedBar": {
+    "SLIDER_ANNOTATION_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:938b6deb4f2d91680f8a-6f09b8d7a2877c3fdca1": {
+   "default": {}
+  },
+  "r7-desktop:96d1ae98b2fa18d8263f-219f506aadd1f14632aa": {
+   "default": {}
+  },
+  "r7-desktop:973c5aeae328e8c40f54-38a0ba155fee7873425f": {
+   "default": {}
+  },
+  "r7-desktop:976b5b1a236692736d10-0cc1c82a410c68966c4d": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   }
+  },
+  "r7-desktop:99b9fda0cd3011b70c9b-803394cddd1a7a0bc996": {
+   "default": {}
+  },
+  "r7-desktop:99b9fda0cd3011b70c9b-c8599827f82166507c21": {
+   "default": {}
+  },
+  "r7-desktop:9a270d39d996b96d3a27-dee14cfd30e383d9384e": {
+   "SLIDER_FILL_CHART_TYPE=bar": {
+    "SLIDER_FILL_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_FILL_CHART_TYPE=groupedBar": {
+    "SLIDER_FILL_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:9bc2605cc755758244c0-43c0accf67db2294f9e3": {
+   "SLIDER_AXES_CHART_TYPE=100percent": {
+    "SLIDER_AXES_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_AXES_CHART_TYPE=groupedBar": {
+    "SLIDER_AXES_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:a1e3468426c6f22803bd-29a5afa6d034ecc29cda": {
+   "default": {}
+  },
+  "r7-desktop:a1e3468426c6f22803bd-a53c9155090dcf49d598": {
+   "default": {}
+  },
+  "r7-desktop:a1e3468426c6f22803bd-aa8e83753fe4518904b9": {
+   "default": {}
+  },
+  "r7-desktop:a1e3468426c6f22803bd-b6a28da9593591f78e5b": {
+   "default": {}
+  },
+  "r7-desktop:a21895b25e7013695607-1e5b66aa0264dc757744": {
+   "default": {}
+  },
+  "r7-desktop:a21895b25e7013695607-3d7099909358ecc971b5": {
+   "default": {}
+  },
+  "r7-desktop:a21895b25e7013695607-e4e00ad8875bef81ae42": {
+   "default": {}
+  },
+  "r7-desktop:a3015a5df098f6101bff-55ca3590b25358fc4e65": {
+   "default": {}
+  },
+  "r7-desktop:a3015a5df098f6101bff-a1b74147237751f4b91a": {
+   "default": {}
+  },
+  "r7-desktop:a335e8bf43b3c81bd3ea-1fccf3480d33da87181f": {
+   "default": {}
+  },
+  "r7-desktop:a41ef925a8e23304d938-0f622b8e0597b249a385": {
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=bar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "bar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=groupedBar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "groupedBar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=100percent|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "100percent",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   }
+  },
+  "r7-desktop:a41ef925a8e23304d938-5b0beb1d3f71caec53c1": {
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=bar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "bar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=groupedBar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "groupedBar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=100percent|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "100percent",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   }
+  },
+  "r7-desktop:a41ef925a8e23304d938-8bce2aae4489fc472006": {
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=bar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "bar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=groupedBar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "groupedBar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=100percent|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "100percent",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   }
+  },
+  "r7-desktop:a41ef925a8e23304d938-8d9b9a9e4b6e3df84f16": {
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=bar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "bar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=groupedBar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "groupedBar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=100percent|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "100percent",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   }
+  },
+  "r7-desktop:a41ef925a8e23304d938-9209fd66d4b0b00f2def": {
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=bar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "bar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=groupedBar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "groupedBar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=100percent|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "100percent",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   }
+  },
+  "r7-desktop:a41ef925a8e23304d938-98e37bdce687bc603f11": {
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=bar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "bar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=groupedBar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "groupedBar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=100percent|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "100percent",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   }
+  },
+  "r7-desktop:a41ef925a8e23304d938-f57adb2d1b4ef5ce76ef": {
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=bar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "bar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=true|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "true",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=true": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "true"
+   },
+   "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=groupedBar|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "groupedBar",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   },
+   "SLIDER_OPENED_WORKBOOK_CHART_TYPE=100percent|SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE=false|SLIDER_R7_SAVE_WITH_KEYBOARD=false": {
+    "SLIDER_OPENED_WORKBOOK_CHART_TYPE": "100percent",
+    "SLIDER_R7_CLICK_SLIDE_BEFORE_SAVE": "false",
+    "SLIDER_R7_SAVE_WITH_KEYBOARD": "false"
+   }
+  },
+  "r7-desktop:a58c9624383fbdea1191-296b2ce0f7378831af76": {
+   "SLIDER_CATEGORY_TYPES=bar": {
+    "SLIDER_CATEGORY_TYPES": "bar"
+   },
+   "SLIDER_CATEGORY_TYPES=groupedBar": {
+    "SLIDER_CATEGORY_TYPES": "groupedBar"
+   },
+   "SLIDER_CATEGORY_TYPES=line": {
+    "SLIDER_CATEGORY_TYPES": "line"
+   },
+   "SLIDER_CATEGORY_TYPES=waterfall": {
+    "SLIDER_CATEGORY_TYPES": "waterfall"
+   },
+   "default": {}
+  },
+  "r7-desktop:a58c9624383fbdea1191-b0457f39f511b853490f": {
+   "SLIDER_CATEGORY_TYPES=bar": {
+    "SLIDER_CATEGORY_TYPES": "bar"
+   },
+   "SLIDER_CATEGORY_TYPES=groupedBar": {
+    "SLIDER_CATEGORY_TYPES": "groupedBar"
+   },
+   "SLIDER_CATEGORY_TYPES=line": {
+    "SLIDER_CATEGORY_TYPES": "line"
+   },
+   "SLIDER_CATEGORY_TYPES=waterfall": {
+    "SLIDER_CATEGORY_TYPES": "waterfall"
+   },
+   "default": {}
+  },
+  "r7-desktop:a58c9624383fbdea1191-d555ae721a31409ffaa4": {
+   "SLIDER_CATEGORY_TYPES=bar": {
+    "SLIDER_CATEGORY_TYPES": "bar"
+   },
+   "SLIDER_CATEGORY_TYPES=groupedBar": {
+    "SLIDER_CATEGORY_TYPES": "groupedBar"
+   },
+   "SLIDER_CATEGORY_TYPES=line": {
+    "SLIDER_CATEGORY_TYPES": "line"
+   },
+   "SLIDER_CATEGORY_TYPES=waterfall": {
+    "SLIDER_CATEGORY_TYPES": "waterfall"
+   },
+   "default": {}
+  },
+  "r7-desktop:a58c9624383fbdea1191-da52715d09b71f1bba2d": {
+   "SLIDER_CATEGORY_TYPES=bar": {
+    "SLIDER_CATEGORY_TYPES": "bar"
+   },
+   "SLIDER_CATEGORY_TYPES=groupedBar": {
+    "SLIDER_CATEGORY_TYPES": "groupedBar"
+   },
+   "SLIDER_CATEGORY_TYPES=line": {
+    "SLIDER_CATEGORY_TYPES": "line"
+   },
+   "SLIDER_CATEGORY_TYPES=waterfall": {
+    "SLIDER_CATEGORY_TYPES": "waterfall"
+   },
+   "default": {}
+  },
+  "r7-desktop:a58c9624383fbdea1191-de1de6fadf67a9c7e4b6": {
+   "SLIDER_CATEGORY_TYPES=bar": {
+    "SLIDER_CATEGORY_TYPES": "bar"
+   },
+   "SLIDER_CATEGORY_TYPES=groupedBar": {
+    "SLIDER_CATEGORY_TYPES": "groupedBar"
+   },
+   "SLIDER_CATEGORY_TYPES=line": {
+    "SLIDER_CATEGORY_TYPES": "line"
+   },
+   "SLIDER_CATEGORY_TYPES=waterfall": {
+    "SLIDER_CATEGORY_TYPES": "waterfall"
+   },
+   "default": {}
+  },
+  "r7-desktop:a58c9624383fbdea1191-f39c7eb28625623b35bf": {
+   "SLIDER_CATEGORY_TYPES=bar": {
+    "SLIDER_CATEGORY_TYPES": "bar"
+   },
+   "SLIDER_CATEGORY_TYPES=groupedBar": {
+    "SLIDER_CATEGORY_TYPES": "groupedBar"
+   },
+   "SLIDER_CATEGORY_TYPES=line": {
+    "SLIDER_CATEGORY_TYPES": "line"
+   },
+   "SLIDER_CATEGORY_TYPES=waterfall": {
+    "SLIDER_CATEGORY_TYPES": "waterfall"
+   },
+   "default": {}
+  },
+  "r7-desktop:a58c9624383fbdea1191-f8900ce66c137c03a069": {
+   "SLIDER_CATEGORY_TYPES=bar": {
+    "SLIDER_CATEGORY_TYPES": "bar"
+   },
+   "SLIDER_CATEGORY_TYPES=groupedBar": {
+    "SLIDER_CATEGORY_TYPES": "groupedBar"
+   },
+   "SLIDER_CATEGORY_TYPES=line": {
+    "SLIDER_CATEGORY_TYPES": "line"
+   },
+   "SLIDER_CATEGORY_TYPES=waterfall": {
+    "SLIDER_CATEGORY_TYPES": "waterfall"
+   },
+   "default": {}
+  },
+  "r7-desktop:a66d06a69b8f1d7480ee-74da94b9a423ccaadac0": {
+   "default": {}
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-333893523abaadfc6deb": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-39ae37a859a40e212cc9": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-7082dd840b398ffa5a08": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-7c0f3b20c14517975796": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-930f25ff5fa38ca19ddf": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-9ef8b4a33019c10b8e24": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-b68b6d805367543550b5": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-c82184b0d33b7ebfa85e": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:a6a7b16a5bc8026fff32-ef55c37069329819d7ae": {
+   "SLIDER_ROUNDING_SAVE=false": {
+    "SLIDER_ROUNDING_SAVE": "false"
+   },
+   "SLIDER_ROUNDING_SAVE=keyboard": {
+    "SLIDER_ROUNDING_SAVE": "keyboard"
+   }
+  },
+  "r7-desktop:aa91cbcecb5370a9da17-980cc8b114b5196b8366": {
+   "default": {}
+  },
+  "r7-desktop:aaa6829716ad120aad66-d7a8e0a442e0dce6ae3d": {
+   "default": {}
+  },
+  "r7-desktop:ad0d61ab777b7a86aaee-0e722d4d992a7e77c727": {
+   "default": {}
+  },
+  "r7-desktop:ad0d61ab777b7a86aaee-3a473816a821caebf872": {
+   "default": {}
+  },
+  "r7-desktop:ad0d61ab777b7a86aaee-7b2944bb775758c1d420": {
+   "default": {}
+  },
+  "r7-desktop:ad0d61ab777b7a86aaee-8939835a671d4679a0ab": {
+   "default": {}
+  },
+  "r7-desktop:ad0d61ab777b7a86aaee-b60d89b2d5a080f320ac": {
+   "default": {}
+  },
+  "r7-desktop:ad0d61ab777b7a86aaee-bdf0aa4bf936585708f0": {
+   "default": {}
+  },
+  "r7-desktop:b2e3188c92129f22a630-327877c234210d3b90a4": {
+   "default": {}
+  },
+  "r7-desktop:b5dbfba5fb2472394218-1bb55498b2840a43d0e8": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-4e11b023419c976af476": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-50754c23682adae09506": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-6b1bd7ba5a6857db6396": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-6deb61df2f2ebaac6356": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-a5448d0b85a63e7597de": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-ac42c842167aeeb74c51": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-e038901c4a95973286cc": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-e445a070affd1df9821e": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-e624e16f0f2093d2f92e": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-f8e369b31ae2346e8b86": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b5dbfba5fb2472394218-fcc09222f76466035a50": {
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=1|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "1",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "2",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "3",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4|SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_COUNTS": "4",
+    "SLIDER_COPY_FULL_TYPES": "line"
+   },
+   "default": {},
+   "SLIDER_COPY_FULL_COUNTS=1": {
+    "SLIDER_COPY_FULL_COUNTS": "1"
+   },
+   "SLIDER_COPY_FULL_COUNTS=2": {
+    "SLIDER_COPY_FULL_COUNTS": "2"
+   },
+   "SLIDER_COPY_FULL_COUNTS=3": {
+    "SLIDER_COPY_FULL_COUNTS": "3"
+   },
+   "SLIDER_COPY_FULL_COUNTS=4": {
+    "SLIDER_COPY_FULL_COUNTS": "4"
+   },
+   "SLIDER_COPY_FULL_TYPES=bar": {
+    "SLIDER_COPY_FULL_TYPES": "bar"
+   },
+   "SLIDER_COPY_FULL_TYPES=groupedBar": {
+    "SLIDER_COPY_FULL_TYPES": "groupedBar"
+   },
+   "SLIDER_COPY_FULL_TYPES=line": {
+    "SLIDER_COPY_FULL_TYPES": "line"
+   }
+  },
+  "r7-desktop:b6e4135c37cc192cf91f-808e6acc86fa9f3182a2": {
+   "default": {}
+  },
+  "r7-desktop:be88d9e33496fe5f9308-33a952b75a4c30a0e576": {
+   "SLIDER_ARROW_NATIVE_MODES=level": {
+    "SLIDER_ARROW_NATIVE_MODES": "level"
+   },
+   "SLIDER_ARROW_NATIVE_MODES=total": {
+    "SLIDER_ARROW_NATIVE_MODES": "total"
+   },
+   "default": {}
+  },
+  "r7-desktop:be88d9e33496fe5f9308-bde67e1306e1402485ed": {
+   "SLIDER_ARROW_NATIVE_MODES=level": {
+    "SLIDER_ARROW_NATIVE_MODES": "level"
+   },
+   "SLIDER_ARROW_NATIVE_MODES=total": {
+    "SLIDER_ARROW_NATIVE_MODES": "total"
+   },
+   "default": {}
+  },
+  "r7-desktop:bedab6cc2a871553c71a-a40f7e4ed0aa8bf290ac": {
+   "default": {}
+  },
+  "r7-desktop:c1cacf2680a118c011df-429ec272c0fb754baa49": {
+   "SLIDER_CONDITIONAL_CHART_TYPE=bar": {
+    "SLIDER_CONDITIONAL_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_CONDITIONAL_CHART_TYPE=groupedBar": {
+    "SLIDER_CONDITIONAL_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:c2d9b3d5ed98dfd31213-0f1a84ea75d39c94284d": {
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=false|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "false",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_SKIP_LEGACY=true": {
+    "SLIDER_ROUNDING_SKIP_LEGACY": "true"
+   },
+   "SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=100percent|SLIDER_ROUNDING_PHASE=legacy|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "100percent",
+    "SLIDER_ROUNDING_PHASE": "legacy",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=bar|SLIDER_ROUNDING_PHASE=legacy|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "bar",
+    "SLIDER_ROUNDING_PHASE": "legacy",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=100percent|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "100percent",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=bar|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "bar",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   }
+  },
+  "r7-desktop:c2d9b3d5ed98dfd31213-60a28b97f362197a7bd9": {
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=false|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "false",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_SKIP_LEGACY=true": {
+    "SLIDER_ROUNDING_SKIP_LEGACY": "true"
+   },
+   "SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=100percent|SLIDER_ROUNDING_PHASE=legacy|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "100percent",
+    "SLIDER_ROUNDING_PHASE": "legacy",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=bar|SLIDER_ROUNDING_PHASE=legacy|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "bar",
+    "SLIDER_ROUNDING_PHASE": "legacy",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=100percent|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "100percent",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=bar|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "bar",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   }
+  },
+  "r7-desktop:c2d9b3d5ed98dfd31213-add6142d31acbbb839d2": {
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=false|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "false",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_SKIP_LEGACY=true": {
+    "SLIDER_ROUNDING_SKIP_LEGACY": "true"
+   },
+   "SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=100percent|SLIDER_ROUNDING_PHASE=legacy|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "100percent",
+    "SLIDER_ROUNDING_PHASE": "legacy",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=bar|SLIDER_ROUNDING_PHASE=legacy|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "bar",
+    "SLIDER_ROUNDING_PHASE": "legacy",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=100percent|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "100percent",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=bar|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "bar",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   }
+  },
+  "r7-desktop:c2d9b3d5ed98dfd31213-dab77f6e5ea6eb6939e2": {
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=false|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "false",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_SKIP_LEGACY=true": {
+    "SLIDER_ROUNDING_SKIP_LEGACY": "true"
+   },
+   "SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=100percent|SLIDER_ROUNDING_PHASE=legacy|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "100percent",
+    "SLIDER_ROUNDING_PHASE": "legacy",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=bar|SLIDER_ROUNDING_PHASE=legacy|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "bar",
+    "SLIDER_ROUNDING_PHASE": "legacy",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=100percent|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "100percent",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   },
+   "SLIDER_ROUNDING_LEGACY_CHART_TYPE=bar|SLIDER_ROUNDING_PHASE=current|SLIDER_ROUNDING_SKIP_LEGACY=false": {
+    "SLIDER_ROUNDING_LEGACY_CHART_TYPE": "bar",
+    "SLIDER_ROUNDING_PHASE": "current",
+    "SLIDER_ROUNDING_SKIP_LEGACY": "false"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-11302ede6953bd562f73": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-285d86f11e8c08905423": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-42621fe4dedef6c37afc": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-750f6d6ca3a49c12c9c4": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-78c9820c8717b1ecbf5b": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-78dcbccb61b0ba943518": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-7a4fa42dd0460a047496": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-89e1adb3646ca868b8fc": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-dfd52c90d726c284f1d6": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-e3ef0aeb48edf933fe98": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-f692e80a92eb7b630616": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c4c8c800299be3b439cd-fd859b36dc63681b4c76": {
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=0|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "0",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=1|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "1",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=level|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "level",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_BLANKS=2|SLIDER_ARROW_MODES=total|SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_BLANKS": "2",
+    "SLIDER_ARROW_MODES": "total",
+    "SLIDER_ARROW_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_BLANKS=0": {
+    "SLIDER_ARROW_BLANKS": "0"
+   },
+   "SLIDER_ARROW_BLANKS=1": {
+    "SLIDER_ARROW_BLANKS": "1"
+   },
+   "SLIDER_ARROW_BLANKS=2": {
+    "SLIDER_ARROW_BLANKS": "2"
+   },
+   "SLIDER_ARROW_MODES=level": {
+    "SLIDER_ARROW_MODES": "level"
+   },
+   "SLIDER_ARROW_MODES=total": {
+    "SLIDER_ARROW_MODES": "total"
+   },
+   "SLIDER_ARROW_TYPES=line": {
+    "SLIDER_ARROW_TYPES": "line"
+   },
+   "SLIDER_ARROW_TYPES=area": {
+    "SLIDER_ARROW_TYPES": "area"
+   }
+  },
+  "r7-desktop:c7fda829cd8acfbb72ff-2d371e5e1207513e8c23": {
+   "SLIDER_LINK_BREAK_CHART_TYPE=100percent": {
+    "SLIDER_LINK_BREAK_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_LINK_BREAK_CHART_TYPE=groupedBar": {
+    "SLIDER_LINK_BREAK_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:cab7134b45259d3f330b-27ec142bac298048d0b0": {
+   "default": {}
+  },
+  "r7-desktop:cc8cd7eaa872c98d26b2-4c3d0b225e6f850c8f16": {
+   "SLIDER_FORMULA_TYPES=bar": {
+    "SLIDER_FORMULA_TYPES": "bar"
+   },
+   "SLIDER_FORMULA_TYPES=groupedBar": {
+    "SLIDER_FORMULA_TYPES": "groupedBar"
+   },
+   "SLIDER_FORMULA_TYPES=100percent": {
+    "SLIDER_FORMULA_TYPES": "100percent"
+   },
+   "default": {}
+  },
+  "r7-desktop:cc8cd7eaa872c98d26b2-f364f54624c3c862ff92": {
+   "SLIDER_FORMULA_TYPES=bar": {
+    "SLIDER_FORMULA_TYPES": "bar"
+   },
+   "SLIDER_FORMULA_TYPES=groupedBar": {
+    "SLIDER_FORMULA_TYPES": "groupedBar"
+   },
+   "SLIDER_FORMULA_TYPES=100percent": {
+    "SLIDER_FORMULA_TYPES": "100percent"
+   },
+   "default": {}
+  },
+  "r7-desktop:cc8cd7eaa872c98d26b2-fd08c11686fbbfd1bbec": {
+   "SLIDER_FORMULA_TYPES=bar": {
+    "SLIDER_FORMULA_TYPES": "bar"
+   },
+   "SLIDER_FORMULA_TYPES=groupedBar": {
+    "SLIDER_FORMULA_TYPES": "groupedBar"
+   },
+   "SLIDER_FORMULA_TYPES=100percent": {
+    "SLIDER_FORMULA_TYPES": "100percent"
+   },
+   "default": {}
+  },
+  "r7-desktop:ccdc069d238a51977acd-76b52de6a53b918a49af": {
+   "SLIDER_AXIS_LAYOUT_CHART_TYPE=bar": {
+    "SLIDER_AXIS_LAYOUT_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_AXIS_LAYOUT_CHART_TYPE=groupedBar": {
+    "SLIDER_AXIS_LAYOUT_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:cd81feaf62c9d1e9916a-8f38b8ce803c0cbfd0f6": {
+   "default": {}
+  },
+  "r7-desktop:cdaaef615fb2920d4f63-87ac445ad829eb36fbf9": {
+   "SLIDER_EXTERNAL_LEGEND_CHART_TYPE=100percent": {
+    "SLIDER_EXTERNAL_LEGEND_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_EXTERNAL_LEGEND_CHART_TYPE=groupedBar": {
+    "SLIDER_EXTERNAL_LEGEND_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-000770bd08c32be1dcd2": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-01f4451be3d2b9f18a7b": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-02afd741be28d96e4323": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-04fe4aa7a90025b277bd": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-12daa4d1b8fbfe06babc": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-23f8eb5c34048fe0d7a1": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-3cf3fb8e29e02887d27f": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-459dc3e6aecd0506357b": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-612ed06b2476953cb5e4": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-7f69424ca80d177fdc01": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-86093702ee5626b519fe": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-9f683edb6d639d33f296": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-a1c4f0c753db70357d1e": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-b9d268ba59a408c69ef9": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-c76603ea586faaf71aca": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-d3aa9260695896c93d99": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-da892cd1b6afdd6f83d2": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-ec8b29cdb01a45a5b8b5": {
+   "default": {}
+  },
+  "r7-desktop:cdbfecad73a9b8c60aa8-f530296732d5049bcb1f": {
+   "default": {}
+  },
+  "r7-desktop:ce0c34fca3b8956c33ea-d742bb1e15764d9ea8b2": {
+   "default": {}
+  },
+  "r7-desktop:ce749f14af80fc712898-135c3834623479bbe348": {
+   "default": {}
+  },
+  "r7-desktop:ce749f14af80fc712898-79b9d723635cc0881774": {
+   "default": {}
+  },
+  "r7-desktop:ce749f14af80fc712898-d64c47ebfbfa8a0e7f38": {
+   "default": {}
+  },
+  "r7-desktop:ced21301a5f051d8a8dc-495c2bb247519c314ea0": {
+   "default": {}
+  },
+  "r7-desktop:ced21301a5f051d8a8dc-7cae9025911c4c83307d": {
+   "default": {}
+  },
+  "r7-desktop:ced21301a5f051d8a8dc-9c0247cd5a41062e2c0b": {
+   "default": {}
+  },
+  "r7-desktop:ced21301a5f051d8a8dc-aacbc2c1c2f6b8a32272": {
+   "default": {}
+  },
+  "r7-desktop:cfadc927cec848ffaf57-0d6c1751c2d621a32b51": {
+   "SLIDER_COLLISION_CHART_TYPE=bar": {
+    "SLIDER_COLLISION_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_COLLISION_CHART_TYPE=groupedBar": {
+    "SLIDER_COLLISION_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:d0363751eea1a86421a3-5c064f5c1941b43fa84f": {
+   "SLIDER_REBIND_WIDTHS=1": {
+    "SLIDER_REBIND_WIDTHS": "1"
+   },
+   "SLIDER_REBIND_WIDTHS=2": {
+    "SLIDER_REBIND_WIDTHS": "2"
+   },
+   "SLIDER_REBIND_WIDTHS=3": {
+    "SLIDER_REBIND_WIDTHS": "3"
+   },
+   "default": {}
+  },
+  "r7-desktop:d0363751eea1a86421a3-ad92548c5fadac16b0de": {
+   "SLIDER_REBIND_WIDTHS=1": {
+    "SLIDER_REBIND_WIDTHS": "1"
+   },
+   "SLIDER_REBIND_WIDTHS=2": {
+    "SLIDER_REBIND_WIDTHS": "2"
+   },
+   "SLIDER_REBIND_WIDTHS=3": {
+    "SLIDER_REBIND_WIDTHS": "3"
+   },
+   "default": {}
+  },
+  "r7-desktop:d0363751eea1a86421a3-f65aa6797c72a8182d58": {
+   "SLIDER_REBIND_WIDTHS=1": {
+    "SLIDER_REBIND_WIDTHS": "1"
+   },
+   "SLIDER_REBIND_WIDTHS=2": {
+    "SLIDER_REBIND_WIDTHS": "2"
+   },
+   "SLIDER_REBIND_WIDTHS=3": {
+    "SLIDER_REBIND_WIDTHS": "3"
+   },
+   "default": {}
+  },
+  "r7-desktop:d1048a04468628fe58c7-e886763ebadf144e1cd9": {
+   "default": {}
+  },
+  "r7-desktop:d4dc1cb1a9625b20b85e-aafc56c48c91f067a83b": {
+   "default": {}
+  },
+  "r7-desktop:d5cb88e351e3e5ee2a5e-a802fdda72b5eb672251": {
+   "default": {}
+  },
+  "r7-desktop:d7eb08d51948ee66f084-67e7f7f552e82f2783da": {
+   "default": {}
+  },
+  "r7-desktop:d89934d2143917e7749c-0976e0ad1ae30df02c3d": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   },
+   "SLIDER_R7_ROLE=FREE": {
+    "SLIDER_R7_ROLE": "FREE"
+   }
+  },
+  "r7-desktop:d89934d2143917e7749c-239a2fa9ef6a70e54333": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   },
+   "SLIDER_R7_ROLE=FREE": {
+    "SLIDER_R7_ROLE": "FREE"
+   }
+  },
+  "r7-desktop:d89934d2143917e7749c-8fb4befd73e4f7c98c33": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   },
+   "SLIDER_R7_ROLE=FREE": {
+    "SLIDER_R7_ROLE": "FREE"
+   }
+  },
+  "r7-desktop:d89934d2143917e7749c-b9dd3413ca4d6ff7e9b0": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   },
+   "SLIDER_R7_ROLE=FREE": {
+    "SLIDER_R7_ROLE": "FREE"
+   }
+  },
+  "r7-desktop:d89934d2143917e7749c-ed41a7a3f88979cc811f": {
+   "SLIDER_R7_ROLE=false": {
+    "SLIDER_R7_ROLE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_ROLE=ENTERPRISE": {
+    "SLIDER_R7_ROLE": "ENTERPRISE"
+   },
+   "SLIDER_R7_ROLE=FREE": {
+    "SLIDER_R7_ROLE": "FREE"
+   }
+  },
+  "r7-desktop:d8bc4dcff96fe216d68e-003556b3ba49138706d0": {
+   "default": {}
+  },
+  "r7-desktop:d8bc4dcff96fe216d68e-8e3ca778a29dbeadaa25": {
+   "default": {}
+  },
+  "r7-desktop:d8bc4dcff96fe216d68e-990ab2be60d42c2615ea": {
+   "default": {}
+  },
+  "r7-desktop:d8bc4dcff96fe216d68e-d46584fb12e1b124f0c3": {
+   "default": {}
+  },
+  "r7-desktop:de423508b46f9ba418c2-ba857c821a613013b112": {
+   "default": {}
+  },
+  "r7-desktop:e044d5456e4f423ef194-89e057b43a3cb7cf66c1": {
+   "default": {}
+  },
+  "r7-desktop:e044d5456e4f423ef194-bf9ed0e1d66b95155aa6": {
+   "default": {}
+  },
+  "r7-desktop:e7e181f69c8c87050c59-18947667481fb2010410": {
+   "default": {}
+  },
+  "r7-desktop:e7e181f69c8c87050c59-db17c8b2f98784bd93b0": {
+   "default": {}
+  },
+  "r7-desktop:e867022a1dd46d1e3801-a64a8822e1d719881958": {
+   "SLIDER_AXES_CHART_TYPE=100percent": {
+    "SLIDER_AXES_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_AXES_CHART_TYPE=groupedBar": {
+    "SLIDER_AXES_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:ea11f875139b449b0cc9-0410cc58820abcf8937c": {
+   "SLIDER_LOCAL_LINK_CHART_TYPE=100percent": {
+    "SLIDER_LOCAL_LINK_CHART_TYPE": "100percent"
+   },
+   "default": {},
+   "SLIDER_LOCAL_LINK_CHART_TYPE=groupedBar": {
+    "SLIDER_LOCAL_LINK_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:eb194d98b08684876d2f-86d0a00e9b251cd0e7ae": {
+   "SLIDER_FILL_CHART_TYPE=bar": {
+    "SLIDER_FILL_CHART_TYPE": "bar"
+   },
+   "default": {},
+   "SLIDER_FILL_CHART_TYPE=groupedBar": {
+    "SLIDER_FILL_CHART_TYPE": "groupedBar"
+   }
+  },
+  "r7-desktop:ee2add665b5a8ccd0b09-19a4eac2bea2b3645048": {
+   "default": {}
+  },
+  "r7-desktop:f383f32b535e8ef5e15c-2c5374b75a3c733d0165": {
+   "default": {}
+  },
+  "r7-desktop:f383f32b535e8ef5e15c-49d9fbac71079e418a67": {
+   "default": {}
+  },
+  "r7-desktop:f383f32b535e8ef5e15c-86ee7fdffc835d4160b9": {
+   "default": {}
+  },
+  "r7-desktop:f383f32b535e8ef5e15c-9cba996da66a4eeee33c": {
+   "default": {}
+  },
+  "r7-desktop:f383f32b535e8ef5e15c-cd588bee1546fa2b633c": {
+   "default": {}
+  },
+  "r7-desktop:f383f32b535e8ef5e15c-d8819d8ff045236debff": {
+   "default": {}
+  },
+  "r7-desktop:f5a4a0fd8c2636b88e96-3167483df15e82d6da39": {
+   "SLIDER_ARROW_HIDE_COUNTS=1|SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1",
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=1|SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1",
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2|SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2",
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2|SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2",
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_HIDE_COUNTS=1": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2"
+   },
+   "SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   }
+  },
+  "r7-desktop:f5a4a0fd8c2636b88e96-b26930710b068fa657b6": {
+   "SLIDER_ARROW_HIDE_COUNTS=1|SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1",
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=1|SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1",
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2|SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2",
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2|SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2",
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_HIDE_COUNTS=1": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2"
+   },
+   "SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   }
+  },
+  "r7-desktop:f5a4a0fd8c2636b88e96-f1f52873597d87dbf3b3": {
+   "SLIDER_ARROW_HIDE_COUNTS=1|SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1",
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=1|SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1",
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2|SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2",
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2|SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2",
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_HIDE_COUNTS=1": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2"
+   },
+   "SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   }
+  },
+  "r7-desktop:f5a4a0fd8c2636b88e96-f8af5fc57f76d9fd34bd": {
+   "SLIDER_ARROW_HIDE_COUNTS=1|SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1",
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=1|SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1",
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2|SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2",
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2|SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2",
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   },
+   "default": {},
+   "SLIDER_ARROW_HIDE_COUNTS=1": {
+    "SLIDER_ARROW_HIDE_COUNTS": "1"
+   },
+   "SLIDER_ARROW_HIDE_COUNTS=2": {
+    "SLIDER_ARROW_HIDE_COUNTS": "2"
+   },
+   "SLIDER_ARROW_HIDE_TYPES=line": {
+    "SLIDER_ARROW_HIDE_TYPES": "line"
+   },
+   "SLIDER_ARROW_HIDE_TYPES=area": {
+    "SLIDER_ARROW_HIDE_TYPES": "area"
+   }
+  },
+  "r7-desktop:fc43f4060dbd4c2a5867-155a1576e453991ec8d9": {
+   "SLIDER_R7_CHART_TYPE=false": {
+    "SLIDER_R7_CHART_TYPE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_CHART_TYPE=false|SLIDER_R7_LICENSE_EXPIRY_PHASE=arm": {
+    "SLIDER_R7_CHART_TYPE": "false",
+    "SLIDER_R7_LICENSE_EXPIRY_PHASE": "arm"
+   },
+   "SLIDER_R7_CHART_TYPE=false|SLIDER_R7_LICENSE_EXPIRY_PHASE=verify": {
+    "SLIDER_R7_CHART_TYPE": "false",
+    "SLIDER_R7_LICENSE_EXPIRY_PHASE": "verify"
+   },
+   "SLIDER_R7_CHART_TYPE=100percent|SLIDER_R7_LICENSE_EXPIRY_PHASE=arm": {
+    "SLIDER_R7_CHART_TYPE": "100percent",
+    "SLIDER_R7_LICENSE_EXPIRY_PHASE": "arm"
+   },
+   "SLIDER_R7_CHART_TYPE=100percent|SLIDER_R7_LICENSE_EXPIRY_PHASE=verify": {
+    "SLIDER_R7_CHART_TYPE": "100percent",
+    "SLIDER_R7_LICENSE_EXPIRY_PHASE": "verify"
+   }
+  },
+  "r7-desktop:fc43f4060dbd4c2a5867-e6283da8b0c063384aa4": {
+   "SLIDER_R7_CHART_TYPE=false": {
+    "SLIDER_R7_CHART_TYPE": "false"
+   },
+   "default": {},
+   "SLIDER_R7_CHART_TYPE=false|SLIDER_R7_LICENSE_EXPIRY_PHASE=arm": {
+    "SLIDER_R7_CHART_TYPE": "false",
+    "SLIDER_R7_LICENSE_EXPIRY_PHASE": "arm"
+   },
+   "SLIDER_R7_CHART_TYPE=false|SLIDER_R7_LICENSE_EXPIRY_PHASE=verify": {
+    "SLIDER_R7_CHART_TYPE": "false",
+    "SLIDER_R7_LICENSE_EXPIRY_PHASE": "verify"
+   },
+   "SLIDER_R7_CHART_TYPE=100percent|SLIDER_R7_LICENSE_EXPIRY_PHASE=arm": {
+    "SLIDER_R7_CHART_TYPE": "100percent",
+    "SLIDER_R7_LICENSE_EXPIRY_PHASE": "arm"
+   },
+   "SLIDER_R7_CHART_TYPE=100percent|SLIDER_R7_LICENSE_EXPIRY_PHASE=verify": {
+    "SLIDER_R7_CHART_TYPE": "100percent",
+    "SLIDER_R7_LICENSE_EXPIRY_PHASE": "verify"
+   }
+  }
+ }
+}

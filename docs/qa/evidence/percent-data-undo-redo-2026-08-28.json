@@ -1,0 +1,41 @@
+{
+  "ruleId": "BAR-A122",
+  "chartType": "100percent",
+  "status": "PASS",
+  "passedCriteria": [
+    "decision",
+    "runtime",
+    "persistence"
+  ],
+  "testBasis": {
+    "contextSearch": "NOT_APPLICABLE: в charts-autotests не настроены context artifacts",
+    "sourceSearch": "SocratiCode linked search по BAR-A122, истории Luckysheet и компактному листу",
+    "symbols": [
+      "SliderDiagramDriver.applySpreadsheetHistory",
+      "HundredPercentChartSpreadsheetAdapter",
+      "ChartJSChartDataBase.useTotalDataRow"
+    ],
+    "flow": "ввод в пользовательскую ячейку -> история компактного листа -> модель диаграммы -> сохранение OLE -> повторное открытие",
+    "impact": "SocratiCode: 59 файлов; отдельный параметризованный сценарий не меняет общий драйвер"
+  },
+  "methodology": [
+    "K-KULIKOV-STATE-SEQUENCE",
+    "K-KANER-ORACLE-INDEPENDENT",
+    "K-KHORIKOV-OBSERVABLE-BEHAVIOR",
+    "K-TANG-STATE-INTEGRATION",
+    "K-MOHAN-DATA-END-TO-END"
+  ],
+  "independentOracle": {
+    "compactSheet": "после отмены видны данные состояния B, после повтора — исходные данные",
+    "visibleChart": "изображение меняется для A, B и исходного состояния; отмена и повтор возвращают соответствующее изображение",
+    "percentInvariant": "служебная строка 100%= сохраняется; изменяется пользовательская серия",
+    "persistence": "после сохранения и повторного открытия компактный лист содержит исходные данные, а PPTX — один OLE типа 100percent"
+  },
+  "runtimeEvidence": {
+    "manifest": "artifacts/percent-data-undo-redo-1787896503597.json",
+    "manifestSha256": "3387D4C3FC611CC5EEE6E5A992B68152DBC07618C420E192D354B86E3318196D",
+    "presentation": "artifacts/percent-data-undo-redo-1787896503597.pptx",
+    "presentationSha256": "16FB9CB039DD6031B26E109C9220BB583BBF4FA185B88938AA34C8D483C476B7"
+  },
+  "processCleanup": "PASS"
+}

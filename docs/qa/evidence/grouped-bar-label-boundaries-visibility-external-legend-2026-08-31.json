@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "rules": {
+    "BAR-A064": {
+      "result": "PASS",
+      "inputClasses": ["плотные длинные числа", "нули", "отрицательные числа", "пустые ячейки"],
+      "userOracle": "Каждая видимая подпись находится внутри диаграммы; прямоугольники подписей не пересекаются, а все ненулевые исходные точки остаются наблюдаемыми после нового запуска."
+    },
+    "BAR-A065": {
+      "result": "EXPECTED_FAILURE",
+      "bug": "BUG-R7-BAR-029",
+      "userOracle": "Скрытие и повторное включение группы должно менять число видимых подписей 4 → 0 → 4 без изменения данных.",
+      "actualResult": "После команды остаются видимыми четыре подписи; изображение не меняется."
+    },
+    "BAR-A082": {
+      "result": "PASS",
+      "userOracle": "Внешняя легенда создаётся как связанный объект, внутренняя легенда скрывается, идентификатор связи и оба объекта сохраняются после нового запуска Р-7."
+    }
+  },
+  "artifacts": {
+    "collisionManifest": "artifacts/groupedBar-label-collision-1788167841388.json",
+    "collisionPresentation": "artifacts/groupedBar-label-collision-1788167841388.pptx",
+    "collisionPresentationSha256": "51CF12C7A980AE835AD4BE0C2ACB5FAF74E6EF8CC48A4EC5E7AA43BD20A546D9",
+    "visibilityManifest": "artifacts/groupedBar-label-group-visibility-1788167987969.json",
+    "visibilityPresentation": "artifacts/groupedBar-label-group-visibility-1788167987969.pptx",
+    "visibilityPresentationSha256": "EFC1C2FD6B364988DCA445BD37EC7249AC5EAA77FC28149B44B78FF64F78CB65",
+    "externalLegendManifest": "artifacts/groupedBar-external-legend-1788168065993.json",
+    "externalLegendPresentation": "artifacts/groupedBar-external-legend-1788168065993.pptx",
+    "externalLegendPresentationSha256": "6E93F0623288D0BF3DCB8AFCED75984857807BF3633307891C85147B0EBE808B"
+  },
+  "processCleanup": "PASS"
+}

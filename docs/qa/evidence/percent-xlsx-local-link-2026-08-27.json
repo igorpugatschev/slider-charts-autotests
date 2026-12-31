@@ -1,0 +1,24 @@
+{
+  "ruleId": "BAR-A100",
+  "chartType": "100% гистограмма с накоплением",
+  "chartTypeId": "100percent",
+  "criteria": ["decision", "runtime", "persistence"],
+  "status": "PASS",
+  "test": "tests/r7-desktop/percent-xlsx-local-link.spec.ts",
+  "command": "npm run test:r7:percent:xlsx-local-link",
+  "runtimeEvidence": "artifacts/100percent-xlsx-local-link-1787824946720.json",
+  "presentation": "artifacts/100percent-xlsx-local-link-1787824946720.pptx",
+  "fixture": "tests/fixtures/xlsx/bar-xlsx-link-lifecycle.xlsx",
+  "sha256": {
+    "runtimeEvidence": "2FFB1A36BE037F77CF6D9E46B1724803B88717AF9E38A16C347A99BB7765B10C",
+    "presentation": "7657BF2A4CB6440E2F9FC4C25C305CABECC809E2194226E0703BB09EB5F05606"
+  },
+  "sourceEvidence": [
+    "slider-charts-core/src/controllers/dataLinks/XLSXController.ts:XLSXController",
+    "slider-charts-core/src/controllers/spreadsheet/chartSpreadsheetController.ts:addNewRanges",
+    "slider-charts-core/src/controllers/spreadsheet/chartSpreadsheetController.ts:applyChanges",
+    "slider-charts-core/src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts:HundredPercentChartSpreadsheetAdapter"
+  ],
+  "oracle": "Выбранный путь, лист и диапазон образуют одну обновляемую связь; значимые ячейки сохраняют относительные позиции, значения, отображение и числовые форматы до и после полного перезапуска Р-7.",
+  "fallbackReason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

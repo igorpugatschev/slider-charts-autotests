@@ -1,0 +1,33 @@
+{
+  "дата": "2026-08-27",
+  "диаграмма": "100% гистограмма с накоплением",
+  "правило": "BAR-A072",
+  "результат": "PASS",
+  "проверено": [
+    "короткие и длинные названия категорий",
+    "поворот 0 и 45 градусов",
+    "ручной шаг подписей 1 и 2",
+    "перенос строк по доступной ширине",
+    "нахождение подписей внутри области диаграммы",
+    "отсутствие пересечений",
+    "сохранение после полного перезапуска Р-7"
+  ],
+  "runtime_manifest": {
+    "path": "artifacts/100percent-axis-label-layout-1787816348530.json",
+    "sha256": "CDD8C1A01C66E2416E5A4E0ADD50A10D5DCA5F7C9E6E9F2B6A3F5956A9D5B48C"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-axis-label-layout-1787816348530.pptx",
+    "sha256": "F897C452BEEAD6C0EED2B764E957C76A1F81C540893716B291202F1A37553DDC"
+  },
+  "oracle": "Пользователь видит ожидаемое подмножество исходных названий категорий с заданным поворотом; подписи читаемы, не пересекаются и не выходят за границы диаграммы.",
+  "source_research": {
+    "socraticode": "TOOL_UNAVAILABLE",
+    "fallback_reason": "MCP transport текущего сеанса закрыт после остановки зависшей индексации",
+    "evidence": [
+      "slider-charts-core/src/chartjs/scales/customCategoryScale.ts:CustomCategoryScale",
+      "slider-charts-core/src/controllers/chart/base/chartJSChartControllerBase.ts:index % this.options.ticks.skip"
+    ]
+  },
+  "дефекты": []
+}

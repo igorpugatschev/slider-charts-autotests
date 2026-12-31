@@ -1,0 +1,82 @@
+{
+  "chartType": "100percent",
+  "chartName": "100% гистограмма с накоплением",
+  "role": "ROLE_INDEPENDENT",
+  "sourceRules": ["BAR-A039", "BAR-A040", "BAR-A041"],
+  "results": {
+    "BAR-A039": {
+      "decision": "PASS",
+      "runtime": "PASS",
+      "visual": "PASS",
+      "persistence": "EXPECTED_FAILURE",
+      "bug": "BUG-R7-BAR-019"
+    },
+    "BAR-A040": {
+      "decision": "PASS",
+      "runtime": "PASS",
+      "persistence": "PASS"
+    },
+    "BAR-A041": {
+      "decision": "PASS",
+      "runtime": "PASS",
+      "persistence": "PASS"
+    }
+  },
+  "independentDataFactors": {
+    "input": {
+      "upperSegment": [4, 4, 24, 24],
+      "lowerSegment1": [10, 35, 10, 35],
+      "lowerSegment2": [10, 35, 10, 35],
+      "totals": [24, 74, 44, 94]
+    },
+    "runtimeColumnLimits": {
+      "0:": 39.367231638418076,
+      "1:": 96.0948459777832,
+      "2:": 94.2313559322034,
+      "3:": 96.0948459777832
+    },
+    "reopenedColumnLimits": {
+      "0:": 39.36714974726169,
+      "1:": 96.0948459777832,
+      "2:": 94.23115939342807,
+      "3:": 96.0948459777832
+    },
+    "oracle": [
+      "При одинаковых нижних частях увеличение верхнего внешнего сегмента увеличивает предел до насыщения шириной столбца.",
+      "При одинаковом верхнем сегменте увеличение нижнего внешнего сегмента меняет предел Stack; модель только по верхней части неверна.",
+      "Обе зависимости сохраняются после нового запуска Р-7."
+    ]
+  },
+  "individualPersistence": {
+    "beforeSave": {
+      "single": { "positiveRadiusColumns": 1 },
+      "subset": { "positiveRadiusColumns": 2 },
+      "distinctShapes": 3
+    },
+    "afterRestart": {
+      "single": { "positiveRadiusColumns": 4 },
+      "subset": { "positiveRadiusColumns": 4 }
+    },
+    "expected": "После повторного открытия ненулевой радиус остаётся только у выбранных столбцов.",
+    "actual": "После повторного открытия все четыре столбца получают одинаковый ненулевой радиус."
+  },
+  "runtimeArtifacts": [
+    {
+      "path": "artifacts/bar-rounded-geometry-dependency-1787805393485.json",
+      "sha256": "D3911F34E83BC09F09905D6C90E0229475E26A5B04FBF6772F308D4DC76A78E1"
+    },
+    {
+      "path": "artifacts/bar-rounded-geometry-dependency-1787805393485.pptx",
+      "sha256": "4CD8DE654F60253A9E5559F105AB0C744BB47D44C653AB505F5ADAECD5E715BF"
+    },
+    {
+      "path": "artifacts/100percent-rounded-selection-1787806096274.json",
+      "sha256": "F50C58533A1BC549A9B3902BCF908FB356B304E347C7D5F29178A23AE069146C"
+    },
+    {
+      "path": "artifacts/100percent-rounded-selection-1787806096274.pptx",
+      "sha256": "9A190EA11871B5E88C51D97ADE58838F25ED6D8D88B7D450DBAE9A834AE1D8D3"
+    }
+  ],
+  "processCleanup": "PASS"
+}

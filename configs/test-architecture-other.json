@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "file": "tests/config/paths.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Чистый getWorkspacePaths с явно переданными объектами env; проверяются настройки фреймворка, продуктовые процессы не запускаются.",
+      "physicalFile": "framework-tests/unit/shared/config/paths.spec.ts"
+    },
+    {
+      "file": "tests/contract/diagnostic-archive-save-recovery.spec.ts",
+      "suite": "product",
+      "layer": "static-contract",
+      "platforms": ["windows", "macos"],
+      "hosts": ["none"],
+      "component": "diagnostics",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Переносимая проверка журналов и ZIP прогона Linux: отказ записи и повтор в том же процессе. Платформа чтения не определяет платформу прогона."
+    },
+    {
+      "file": "tests/contract/diagnostic-archive-selection.spec.ts",
+      "suite": "product",
+      "layer": "static-contract",
+      "platforms": ["windows", "macos"],
+      "hosts": ["none"],
+      "component": "diagnostics",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверка состава готовых архивов и результата отмены без запуска хоста. Источник каждого архива задаёт отдельный прогон."
+    },
+    {
+      "file": "tests/webview/linked-text.spec.ts",
+      "physicalFile": "product-tests/component-integration/shared/webview/linked-text.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": ["windows", "macos"],
+      "hosts": ["editor"],
+      "component": "data-links",
+      "lifecycle": "accepted_regression",
+      "evidence": "editor-bundle",
+      "reason": "SD-19112-01: редактор MS Office сохраняет строки и проверяет привязку по XLSX в памяти. Без нативного выбора книги."
+    },
+    {
+      "file": "tests/webview/r7-link-check-indicator.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": ["windows", "macos"],
+      "hosts": ["editor"],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "source-execution",
+      "reason": "Браузер исполняет CSS из ревизии core около порога 300 мс. Установленный Р-7 не запускается."
+    },
+    {
+      "file": "tests/contract/browser-message.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Локальная Zod-схема фреймворка проверяет синтетическую JSON-fixture и отсутствие Type; настоящий bridge продукта не вызывается.",
+      "physicalFile": "framework-tests/unit/shared/contract/browser-message.spec.ts"
+    },
+    {
+      "file": "tests/contract/office-shape.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Локальные OfficeShapeSchema, officeToPx и pxToOffice реализованы в src/contracts этого фреймворка; коэффициент в названии проверки не означает выполнение продуктового алгоритма.",
+      "physicalFile": "framework-tests/unit/shared/contract/office-shape.spec.ts"
+    },
+    {
+      "file": "tests/contract/rpc.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка локальной RpcCommandSchema на fixture и неизвестной команде; RPC транспорта или установленного продукта нет.",
+      "physicalFile": "framework-tests/unit/shared/contract/rpc.spec.ts"
+    },
+    {
+      "file": "tests/inventory/communication-contract.spec.ts",
+      "suite": "product",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "editor"
+      ],
+      "component": "editor-native-communication",
+      "lifecycle": "release_delta",
+      "evidence": "source-static",
+      "reason": "Читается реальный source core communication.ts/nativeBridge.ts и сравнивается наличие событий, типов запросов и RPC-имён. Подтверждается только текстовый контракт; выполнение bridge/host и доставка сообщений не проверяются.",
+      "physicalFile": "product-tests/static-contract/shared/inventory/communication-contract.spec.ts"
+    },
+    {
+      "file": "tests/inventory/product-repos-guard.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Проверяются чистые parseGitPorcelainStatus и buildGitStatusArgs с синтетическими строками и платформенным ожиданием; настоящий Git не запускается.",
+      "physicalFile": "framework-tests/unit/shared/inventory/product-repos-guard.spec.ts"
+    },
+    {
+      "file": "tests/inventory/source-files.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Проверяется объявленный список required source files фреймворка. Существование и содержимое продуктовых файлов этим тестом не читаются.",
+      "physicalFile": "framework-tests/unit/shared/inventory/source-files.spec.ts"
+    },
+    {
+      "file": "tests/webview/editor-bootstrap.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "editor"
+      ],
+      "component": "editor-bootstrap",
+      "lifecycle": "release_delta",
+      "evidence": "editor-bundle",
+      "reason": "Открывается реальный URL редактора и проверяются document-ready и console errors, но общая webview-fixture внедряет mock chrome.webview. Это ограниченный bootstrap smoke; identity bundle не фиксируется, функционал редактора и native host не квалифицированы; недоступный target даёт SKIP.",
+      "physicalFile": "product-tests/component-integration/shared/webview/editor-bootstrap.spec.ts"
+    },
+    {
+      "file": "tests/webview/error-forwarding.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Настоящий browser выполняет синтетическую data URL страницу с mock postMessage. Проверяется harness mock, а не реальное console forwarding продукта.",
+      "physicalFile": "framework-tests/component-integration/shared/webview/error-forwarding.spec.ts"
+    },
+    {
+      "file": "tests/webview/webview-bridge-mock.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Browser/data URL и установленный initScript mock проверяют сбор сообщений harness; реальный editor и WebView2 не используются.",
+      "physicalFile": "framework-tests/component-integration/shared/webview/webview-bridge-mock.spec.ts"
+    },
+    {
+      "file": "tests/smoke/runner.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка Node/TypeScript runner по process.version; продукт, файлы и native hosts не используются.",
+      "physicalFile": "framework-tests/unit/shared/smoke/runner.spec.ts"
+    },
+    {
+      "file": "tests/source-core/addin-log-product.spec.ts",
+      "physicalFile": "product-tests/unit/shared/source-core/addin-log-product.spec.ts",
+      "suite": "product",
+      "layer": "unit",
+      "platforms": ["windows", "macos"],
+      "hosts": ["editor"],
+      "component": "diagnostics",
+      "lifecycle": "release_delta",
+      "evidence": "source-execution",
+      "reason": "Исполнение кода журналирования из фиксированной ревизии core без запуска хоста. Запись в установленном продукте проверяется отдельно."
+    },
+    {
+      "file": "tests/source-core/release-delta.spec.ts",
+      "physicalFile": "product-tests/unit/shared/source-core/release-delta.spec.ts",
+      "suite": "product",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "editor"
+      ],
+      "component": "core-release-delta",
+      "lifecycle": "release_delta",
+      "evidence": "source-execution",
+      "reason": "Реальные source-функции меню/стиля и RPCClient/RPCServer в Node без GUI; native ChartsUpdateService заменён fixture-сервисом, renderer/save/Office не проверяются.",
+      "overrides": [
+        {
+          "title": "поздний реальный Worker возвращает данные через source RPCServer",
+          "layer": "component-integration",
+          "reason": "Реальная межпоточная доставка BroadcastChannel, поздний Node Worker и source RPCServer; сервис данных fixture, Office native не запускается."
+        }
+      ]
+    }
+  ]
+}

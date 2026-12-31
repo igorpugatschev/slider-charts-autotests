@@ -1,0 +1,36 @@
+{
+  "дата": "2026-08-27",
+  "диаграмма": "100% гистограмма с накоплением",
+  "правило": "BAR-A081",
+  "результат": "PASS",
+  "проверено": [
+    "скрытая серия отсутствует среди видимых подписей легенды",
+    "восстановленная серия снова видна в легенде",
+    "скрытие сохраняет состояние hide",
+    "восстановление сохраняет состояние legend",
+    "таблица данных не меняется",
+    "оба состояния восстановлены после полного перезапуска Р-7"
+  ],
+  "runtime_manifest": {
+    "path": "artifacts/100percent-legend-item-1787819141739.json",
+    "sha256": "269A1B01724B4E9492F4F5499F8C5E84DC49EE15F48C6869FADCB15C67004802"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-legend-item-1787819141739.pptx",
+    "sha256": "421B2D3E4E90241305EB4BCDB4D14B4918179824DAD7585FB03ED40726696617"
+  },
+  "oracle": "Действие над элементом легенды меняет только его видимость, но не исходные значения процентной диаграммы; выбранное состояние сохраняется после нового запуска Р-7.",
+  "source_research": {
+    "socraticode": "PASS через штатный одноразовый клиент",
+    "evidence": [
+      "slider-charts-core/src/menus/legend/legendItemMenu.ts:LegendItemMenu",
+      "slider-charts-core/src/controllers/chart/base/chartJSChartControllerBase.ts:toggleItemLegendVisibility",
+      "slider-charts-core/src/controllers/annotations/segmentLegendController.ts:resolveConditional"
+    ]
+  },
+  "заметки": [
+    "Первоначальное ожидание пустого состояния после восстановления исправлено: продукт закономерно нормализует его в legend.",
+    "Первый restart-прогон выявил только отсутствие ожидания записи OLE; добавлено ограниченное ожидание двух объектов."
+  ],
+  "дефекты": []
+}

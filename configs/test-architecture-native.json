@@ -1,0 +1,2845 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "file": "tests/r7-desktop/arrows-family-regression-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/arrows-family-regression-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-annotations-smoke.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-annotations-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-arrows-native-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-arrows-native-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-axes-smoke.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "axes-and-scales",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-axes-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-axis-label-layout.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-axis-label-layout.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-close-without-save-diagnostic.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "document-lifecycle",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-close-without-save-diagnostic.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-column-style-reuse-regression.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-styles",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-column-style-reuse-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-crash-recovery.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "document-lifecycle",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-crash-recovery.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-creation-smoke.spec.ts",
+      "suite": "product",
+      "layer": "ui",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-creation",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основная проверка пользовательского действия/состояния установленного редактора через UI driver или CDP Input; полный durable host round-trip не является обязательным oracle данного сценария.",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-creation-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-data-links-smoke.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-data-links-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-data-persistence-transitions.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-data-persistence-transitions.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-enterprise.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-enterprise.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-fill-persistence-regression.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-styles",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-fill-persistence-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-fill-pixel-oracle.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-styles",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-fill-pixel-oracle.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-formula-language-matrix.spec.ts",
+      "suite": "product",
+      "layer": "ui",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основная проверка пользовательского действия/состояния установленного редактора через UI driver или CDP Input; полный durable host round-trip не является обязательным oracle данного сценария.",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-formula-language-matrix.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-formulas-regression.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-formulas-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-label-collision.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-label-collision.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-legend-smoke.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-legend-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-license-deactivation.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-deactivation.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-license-expiry.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "overrides": [
+        {
+          "title": "Гистограмма с накоплением: подготовить естественное истечение ENTERPRISE",
+          "layer": "ui",
+          "reason": "Подготовительный этап сохраняет живую ENTERPRISE с естественным сроком, фактический переход после expiry проверяет отдельный сценарий."
+        },
+        {
+          "title": "Гистограмма с накоплением: истёкшая лицензия остаётся FREE после нового процесса",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-expiry.spec.ts"
+        }
+      ],
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-license-expiry.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-license-invalid-key.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-invalid-key.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-license-role-probe.spec.ts",
+      "suite": "product",
+      "layer": "ui",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основная проверка пользовательского действия/состояния установленного редактора через UI driver или CDP Input; полный durable host round-trip не является обязательным oracle данного сценария.",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-license-role-probe.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-license-session-activation.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-session-activation.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-license-session-cleanup.spec.ts",
+      "suite": "product",
+      "layer": "ui",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основная проверка пользовательского действия/состояния установленного редактора через UI driver или CDP Input; полный durable host round-trip не является обязательным oracle данного сценария.",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-license-session-cleanup.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-license-transitions.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-license-transitions.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-lifecycle.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "document-lifecycle",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-lifecycle.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-microsoft-excel-copy-paste.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations",
+        "excel"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-microsoft-excel-copy-paste.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-opened-excel-workbook-link.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations",
+        "r7-spreadsheets"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "overrides": [
+        {
+          "title": "Гистограмма с накоплением: отклоняет привязку без открытой таблицы Р-7",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "layer": "ui",
+          "reason": "Негативная ветка явно проверяет отсутствие открытой таблицы Р7; реальный source workbook здесь не требуется."
+        },
+        {
+          "title": "Гистограмма с накоплением: создаёт привязку из уже открытой таблицы Р-7 (General)",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts"
+        },
+        {
+          "title": "Гистограмма с накоплением: создаёт привязку из уже открытой таблицы Р-7 (Decimal2)",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts"
+        },
+        {
+          "title": "Гистограмма с накоплением: создаёт привязку из уже открытой таблицы Р-7 (Percent2)",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts"
+        },
+        {
+          "title": "Гистограмма с накоплением: создаёт привязку из уже открытой таблицы Р-7 (Currency)",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts"
+        },
+        {
+          "title": "Гистограмма с накоплением: создаёт привязку из уже открытой таблицы Р-7 (Date)",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts"
+        },
+        {
+          "title": "Гистограмма с накоплением: создаёт привязку из уже открытой таблицы Р-7 (Time)",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts"
+        }
+      ],
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-opened-excel-workbook-link.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-opened-microsoft-excel-workbook-link.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations",
+        "excel"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-opened-microsoft-excel-workbook-link.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-regression-smoke.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-regression-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-rounded-percent-regression.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "rounding",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "overrides": [
+        {
+          "title": "скругление: создать визуальный baseline старой версии",
+          "layer": "ui",
+          "evidence": "installed-payload",
+          "reason": "Legacy preparation создаёт и сохраняет visual baseline старой версии; конвертацию и обратную совместимость проверяет отдельный test."
+        },
+        {
+          "title": "скругление: старая диаграмма визуально не меняется после миграции",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-rounded-percent-regression.spec.ts"
+        },
+        {
+          "title": "скругление: 0–100 преобразуются с учётом геометрии диаграммы",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-rounded-percent-regression.spec.ts"
+        },
+        {
+          "title": "скругление: изменение данных изменяет геометрический предел",
+          "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+          "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-rounded-percent-regression.spec.ts"
+        }
+      ],
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-rounded-percent-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-rounded-selection-regression.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "rounding",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-rounded-selection-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-scale-break-decision.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "axes-and-scales",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Программные fixture/settings и чтение фактического stack/scale runtime в установленном Р7; проверяется алгоритм, название source-derived не означает static source test.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-scale-break-decision.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-spreadsheet-number-menu.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/bar-spreadsheet-number-menu.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-stack-algorithm-rules.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Программные fixture/settings и чтение фактического stack/scale runtime в установленном Р7; проверяется алгоритм, название source-derived не означает static source test.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-stack-algorithm-rules.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-style-menu-smoke.spec.ts",
+      "suite": "product",
+      "layer": "ui",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-styles",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основная проверка пользовательского действия/состояния установленного редактора через UI driver или CDP Input; полный durable host round-trip не является обязательным oracle данного сценария.",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/bar-style-menu-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-visual-baseline.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-visual-baseline.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-cell-edit.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-cell-edit.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-color-hash.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-color-hash.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-conditional-formatting.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "conditional-formatting",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-conditional-formatting.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-custom-date-format.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "date-time",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-custom-date-format.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-date-axis.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "date-time",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-date-axis.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-datetime.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "date-time",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-datetime.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-empty-rows-columns.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-empty-rows-columns.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-formulas.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-formulas.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-leading-empty.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-leading-empty.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-negative-color.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-negative-color.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-boundaries.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-number-format-matrix.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-format-matrix.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-number-formats.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-number-formats.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/bar-xlsx-time-calculation.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "date-time",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/bar-xlsx-time-calculation.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/categories-data-links-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Fixture подготавливается программно, но целевой переход выполняется CDP Input с проверкой модели/SDK, native Save, disk и повторного открытия собственного документа; это не pure renderer test.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/categories-data-links-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/cf-four-host-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations",
+        "r7-spreadsheets"
+      ],
+      "component": "conditional-formatting",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Импорт выполняется XlsxPreviewDriver API, затем read-only model/raster и host persistence; не native file-picker E2E. Менеджер имеет отдельное ограничение публичного UI маршрута.",
+      "overrides": [
+        {
+          "title": "CF-AVERAGE-INCLUSIVE-001: Р-7 cell, независимый import/GUI/save/full restart",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "CF-TOP-PERCENT-001: Р-7 cell, независимый import/GUI/save/full restart",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "CF-MANAGER-PERSIST-001: Р-7 cell, независимый import/GUI/save/full restart",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "layer": "ui",
+          "evidence": "native",
+          "reason": "TESTABILITY_GAP/NO_PUBLIC_ROUTE: менеджер ищет отсутствующий toolbar showtoolbar:false; это неподтверждённый UI путь, не воспроизводимый продуктовый FAIL.",
+          "physicalFile": "product-tests/ui/windows/r7-desktop/cf-four-host-release.spec.ts"
+        },
+        {
+          "title": "CF-AVERAGE-INCLUSIVE-001: Р-7 slide, независимый import/GUI/save/full restart",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "CF-TOP-PERCENT-001: Р-7 slide, независимый import/GUI/save/full restart",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "CF-MANAGER-PERSIST-001: Р-7 slide, независимый import/GUI/save/full restart",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "layer": "ui",
+          "evidence": "native",
+          "reason": "TESTABILITY_GAP/NO_PUBLIC_ROUTE: менеджер ищет отсутствующий toolbar showtoolbar:false; это неподтверждённый UI путь, не воспроизводимый продуктовый FAIL.",
+          "physicalFile": "product-tests/ui/windows/r7-desktop/cf-four-host-release.spec.ts"
+        }
+      ],
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/cf-four-host-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/cf-profile-recovery.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "native",
+      "reason": "Read-only восстановительная квалификация cleanup профиля: собственный blank, palette, storedFileFill и закрытие без Save; не продуктовый CF regression.",
+      "physicalFile": "framework-tests/component-integration/windows/r7-desktop/cf-profile-recovery.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/chart-family-runtime-smoke.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/chart-family-runtime-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/conditional-chart-colors-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "conditional-formatting",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/conditional-chart-colors-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/conditional-priority-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "conditional-formatting",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/conditional-priority-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/conditional-rule-transitions-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "conditional-formatting",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/conditional-rule-transitions-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/copy-style-data-invariants.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "copy-style",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/copy-style-data-invariants.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/copy-style-full-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "copy-style",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/copy-style-full-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/copy-style-incompatible-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "copy-style",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/copy-style-incompatible-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/copy-style-multiple-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "copy-style",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/copy-style-multiple-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/date-time-import-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "date-time",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/date-time-import-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/developer-cf-comments-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "conditional-formatting",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/developer-cf-comments-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/developer-focus-formula-comments-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/developer-focus-formula-comments-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/developer-refresh-comments-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations",
+        "r7-spreadsheets"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "overrides": [
+        {
+          "title": "DEV02: cell, внешний XLSX, native ribbon, no-change/restart",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "DEV02: cell, внешний XLSX, native manager, no-change/restart",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "DEV02: cell, внешний XLSX, native editor, no-change/restart",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "DEV02: slide, внешний XLSX, native ribbon, no-change/restart",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "DEV03: slide, populated→empty→restored, native ribbon, толщина и editor-control",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "DEV03 exact1041784: удалить встроенные A1:D2, неизменный XLSX, ribbon→editor-control",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        }
+      ],
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/developer-refresh-comments-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/embedded-font-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "embedded-fonts",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/embedded-font-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/excel-1900-compatibility-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "date-time",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/excel-1900-compatibility-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/eyedropper-dom-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-styles",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/eyedropper-dom-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/eyedropper-domains-release.spec.ts",
+      "suite": "product",
+      "layer": "ui",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-styles",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основная проверка пользовательского действия/состояния установленного редактора через UI driver или CDP Input; полный durable host round-trip не является обязательным oracle данного сценария.",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/eyedropper-domains-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/eyedropper-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-styles",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Native sampling/cancel/apply и сохранение/повторное открытие; отдельный edge case проверяет только sampling/ESC и переопределён как UI.",
+      "overrides": [
+        {
+          "title": "28234: пипетка #12abef, 2px от края, только sampling/ESC",
+          "layer": "ui",
+          "reason": "Граница2px проверяет sampling/ESC без apply/save/restart; полная persistence этой веткой не доказывается.",
+          "physicalFile": "product-tests/ui/windows/r7-desktop/eyedropper-release.spec.ts"
+        }
+      ],
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/eyedropper-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/formula-entry-native-revalidation.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Fixture подготавливается программно, но целевой переход выполняется CDP Input с проверкой модели/SDK, native Save, disk и повторного открытия собственного документа; это не pure renderer test.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/formula-entry-native-revalidation.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/formulas-preview-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/formulas-preview-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/free-label-position-regression.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/free-label-position-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/gantt-milestone-date-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "gantt",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/gantt-milestone-date-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/gantt-task-date-selection-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "gantt",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/gantt-task-date-selection-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/grouped-bar-core-runtime.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-core-runtime.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/grouped-bar-creation-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-creation",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-creation-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/grouped-bar-data-structure.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-data-structure.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/grouped-bar-data-transitions.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-data-transitions.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/grouped-bar-label-composition.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-label-composition.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/grouped-bar-label-group-visibility.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-label-group-visibility.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/grouped-bar-labels-legend-table.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-labels-legend-table.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/grouped-bar-sorting-annotations.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/grouped-bar-sorting-annotations.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/launch-smoke.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "native",
+      "reason": "Квалификация R7Application/CDP: открывается собственная пустая презентация и проверяется document.readyState; функционал диаграммы не тестируется.",
+      "physicalFile": "framework-tests/component-integration/windows/r7-desktop/launch-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/line-arrows-hide-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-arrows-hide-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/line-arrows-lifecycle-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-arrows-lifecycle-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/line-arrows-native-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-arrows-native-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/line-arrows-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "controller.addAnnotation и update выполняются программно; проверяются runtime arrow geometry/caption и сохранение установленного renderer, не native создание стрелки.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/line-arrows-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/line-arrows-source-contract-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-arrows-source-contract-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/line-cell-fill-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-styles",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/line-cell-fill-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/line-legend-color-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-legend-color-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/line-segment-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/line-segment-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/empty-datasets-table-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/empty-datasets-table-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": ["windows"],
+      "hosts": ["r7-presentations"],
+      "component": "data-table",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Р-7 открывает установленный редактор; проверка таблицы обращается к модели через CDP, без сохранения документа."
+    },
+    {
+      "file": "tests/r7-desktop/pivot-range-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/pivot-range-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": ["windows"],
+      "hosts": ["r7-presentations"],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Проверка значений диапазона сводной Excel после обновления, записи в PPTX и перезапуска Р-7."
+    },
+    {
+      "file": "tests/r7-desktop/multi-presentation-update-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/multi-presentation-update-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": ["windows"],
+      "hosts": ["r7-presentations"],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Две презентации в одном процессе Р-7: обновление привязки в первой и контроль отсутствия новых объектов во второй."
+    },
+    {
+      "file": "tests/r7-desktop/linked-formula-clear-release.spec.ts",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/linked-formula-clear-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": ["windows"],
+      "hosts": ["r7-presentations"],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Перенос диапазона и очистка непривязанных данных в установленном редакторе с проверкой адресов и формул."
+    },
+    {
+      "file": "tests/r7-desktop/linked-formula-move-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/linked-formula-move-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/linked-formula-move-state-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/linked-formula-move-state-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/linked-formula-original-example-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/linked-formula-original-example-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/local-sheet-unavailable-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-spreadsheets"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Локальная связь создаётся программной fixture; целевые Cancel/remove выполняются в установленной Р7 Таблице, native Save и повторное открытие/проверка local host/OLE.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/local-sheet-unavailable-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/mac-original-migration-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "conversion",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/mac-original-migration-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/migration-size-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations",
+        "r7-spreadsheets"
+      ],
+      "component": "conversion",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "overrides": [
+        {
+          "title": "28684/28686: synthetic cell/line ×1, native convert/geometry/restart",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "28684/28686: synthetic slide/table ×1, native convert/geometry/restart",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "28684/28686: synthetic slide/table ×2, native convert/geometry/restart",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается."
+        },
+        {
+          "title": "28684/28686: negative slide/empty, native converter не меняет документ",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "layer": "ui",
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается.",
+          "physicalFile": "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts"
+        },
+        {
+          "title": "28684/28686: negative slide/already-r7, native converter не меняет документ",
+          "hosts": [
+            "r7-presentations"
+          ],
+          "layer": "ui",
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается.",
+          "physicalFile": "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts"
+        },
+        {
+          "title": "28684/28686: negative cell/empty, native converter не меняет документ",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "layer": "ui",
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается.",
+          "physicalFile": "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts"
+        },
+        {
+          "title": "28684/28686: negative cell/already-r7, native converter не меняет документ",
+          "hosts": [
+            "r7-spreadsheets"
+          ],
+          "layer": "ui",
+          "reason": "Host задан точным параметром собранного сценария; другим host результат не приписывается.",
+          "physicalFile": "product-tests/ui/windows/r7-desktop/migration-size-release.spec.ts"
+        }
+      ],
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/migration-size-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/milestone-creation-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "gantt",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/milestone-creation-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/multiline-label-editor-height-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/multiline-label-editor-height-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/multiline-label-layout-integration-release.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Установленный R7 renderer: rich-label controller mutation, DOM editor и raster geometry через программный seam; отдельный native редактор высоты проверяется другим spec.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/multiline-label-layout-integration-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/multiple-charts-native-identity-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/multiple-charts-native-identity-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/partial-label-text-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/partial-label-text-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-annotation-delete-history.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-annotation-delete-history.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-annotation-edit-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-annotation-edit-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-annotation-lines-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-annotation-lines-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-axis-visibility-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "axes-and-scales",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-axis-visibility-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-core-runtime.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-core-runtime.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-crash-recovery.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "document-lifecycle",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/percent-crash-recovery.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-data-table-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-data-table-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-data-undo-redo.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/percent-data-undo-redo.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-external-legend-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-external-legend-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-free-watermark.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-free-watermark.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-gap-connector-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "annotations",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-gap-connector-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-grid-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "axes-and-scales",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-grid-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-label-format-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-label-format-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-label-layout-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-label-layout-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-legend-item-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-legend-item-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-legend-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-legend-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-license-deactivation.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/percent-license-deactivation.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-scale-range-regression.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "axes-and-scales",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-scale-range-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-visual-baseline.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-visual-baseline.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-xlsx-break-restore.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-xlsx-break-restore.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-xlsx-local-link.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-xlsx-local-link.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/percent-xlsx-path-change.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Проверяется установленный редактор Р-7: сценарий использует программные методы driver/controller, runtime-модель и геометрию; сохранение не квалифицирует эти алгоритмы как native E2E.",
+      "physicalFile": "product-tests/component-integration/windows/r7-desktop/percent-xlsx-path-change.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/r7-spreadsheet-local-probe.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-spreadsheets"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "installed-payload",
+      "reason": "Probe квалифицирует SpreadsheetDiscovery/local ExcelAdapter и создание диагностической local-link fixture через API; это testability harness, не полный native бизнес-сценарий.",
+      "physicalFile": "framework-tests/component-integration/windows/r7-desktop/r7-spreadsheet-local-probe.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/refresh-imported-link-durability-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/refresh-imported-link-durability-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/slider-ui-smoke.spec.ts",
+      "suite": "product",
+      "layer": "ui",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-creation",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основная проверка пользовательского действия/состояния установленного редактора через UI driver или CDP Input; полный durable host round-trip не является обязательным oracle данного сценария.",
+      "physicalFile": "product-tests/ui/windows/r7-desktop/slider-ui-smoke.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/source-rebind-width-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/source-rebind-width-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/table-alignment-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "tables",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/table-alignment-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/table-resize-regression.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "tables",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/table-resize-regression.spec.ts"
+    },
+    {
+      "file": "tests/r7-desktop/unavailable-link-release.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Основной сценарий проходит действия редактора/хоста, Save и проверку OLE/повторного открытия собственного документа. Программная подготовка данных остаётся fixture seam; native PASS зависит от отдельного запуска и предусловий.",
+      "physicalFile": "product-tests/e2e/windows/r7-desktop/unavailable-link-release.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/bar-persistence.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; действия редактора и сохранение/повторное открытие через MacCase либо MacR7Application. Windows PASS не переносится.",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/bar-persistence.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/chart-types.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-creation",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; действия редактора и сохранение/повторное открытие через MacCase либо MacR7Application. Windows PASS не переносится.",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/chart-types.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/data-format-import.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; действия редактора и сохранение/повторное открытие через MacCase либо MacR7Application. Windows PASS не переносится.",
+      "overrides": [
+        {
+          "title": "Mac-XLSX-literal-data-format-save-reopen",
+          "layer": "component-integration",
+          "evidence": "installed-payload",
+          "component": "data-links",
+          "reason": "Импорт XlsxPreviewDriver.importFile через API; Mac save/restart проверяется, но native file picker не квалифицируется.",
+          "physicalFile": "product-tests/component-integration/macos/r7-macos/data-format-import.spec.ts"
+        },
+        {
+          "title": "Mac-format-custom-fill-save-reopen",
+          "component": "chart-styles",
+          "reason": "Проверяются UI выбора заливки/прозрачности и persistence модели, не pixel oracle."
+        }
+      ],
+      "physicalFile": "product-tests/e2e/macos/r7-macos/data-format-import.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/formula-display.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; действия редактора и сохранение/повторное открытие через MacCase либо MacR7Application. Windows PASS не переносится.",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/formula-display.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/legacy-corpus-conversion.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "conversion",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; действия редактора и сохранение/повторное открытие через MacCase либо MacR7Application. Windows PASS не переносится.",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/legacy-corpus-conversion.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/legacy-corpus-subset-conversion.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "conversion",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; конвертация legacy-диаграмм, Save и повторное открытие на производном корпусе, когда канонические 53 диаграммы недоступны по памяти. Windows PASS не переносится.",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/legacy-corpus-subset-conversion.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/lifecycle-discard.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "document-lifecycle",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; действия редактора и сохранение/повторное открытие через MacCase либо MacR7Application. Windows PASS не переносится.",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/lifecycle-discard.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/linked-formula-move.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "data-links",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; native перенос привязки в окне links.edit, «Удалить данные без привязок», адаптация формул и Save/повторное открытие через MacCase. Windows PASS не переносится.",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/linked-formula-move.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/native-cell-replacement.spec.ts",
+      "suite": "product",
+      "layer": "e2e",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac R-7 adapter, собственный документ и payload identity; действия редактора и сохранение/повторное открытие через MacCase либо MacR7Application. Windows PASS не переносится.",
+      "physicalFile": "product-tests/e2e/macos/r7-macos/native-cell-replacement.spec.ts"
+    },
+    {
+      "file": "tests/r7-macos/selection-modifiers.spec.ts",
+      "suite": "product",
+      "layer": "ui",
+      "platforms": [
+        "macos"
+      ],
+      "hosts": [
+        "r7-presentations"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "Mac UI qualification: trusted Meta-click single/subset/all и неизменность модели; сохранение не проверяется.",
+      "physicalFile": "product-tests/ui/macos/r7-macos/selection-modifiers.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/ms-cf-batch-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint",
+        "excel"
+      ],
+      "component": "conditional-formatting",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "CDP подключается к отдельно открытому собственному установленному MS editor; controller/facade/DOM/raster seam проверяется внутри renderer. Native запуск, полный Save/restart и пользовательский picker этим spec не выполняются.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-cf-batch-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/ms-chart-algorithms-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint",
+        "excel"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "CDP подключается к отдельно открытому собственному установленному MS editor; controller/facade/DOM/raster seam проверяется внутри renderer. Native запуск, полный Save/restart и пользовательский picker этим spec не выполняются.",
+      "overrides": [
+        {
+          "title": "28428: all minimum, subset maximum, 0/50/100 и upper-segment clamp",
+          "component": "rounding",
+          "reason": "Прямой controller seam установленного MS renderer; отдельный алгоритм определяется точным title."
+        },
+        {
+          "title": "28306: TOTAL positive, raw K1→K3",
+          "component": "annotations",
+          "reason": "Прямой controller seam установленного MS renderer; отдельный алгоритм определяется точным title."
+        },
+        {
+          "title": "28306: TOTAL negative, raw K1→K3",
+          "component": "annotations",
+          "reason": "Прямой controller seam установленного MS renderer; отдельный алгоритм определяется точным title."
+        },
+        {
+          "title": "28306: TOTAL zero, raw K1→K3",
+          "component": "annotations",
+          "reason": "Прямой controller seam установленного MS renderer; отдельный алгоритм определяется точным title."
+        },
+        {
+          "title": "27740: LEVEL, 0 начальных пустых рядов, hide/restore",
+          "component": "annotations",
+          "reason": "Прямой controller seam установленного MS renderer; отдельный алгоритм определяется точным title."
+        },
+        {
+          "title": "27740: LEVEL, 1 начальных пустых рядов, hide/restore",
+          "component": "annotations",
+          "reason": "Прямой controller seam установленного MS renderer; отдельный алгоритм определяется точным title."
+        },
+        {
+          "title": "27740: LEVEL, 2 начальных пустых рядов, hide/restore",
+          "component": "annotations",
+          "reason": "Прямой controller seam установленного MS renderer; отдельный алгоритм определяется точным title."
+        },
+        {
+          "title": "28074: actual segment menu, single/multiple scope и соседи",
+          "component": "line-segments",
+          "reason": "Прямой controller seam установленного MS renderer; отдельный алгоритм определяется точным title."
+        }
+      ],
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-chart-algorithms-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/ms-copy-style-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint",
+        "excel"
+      ],
+      "component": "copy-style",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "CDP подключается к отдельно открытому собственному установленному MS editor; controller/facade/DOM/raster seam проверяется внутри renderer. Native запуск, полный Save/restart и пользовательский picker этим spec не выполняются.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-copy-style-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/ms-embedded-fonts-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint"
+      ],
+      "component": "embedded-fonts",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Read-only font-face integration установленного MS renderer; manifest fixture идентифицируется по .pptx. Native открытие презентации подтверждается отдельно оператором.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-embedded-fonts-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/ms-file-import-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint",
+        "excel"
+      ],
+      "component": "chart-data-and-rendering",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "CDP подключается к отдельно открытому собственному установленному MS editor; controller/facade/DOM/raster seam проверяется внутри renderer. Native запуск, полный Save/restart и пользовательский picker этим spec не выполняются.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-file-import-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/ms-formula-warning-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "excel"
+      ],
+      "component": "formulas",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "Spec явно требует MS_OFFICE_HOST=excel; установленный preview вызывается программно, проверяются warning once/cancel и модель, не native импорт документа.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-formula-warning-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/ms-gantt-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint",
+        "excel"
+      ],
+      "component": "gantt",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "CDP подключается к отдельно открытому собственному установленному MS editor; controller/facade/DOM/raster seam проверяется внутри renderer. Native запуск, полный Save/restart и пользовательский picker этим spec не выполняются.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-gantt-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/ms-table-alignment-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint",
+        "excel"
+      ],
+      "component": "tables",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "CDP подключается к отдельно открытому собственному установленному MS editor; controller/facade/DOM/raster seam проверяется внутри renderer. Native запуск, полный Save/restart и пользовательский picker этим spec не выполняются.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/ms-table-alignment-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/multiline-label-layout-integration.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint",
+        "excel"
+      ],
+      "component": "labels-and-legends",
+      "lifecycle": "release_delta",
+      "evidence": "installed-payload",
+      "reason": "CDP подключается к отдельно открытому собственному установленному MS editor; controller/facade/DOM/raster seam проверяется внутри renderer. Native запуск, полный Save/restart и пользовательский picker этим spec не выполняются.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/multiline-label-layout-integration.spec.ts"
+    },
+    {
+      "file": "tests/desktop-office/power-point-launch.spec.ts",
+      "suite": "product",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "powerpoint"
+      ],
+      "component": "host-integration",
+      "lifecycle": "release_delta",
+      "evidence": "native",
+      "reason": "TESTABILITY_GAP: placeholder после opt-in всегда бросает driver-not-implemented; native launch не реализован и PASS не может подтверждать продукт.",
+      "physicalFile": "product-tests/component-integration/windows/desktop-office/power-point-launch.spec.ts"
+    },
+    {
+      "file": "tests/unit/developer-cf-two-slides.test.py",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "runner": "python",
+      "role": "test",
+      "reason": "Legacy Python unittest: собственные synthetic OPC ZIP fixtures и независимые SHA/relationships; не Playwright node и не native продуктовый сценарий."
+    }
+  ],
+  "helpers": [
+    {
+      "file": "tests/r7-desktop/developer-cf-two-slides.py",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "runner": "python",
+      "role": "helper",
+      "reason": "Legacy Python OPC producer: входные binary OLE копируются и remap relationships; inventory helper, не тест и не Playwright collected node. Покрывается отдельным Python unittest; native product PASS не даёт."
+    }
+  ]
+}

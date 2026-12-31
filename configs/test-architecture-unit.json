@@ -1,0 +1,2665 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "file": "tests/unit/async-safety.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "ESLint проверяет собственные правила на положительных и отрицательных фрагментах кода.",
+      "physicalFile": "framework-tests/unit/shared/unit/async-safety.spec.ts"
+    },
+    {
+      "file": "tests/unit/async-subprocess.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Реальные собственные Node child процессы проверяют timeout, abort и завершение.",
+      "overrides": [
+        {
+          "title": "timeout остаётся interrupted даже если SIGTERM handler возвращает0",
+          "platforms": [
+            "macos"
+          ],
+          "reason": "Реальный POSIX signal handler; Windows явно исключён в source.",
+          "physicalFile": "framework-tests/component-integration/macos/unit/async-subprocess.spec.ts"
+        },
+        {
+          "title": "SIGTERM-ignoring child завершается после grace без преждевременного resolve",
+          "platforms": [
+            "macos"
+          ],
+          "reason": "Реальный POSIX signal handler; Windows явно исключён в source.",
+          "physicalFile": "framework-tests/component-integration/macos/unit/async-subprocess.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/component-integration/shared/unit/async-subprocess.spec.ts"
+    },
+    {
+      "file": "tests/unit/async-windows-cli.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "CLI запускают изолированные Node stubs; Office и GUI не запускаются.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/async-windows-cli.spec.ts"
+    },
+    {
+      "file": "tests/unit/config/paths.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Разрешение путей workspace на заданных конфигурациях.",
+      "physicalFile": "framework-tests/unit/shared/unit/config/paths.spec.ts"
+    },
+    {
+      "file": "tests/unit/config/r7-options.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Разбор опций запуска на синтетических аргументах.",
+      "physicalFile": "framework-tests/unit/shared/unit/config/r7-options.spec.ts"
+    },
+    {
+      "file": "tests/unit/contracts/percent-precision-decision.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Валидатор решения о точности и полноты его evidence, без алгоритма продукта.",
+      "physicalFile": "framework-tests/unit/shared/unit/contracts/percent-precision-decision.spec.ts"
+    },
+    {
+      "file": "tests/unit/desktop-office/ms-cf-snapshot-oracle.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Независимый oracle проверяется на изготовленных снимках CF.",
+      "physicalFile": "framework-tests/unit/shared/unit/desktop-office/ms-cf-snapshot-oracle.spec.ts"
+    },
+    {
+      "file": "tests/unit/developer-cf-evaluate-syntax.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Компиляция generated expressions из собственного DEV CF сценария, без продукта.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/developer-cf-evaluate-syntax.spec.ts"
+    },
+    {
+      "file": "tests/unit/fast-regression-runner.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Runner взаимодействует с собственными child процессами и временными отчётами.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/fast-regression-runner.spec.ts"
+    },
+    {
+      "file": "tests/unit/fixtures/legacy-conversion-corpus.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка состава корпуса и ограничений fixtures.",
+      "overrides": [
+        {
+          "title": "Wrong fixture SHA отклоняется до OOXML разбора",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Проверяет hash реального временного fixture файла.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/fixtures/legacy-conversion-corpus.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/fixtures/legacy-conversion-corpus.spec.ts"
+    },
+    {
+      "file": "tests/unit/fixtures/legacy-rounding-fixture.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Валидация декларации старого округления на синтетических данных.",
+      "physicalFile": "framework-tests/unit/shared/unit/fixtures/legacy-rounding-fixture.spec.ts"
+    },
+    {
+      "file": "tests/unit/fixtures/license-expiry-fixture.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Валидация сценарных данных срока лицензии.",
+      "physicalFile": "framework-tests/unit/shared/unit/fixtures/license-expiry-fixture.spec.ts"
+    },
+    {
+      "file": "tests/unit/fixtures/ms-cf-batch-fixture.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "ExcelJS и OOXML producer взаимодействуют с временными XLSX/PPTX.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/fixtures/ms-cf-batch-fixture.spec.ts"
+    },
+    {
+      "file": "tests/unit/fixtures/synthetic-ms-migration-fixture.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Producer создаёт и читает синтетические OOXML файлы миграции.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/fixtures/synthetic-ms-migration-fixture.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/async-dependencies.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "ZIP helpers проверяются на собственных тестовых данных.",
+      "overrides": [
+        {
+          "title": "Git guard асинхронно различает чистый репозиторий, изменения и ошибку",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный Git subprocess в собственном временном репозитории.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/framework/async-dependencies.spec.ts"
+        },
+        {
+          "title": "цепочка Mac-сценариев и preflight не содержит синхронного IO и процессов",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "reason": "AST проверка собственных source файлов фреймворка.",
+          "physicalFile": "framework-tests/static-contract/shared/unit/framework/async-dependencies.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/framework/async-dependencies.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/enterprise-active-lock-policy.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "AST/text проверка политики блокировки в собственных runner scripts.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/enterprise-active-lock-policy.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/enterprise-visual-comparison.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Сравнение собственных PNG fixtures и файлов evidence.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/enterprise-visual-comparison.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/legacy-payload-capture-script.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Статический контракт собственного payload capture script.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/legacy-payload-capture-script.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/license-expiry-session-script.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Статический контракт собственного license session runner.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/license-expiry-session-script.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/license-role-probe-policy.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Проверка source политики собственного role probe.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/license-role-probe-policy.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/license-session-activation-policy.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Проверка source ограничений активации в сценариях фреймворка.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/license-session-activation-policy.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/mac-evidence-verifier.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Временные файлы, хеши и verifier CLI проверяют synthetic receipts.",
+      "overrides": [
+        {
+          "title": "symlink file отклонён",
+          "platforms": [
+            "macos"
+          ],
+          "reason": "Проверка реального POSIX filesystem объекта с платформенным skip в source.",
+          "physicalFile": "framework-tests/component-integration/macos/unit/framework/mac-evidence-verifier.spec.ts"
+        },
+        {
+          "title": "symlink parent отклонён",
+          "platforms": [
+            "macos"
+          ],
+          "reason": "Проверка реального POSIX filesystem объекта с платформенным skip в source.",
+          "physicalFile": "framework-tests/component-integration/macos/unit/framework/mac-evidence-verifier.spec.ts"
+        },
+        {
+          "title": "FIFO отклоняется до чтения, не блокирует event loop",
+          "platforms": [
+            "macos"
+          ],
+          "reason": "Проверка реального POSIX filesystem объекта с платформенным skip в source.",
+          "physicalFile": "framework-tests/component-integration/macos/unit/framework/mac-evidence-verifier.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/mac-evidence-verifier.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/mac-fixture-scope.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Playwright fixture и файловые leases без реального приложения.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/mac-fixture-scope.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/mac-scenario-isolation.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Изолированные временные каталоги, leases и собственные Node children.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/mac-scenario-isolation.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/markdown-graph.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Генератор графа читает временные Markdown файлы и создаёт собственную модель.",
+      "overrides": [
+        {
+          "title": "HTML и JSON карты содержат одинаковые модули, потоки и ссылки",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "reason": "Сравнивает собственные статические JSON/HTML артефакты карты.",
+          "physicalFile": "framework-tests/static-contract/shared/unit/framework/markdown-graph.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/component-integration/shared/unit/framework/markdown-graph.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/percent-enterprise-session-script.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Статический контракт собственного percent enterprise runner.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/percent-enterprise-session-script.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/percent-legacy-rounding-policy.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Статическая проверка политики legacy rounding сценария.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/percent-legacy-rounding-policy.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/percent-license-expiry-session.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Статическая проверка собственных expiry сценариев percent.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/percent-license-expiry-session.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/regression-portability.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Статические правила переносимости собственных сценариев.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/regression-portability.spec.ts"
+    },
+    {
+      "file": "tests/unit/framework/visual-role-parameterization.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Статическая проверка параметризации собственных visual сценариев.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/framework/visual-role-parameterization.spec.ts"
+    },
+    {
+      "file": "tests/unit/inventory/bar-completion-gates.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Правила допуска и полноты инвентаризации проверяются на искусственных результатах.",
+      "physicalFile": "framework-tests/unit/shared/unit/inventory/bar-completion-gates.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-cf-artifact-verifier.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Verifier проверяет временные receipts, OOXML и файловые hashes.",
+      "overrides": [
+        {
+          "title": "Ownership contract допускает только точный host/PID/start/document/chart/window",
+          "layer": "unit",
+          "reason": "Чистый validator на синтетических значениях, без файлового взаимодействия.",
+          "physicalFile": "framework-tests/unit/shared/unit/ms-cf-artifact-verifier.spec.ts"
+        },
+        {
+          "title": "Editor target guard чистый: только exact local file, без подключения GUI",
+          "layer": "unit",
+          "reason": "Чистый validator на синтетических значениях, без файлового взаимодействия.",
+          "physicalFile": "framework-tests/unit/shared/unit/ms-cf-artifact-verifier.spec.ts"
+        },
+        {
+          "title": "Windows path case/slashes нормализуются; POSIX/Mac case сохраняется",
+          "layer": "unit",
+          "reason": "Чистый validator на синтетических значениях, без файлового взаимодействия.",
+          "physicalFile": "framework-tests/unit/shared/unit/ms-cf-artifact-verifier.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/component-integration/shared/unit/ms-cf-artifact-verifier.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-cf-capture.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Capture с fake CDP/fetch записывает собственные файловые evidence.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/ms-cf-capture.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-cf-fixtures.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "ExcelJS producer и проверка синтетических XLSX файлов.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/ms-cf-fixtures.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-cf-priority-transition-oracle.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка независимого oracle приоритетов CF.",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-cf-priority-transition-oracle.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-copy-style-evaluate-syntax.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Компиляция generated JavaScript собственного copy style сценария.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/ms-copy-style-evaluate-syntax.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-gantt-evaluate-syntax.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Компиляция generated JavaScript собственного Gantt сценария.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/ms-gantt-evaluate-syntax.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-macos-native-helper.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Команды Mac helper и ограничения ownership проверяются через подставленные зависимости.",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-macos-native-helper.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-macos-save-restart.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Валидатор сохранения и перезапуска проверяется на синтетических receipts.",
+      "overrides": [
+        {
+          "title": "CLI: list без GUI",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный Node CLI на synthetic evidence без Office.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/ms-macos-save-restart.spec.ts"
+        },
+        {
+          "title": "CLI: {} exit1",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный Node CLI на synthetic evidence без Office.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/ms-macos-save-restart.spec.ts"
+        },
+        {
+          "title": "CLI: [] exit2",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный Node CLI на synthetic evidence без Office.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/ms-macos-save-restart.spec.ts"
+        },
+        {
+          "title": "CLI: embedded _scope не является ожидаемым контекстом",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный Node CLI на synthetic evidence без Office.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/ms-macos-save-restart.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/ms-macos-save-restart.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-native-error-reader.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Разбор текстов нативных ошибок на строковых fixtures.",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-native-error-reader.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-office-layout-evaluate-syntax.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Компиляция generated JavaScript собственного layout сценария.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/ms-office-layout-evaluate-syntax.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-table-alignment-evaluate-syntax.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "Компиляция generated JavaScript собственного alignment сценария.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/ms-table-alignment-evaluate-syntax.spec.ts"
+    },
+    {
+      "file": "tests/unit/ms-warning-completion-contract.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Контракт завершения собственного сценария выполняется с подставленным API.",
+      "physicalFile": "framework-tests/unit/shared/unit/ms-warning-completion-contract.spec.ts"
+    },
+    {
+      "file": "tests/unit/multiline-label-evaluate-syntax.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Собственные generated helpers выполняются с fake DOM/CDP; реальный редактор не используется.",
+      "overrides": [
+        {
+          "title": "TEXT-HEIGHT: фактически отправляемые evaluate templates компилируются без DOM",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "reason": "Компиляция JavaScript templates собственного сценария; продукт не исполняется.",
+          "physicalFile": "framework-tests/static-contract/shared/unit/multiline-label-evaluate-syntax.spec.ts"
+        },
+        {
+          "title": "TEXT-HEIGHT integration: generated JavaScript всех вариантов и DOM/raster компилируется",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "reason": "Компиляция JavaScript templates собственного сценария; продукт не исполняется.",
+          "physicalFile": "framework-tests/static-contract/shared/unit/multiline-label-evaluate-syntax.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/multiline-label-evaluate-syntax.spec.ts"
+    },
+    {
+      "file": "tests/unit/ooxml/pptx-inspector.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Инспектор читает изготовленные ZIP/OOXML файлы.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/ooxml/pptx-inspector.spec.ts"
+    },
+    {
+      "file": "tests/unit/owned-windows-host.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Ownership и cleanup адаптера Windows проверяются через fake backend.",
+      "physicalFile": "framework-tests/unit/shared/unit/owned-windows-host.spec.ts"
+    },
+    {
+      "file": "tests/unit/presentation/blank-presentation.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Создание и проверка собственного blank PPTX на файловой границе.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/presentation/blank-presentation.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/cdp-client.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Реальный loopback WebSocket fake CDP server и клиент.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/cdp-client.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/cdp-event-capture.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Реальный loopback WebSocket server проверяет capture событий.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/cdp-event-capture.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/cdp-targets.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Чистая классификация синтетических CDP targets.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/cdp-targets.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/enterprise-key-pool.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Локальные тестовые XLSX и allocator; реальные лицензии не активируются.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/enterprise-key-pool.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/hint-keyboard-probe.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "VM и искусственный DOM проверяют собственный probe.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/hint-keyboard-probe.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/license-run-lock.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Временные файловые locks и собственные Node children.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/license-run-lock.spec.ts",
+      "overrides": [
+        {
+          "title": "Windows release повторяет transient EPERM и входит только после успешного mkdir",
+          "platforms": [
+            "windows"
+          ],
+          "reason": "Проверяет только Windows-ветку transient pending-delete; Mac runtime не запускался."
+        },
+        {
+          "title": "Windows persistent EPERM ограничен прежними 100 ожиданиями и возвращает исходную ошибку",
+          "platforms": [
+            "windows"
+          ],
+          "reason": "Проверяет только Windows-ветку transient pending-delete; Mac runtime не запускался."
+        }
+      ]
+    },
+    {
+      "file": "tests/unit/r7/mac-candidate-hang-recovery.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Recovery policy на подставленных process/signal backend.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-hang-recovery.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/mac-candidate-hang-runner.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Извлечённая runner policy выполняется с искусственными результатами.",
+      "overrides": [
+        {
+          "title": "Mac runner снимает opt-in flag до selectors/resume parser и повторно проверяет clear",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "reason": "Статическая проверка порядка действий собственного runner.",
+          "physicalFile": "framework-tests/static-contract/shared/unit/r7/mac-candidate-hang-runner.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-hang-runner.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/mac-candidate-process-backend.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Mac backend проверяется с подставленными process/realpath, без реального приложения.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-process-backend.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/mac-candidate-resume-plan.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Чистый план возобновления по синтетическим manifest.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-resume-plan.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/mac-candidate-run-audit.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Аудит receipts на синтетических ownership и результатах.",
+      "overrides": [
+        {
+          "title": "Readonly CLI отклоняет symlink report и не выводит его содержимое",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Node CLI и временная symlink/junction fixture, без Mac host.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/mac-candidate-run-audit.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/r7/mac-candidate-run-audit.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/mac-candidate-run-reader.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Reader проверяет синтетические manifests во временных файлах.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/mac-candidate-run-reader.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/macos-application-capabilities.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Capability mapping и fake CDP, без Mac host.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-application-capabilities.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/macos-application.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Планирование ownership, сохранения и cleanup с fake process/CDP.",
+      "overrides": [
+        {
+          "title": "Mac discovery получает список targets через прямой loopback",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный loopback HTTP server; Mac приложение не требуется.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/macos-application.spec.ts"
+        },
+        {
+          "title": "Mac discovery отклоняет HTTP ошибку",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный loopback HTTP server; Mac приложение не требуется.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/macos-application.spec.ts"
+        },
+        {
+          "title": "Mac discovery отклоняет неправильный JSON и форму ответа",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный loopback HTTP server; Mac приложение не требуется.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/macos-application.spec.ts"
+        },
+        {
+          "title": "Mac discovery ограничивает размер ответа",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный loopback HTTP server; Mac приложение не требуется.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/macos-application.spec.ts"
+        },
+        {
+          "title": "Mac discovery завершает зависшее соединение по deadline",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный собственный loopback HTTP server; Mac приложение не требуется.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/macos-application.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-application.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/macos-candidate-source.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка преобразования candidate source и generated expressions.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-candidate-source.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/macos-native-save-write-barrier.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Write barrier проверяется через fake clock, metadata и save command.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-native-save-write-barrier.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/macos-payload.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Синтетический plugin directory, hashes и файловые ограничения.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/macos-payload.spec.ts"
+    },
+    {
+      "file": "tests/unit/payload/payload-source-binding.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "release_delta",
+      "evidence": "synthetic",
+      "reason": "Изолированные product-component bytes, pinned provenance digest и fail-closed binding без native host.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/payload/payload-source-binding.spec.ts"
+    },
+    {
+      "file": "tests/unit/payload/payload-capture-cli.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "release_delta",
+      "evidence": "synthetic",
+      "reason": "Async CLI проверяется на собственном fixture root, явном списке файлов и fail-closed UNBOUND без trust anchor.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/payload/payload-capture-cli.spec.ts"
+    },
+    {
+      "file": "tests/unit/qualification/qualification-receipt.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "release_delta",
+      "evidence": "synthetic",
+      "reason": "Строгий QualificationReceiptV1 проверяет record/parse/verify, фактические hashes и fail-closed blockers без native запуска; synthetic fixtures не обновляют production registry.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/qualification/qualification-receipt.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/macos-persistence-model.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Проектор persisted model на искусственных структурах.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-persistence-model.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/macos-selection-modifiers.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Сопоставление модификаторов на синтетических событиях.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-selection-modifiers.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/macos-slider-diagram-driver.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Recording CDP проверяет команды Mac driver без приложения.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/macos-slider-diagram-driver.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/native-document-save.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Собственный save helper выполняется с VM fake host API.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/native-document-save.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/native-text-select-all.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Выбор текста проверяется через подставленные зависимости.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/native-text-select-all.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/r7-application.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Ownership и launch policy на fake Windows backend, без Р-7.",
+      "overrides": [
+        {
+          "title": "Прямой CDP probe дополняет kernel PID, HTTP без PID не даёт владельца",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный loopback HTTP или временный файловый lock; host backend остаётся fake.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/r7-application.spec.ts"
+        },
+        {
+          "title": "CDP deadline сохраняет bounded partial-response flags, не body",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный loopback HTTP или временный файловый lock; host backend остаётся fake.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/r7-application.spec.ts"
+        },
+        {
+          "title": "удаляет stale lock только у тестовой презентации из artifacts",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный loopback HTTP или временный файловый lock; host backend остаётся fake.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/r7-application.spec.ts"
+        },
+        {
+          "title": "не удаляет lock, если owned PID не удалось завершить",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Реальный loopback HTTP или временный файловый lock; host backend остаётся fake.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/r7/r7-application.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/r7/r7-application.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/r7-bar-regression-executor.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Исполнитель сценария проверяется с fake Slider driver.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/r7-bar-regression-executor.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/r7-paths.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Чистое построение путей без установленного приложения.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/r7-paths.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/run-lock-callers.spec.ts",
+      "suite": "framework",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "source-static",
+      "reason": "AST/text проверка использования run lock в собственных callers.",
+      "physicalFile": "framework-tests/static-contract/shared/unit/r7/run-lock-callers.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/shared-key-ledger.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Временные Git репозитории и XLSX проверяют ledger, без выдачи реальных ключей.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/r7/shared-key-ledger.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/slider-diagram-driver.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Recording CDP и VM fake DOM проверяют драйвер, не editor bundle.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/slider-diagram-driver.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/slider-selectors.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка маршрутов и селекторов драйвера.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/slider-selectors.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/table-resize-oracle.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка независимого oracle геометрии таблицы.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/table-resize-oracle.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/windows-candidate-results.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Нормализация синтетических Windows результатов.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/windows-candidate-results.spec.ts"
+    },
+    {
+      "file": "tests/unit/resource-lifecycle.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Изолированные fake ресурсы проверяют cleanup и сохранение исходной ошибки.",
+      "physicalFile": "framework-tests/unit/shared/unit/resource-lifecycle.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/bar-actions.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Сценарные действия на fake driver.",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-actions.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/bar-algorithm-inventory.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Схема собственной инвентаризации и её покрытие тестами.",
+      "overrides": [
+        {
+          "title": "source evidence существует в read-only SliderDiagram checkout",
+          "suite": "product",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "hosts": [
+            "editor"
+          ],
+          "component": "charts.bar",
+          "lifecycle": "release_delta",
+          "reason": "Читает актуальные product source файлы и проверяет наличие указанных символов; не самопроверка каталога.",
+          "physicalFile": "product-tests/static-contract/shared/unit/scenarios/bar-algorithm-inventory.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-algorithm-inventory.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/bar-catalog.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка собственного каталога сценариев.",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-catalog.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/bar-data-edit.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "План редактирования данных с fake executor.",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-data-edit.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/bar-regression-runner.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Runner на fake executor и искусственных результатах.",
+      "overrides": [
+        {
+          "title": "сохраняет русскоязычный JSON-манифест как runtime artifact",
+          "layer": "component-integration",
+          "evidence": "synthetic",
+          "reason": "Runner сохраняет собственный manifest во временный каталог.",
+          "physicalFile": "framework-tests/component-integration/shared/unit/scenarios/bar-regression-runner.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-regression-runner.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/bar-transition-inventory.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Полнота собственной модели переходов и их классификация.",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-transition-inventory.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/bar-xlsx-cell-oracle.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка независимого XLSX cell oracle.",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/bar-xlsx-cell-oracle.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/chart-scaling-contracts.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка контрактов и геометрических oracle на синтетических величинах.",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/chart-scaling-contracts.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/chart-type-catalog.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Согласованность собственного каталога типов и canonical JSON.",
+      "overrides": [
+        {
+          "title": "каждый source evidence path и symbol существует в актуальных исходниках",
+          "suite": "product",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "hosts": [
+            "editor"
+          ],
+          "component": "charts.catalog",
+          "lifecycle": "release_delta",
+          "reason": "Читает актуальные product source файлы и проверяет наличие указанных символов; не самопроверка каталога.",
+          "physicalFile": "product-tests/static-contract/shared/unit/scenarios/chart-type-catalog.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/chart-type-catalog.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/column-chart-types.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Чистая классификация сценарных типов диаграмм.",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/column-chart-types.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/grouped-bar-pilot.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Независимый геометрический oracle на синтетических числах.",
+      "overrides": [
+        {
+          "title": "каждое правило первой волны подтверждено актуальным символом исходников",
+          "suite": "product",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "hosts": [
+            "editor"
+          ],
+          "component": "charts.grouped-bar",
+          "lifecycle": "release_delta",
+          "reason": "Читает актуальные product source файлы и проверяет наличие указанных символов; не самопроверка каталога.",
+          "physicalFile": "product-tests/static-contract/shared/unit/scenarios/grouped-bar-pilot.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/grouped-bar-pilot.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/grouped-bar-reuse-catalog.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Схема и полнота собственного reuse каталога.",
+      "overrides": [
+        {
+          "title": "каждая применимая строка содержит существующее source evidence",
+          "suite": "product",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "hosts": [
+            "editor"
+          ],
+          "component": "charts.grouped-bar",
+          "lifecycle": "release_delta",
+          "reason": "Читает актуальные product source файлы и проверяет наличие указанных символов; не самопроверка каталога.",
+          "physicalFile": "product-tests/static-contract/shared/unit/scenarios/grouped-bar-reuse-catalog.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/grouped-bar-reuse-catalog.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/license-expiry-contract.spec.ts",
+      "suite": "product",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "editor"
+      ],
+      "component": "licensing",
+      "lifecycle": "release_delta",
+      "evidence": "source-execution",
+      "reason": "Импорт и выполнение настоящего core UserInfo с граничными сроками ENTERPRISE/FREE.",
+      "physicalFile": "product-tests/unit/shared/unit/scenarios/license-expiry-contract.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/percent-import-source-characterization.spec.ts",
+      "suite": "product",
+      "layer": "static-contract",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "editor"
+      ],
+      "component": "spreadsheet-import",
+      "lifecycle": "release_delta",
+      "evidence": "source-static",
+      "reason": "Проверка ветки percent import в настоящем core spreadsheetUtils.ts.",
+      "physicalFile": "product-tests/static-contract/shared/unit/scenarios/percent-import-source-characterization.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/percent-pilot.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка независимых percent oracle на синтетических числах.",
+      "overrides": [
+        {
+          "title": "подтверждения каждого правила найдены в актуальных исходниках",
+          "suite": "product",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "hosts": [
+            "editor"
+          ],
+          "component": "charts.percent",
+          "lifecycle": "release_delta",
+          "reason": "Читает актуальные product source файлы и проверяет наличие указанных символов; не самопроверка каталога.",
+          "physicalFile": "product-tests/static-contract/shared/unit/scenarios/percent-pilot.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/percent-pilot.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/percent-reuse-catalog.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Схема и полнота собственного percent reuse каталога.",
+      "overrides": [
+        {
+          "title": "каждая классификация подтверждена существующим файлом и символом исходников",
+          "suite": "product",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "hosts": [
+            "editor"
+          ],
+          "component": "charts.percent",
+          "lifecycle": "release_delta",
+          "reason": "Читает актуальные product source файлы и проверяет наличие указанных символов; не самопроверка каталога.",
+          "physicalFile": "product-tests/static-contract/shared/unit/scenarios/percent-reuse-catalog.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/percent-reuse-catalog.spec.ts"
+    },
+    {
+      "file": "tests/unit/scenarios/rounding-oracle.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка независимого oracle округления на граничных данных.",
+      "physicalFile": "framework-tests/unit/shared/unit/scenarios/rounding-oracle.spec.ts"
+    },
+    {
+      "file": "tests/unit/sky-owned-host-ui.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Ownership Windows UI проверяется fake Sky backend.",
+      "physicalFile": "framework-tests/unit/shared/unit/sky-owned-host-ui.spec.ts"
+    },
+    {
+      "file": "tests/unit/unsupported-formula-warning-fixture.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "ExcelJS формирует и читает временный XLSX, без Excel engine.",
+      "physicalFile": "framework-tests/component-integration/shared/unit/unsupported-formula-warning-fixture.spec.ts"
+    },
+    {
+      "file": "tests/unit/warning-observer.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Readiness и ownership собственного observer на fake DOM/CDP.",
+      "overrides": [
+        {
+          "title": "warning integration: реально генерируемые CDP expressions имеют корректный JS",
+          "layer": "static-contract",
+          "evidence": "source-static",
+          "reason": "Компиляция generated JavaScript собственного observer.",
+          "physicalFile": "framework-tests/static-contract/shared/unit/warning-observer.spec.ts"
+        }
+      ],
+      "physicalFile": "framework-tests/unit/shared/unit/warning-observer.spec.ts"
+    },
+    {
+      "file": "tests/unit/async-test-architecture.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка архитектуры фреймворка на синтетических данных и собственных временных файлах; native host не запускается.",
+      "overrides": [
+        {
+          "title": "async loader читает три независимых registry и проверяет version/duplicates",
+          "layer": "component-integration",
+          "reason": "Async loader проверяет собственные временные registry-файлы."
+        },
+        {
+          "title": "typed guards защищают реальные перенесённые async и fast bodies",
+          "layer": "component-integration",
+          "reason": "Async loader проверяет собственные временные registry-файлы."
+        }
+      ]
+    },
+    {
+      "file": "tests/unit/async-scenario-source.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка архитектуры фреймворка на синтетических данных и собственных временных файлах; native host не запускается."
+    },
+    {
+      "file": "tests/unit/async-framework-isolation.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка архитектуры фреймворка на синтетических данных и собственных временных файлах; native host не запускается.",
+      "overrides": [
+        {
+          "title": "framework env является копией без credentials и product настроек",
+          "layer": "unit",
+          "reason": "Чистое вычисление на явно переданных synthetic объектах; I/O отсутствует."
+        },
+        {
+          "title": "loopback классификация не принимает похожие внешние имена",
+          "layer": "unit",
+          "reason": "Чистое вычисление на явно переданных synthetic объектах; I/O отсутствует."
+        }
+      ]
+    },
+    {
+      "file": "tests/unit/async-architecture-runner.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка архитектуры фреймворка на синтетических данных и собственных временных файлах; native host не запускается.",
+      "overrides": [
+        {
+          "title": "test-list загружает legacy entry и точно выбирает физическое тело",
+          "layer": "unit",
+          "reason": "Чистое вычисление на явно переданных synthetic объектах; I/O отсутствует."
+        },
+        {
+          "title": "baseline требует исходные ID и совпадение project/title/describe",
+          "layer": "unit",
+          "reason": "Чистое вычисление на явно переданных synthetic объектах; I/O отсутствует."
+        },
+        {
+          "title": "строгие флаги выбирают framework и отвергают неизвестные, дубли и native workers",
+          "layer": "unit",
+          "reason": "Чистое вычисление на явно переданных synthetic объектах; I/O отсутствует."
+        }
+      ]
+    },
+    {
+      "file": "tests/unit/async-test-layout-migration.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка архитектуры фреймворка на синтетических данных и собственных временных файлах; native host не запускается.",
+      "overrides": [
+        {
+          "title": "AST переписывает import/export/dynamic literals и import.meta.url, сохраняя строковый title",
+          "layer": "unit",
+          "reason": "Чистое вычисление на явно переданных synthetic объектах; I/O отсутствует."
+        },
+        {
+          "title": "package imports остаются неизменными; dynamic nonliteral и outside import отклонены",
+          "layer": "unit",
+          "reason": "Чистое вычисление на явно переданных synthetic объектах; I/O отсутствует."
+        }
+      ]
+    },
+    {
+      "file": "tests/unit/async-codemap-migration.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка архитектуры фреймворка на синтетических данных и собственных временных файлах; native host не запускается."
+    },
+    {
+      "file": "tests/unit/async-bar-inventory-migration.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Самопроверка архитектуры фреймворка на синтетических данных и собственных временных файлах; native host не запускается."
+    },
+    {
+      "file": "tests/unit/async-mixed-candidate.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Синтетические parts и реальная collection без native host; Windows/Mac paths проверяются как литералы.",
+      "overrides": [
+        {
+          "title": "candidate подготовка на Windows перепривязывает native adapter и сохраняет строки",
+          "layer": "unit",
+          "reason": "Чистая AST трансформация Windows пути; native host не используется."
+        }
+      ]
+    },
+    {
+      "file": "tests/unit/quality-gates.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Разрешение конфигурации гейтов качества, сборка аргументов инструментов и разбор их отчётов.",
+      "physicalFile": "framework-tests/unit/shared/unit/quality-gates.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/linux-adapter.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Разрешение конфигурации Linux-хоста, аргументов ssh/scp, разбор владельцев портов и процессов, переписывание CDP-адреса.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/linux-adapter.spec.ts"
+    },
+    {
+      "file": "tests/unit/r7/linux-display.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Команды проверки X-дисплея, запуска Xvfb через setsid, снятия кадра через X11 и разбор их результата.",
+      "physicalFile": "framework-tests/unit/shared/unit/r7/linux-display.spec.ts"
+    },
+    {
+      "file": "tests/unit/async-regression-plan.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Повторяемые controls инструментов проекта: изолированные файлы, Node subprocess и подменённый backend; native runtime не заявляется."
+    },
+    {
+      "file": "tests/unit/async-native-host-cli.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Повторяемые controls инструментов проекта: изолированные файлы, Node subprocess и подменённый backend; native runtime не заявляется."
+    },
+    {
+      "file": "tests/unit/windows-native-host-ui.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Повторяемые controls инструментов проекта: изолированные файлы, Node subprocess и подменённый backend; native runtime не заявляется."
+    },
+    {
+      "file": "tests/unit/async-linux-runner.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Повторяемые controls инструментов проекта: изолированные файлы, Node subprocess и подменённый backend; native runtime не заявляется."
+    },
+    {
+      "file": "tests/unit/async-portable-cli.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Повторяемые controls инструментов проекта: изолированные файлы, Node subprocess и подменённый backend; native runtime не заявляется."
+    },
+    {
+      "file": "tests/unit/async-quality-tools-setup.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Повторяемые controls инструментов проекта: изолированные файлы, Node subprocess и подменённый backend; native runtime не заявляется."
+    },
+    {
+      "file": "tests/unit/async-research-context.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Повторяемые controls инструментов проекта: изолированные файлы, Node subprocess и подменённый backend; native runtime не заявляется."
+    },
+    {
+      "file": "tests/unit/async-executor-independence.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Изолированный regression guard/ordered CLI subprocess без native hosts."
+    },
+    {
+      "file": "tests/unit/async-ordered-cli.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Изолированный regression guard/ordered CLI subprocess без native hosts."
+    },
+    {
+      "file": "tests/unit/async-project-ui.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Настоящий loopback HTTP GUI проекта с fake job backend; отсутствует native продуктовый запуск."
+    },
+    {
+      "file": "tests/unit/async-native-os-precision.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Настоящий PowerShell JSON/DateTime roundtrip без запуска native приложений."
+    },
+    {
+      "file": "tests/webview/project-regression-ui.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Настоящий headless Chromium GUI framework с изолированным fake job backend; продукт и native hosts не запускаются."
+    },
+    {
+      "file": "tests/unit/async-linux-known-notice.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Linux known-notice policy/transport controls с собственными данными и injected backend; настоящий Linux adapter квалифицируется отдельно."
+    },
+    {
+      "file": "tests/unit/async-windows-owned-updater-controls.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Настоящий PowerShell проверяет matcher/Console JSON transport на собственных snapshots; native приложения не запускаются."
+    },
+    {
+      "file": "tests/unit/async-platform-parity-digest.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Изолированные копии файлов и синтетические manifest/receipt проверяют переносимость дайджеста и правила свежести без запуска продукта или native hosts."
+    },
+    {
+      "file": "tests/unit/async-platform-parity-freshness.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Изолированная копия входов и реальные Node subprocess проверяют freshness audit и negative controls без запуска продукта или native hosts."
+    },
+    {
+      "file": "tests/unit/async-platform-parity.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Контрактные проверки parity используют синтетические manifest/receipt и читают framework-конфигурацию и CLI-исходник; продукт и native hosts не запускаются."
+    },
+    {
+      "file": "tests/unit/number-format-cohort-consumer.spec.ts",
+      "suite": "framework",
+      "layer": "component-integration",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Реальный Node subprocess проверяет штатный artifact consumer на semantic, legacy и malformed JSON fixtures без запуска продукта или native hosts."
+    },
+    {
+      "file": "tests/unit/qa-task-phase.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Чистая валидация фаз и агрегатор; CLI запущен на временном JSON через async subprocess. Не проверяет продукт."
+    },
+    {
+      "file": "tests/unit/reverse-engineering-research.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Синтетические records/domain probes и подставленный runner .NET adapter; payload/ILSpy/Office не запускаются."
+    },
+    {
+      "file": "tests/unit/research-agent-desktop.spec.ts",
+      "suite": "framework",
+      "layer": "unit",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "hosts": [
+        "none"
+      ],
+      "component": null,
+      "lifecycle": "accepted_regression",
+      "evidence": "synthetic",
+      "reason": "Синтетический agent-desktop transport/envelope и evidence guards; реальный GUI не запускается."
+    }
+  ]
+}

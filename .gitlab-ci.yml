@@ -1,0 +1,58 @@
+stages:
+  - quality
+  - test
+
+default:
+  image: node:22.22.0
+  cache:
+    key:
+      files:
+        - package-lock.json
+    paths:
+      - .npm/
+  before_script:
+    - npm ci --cache .npm --prefer-offline
+
+runner-parity:
+  stage: quality
+  script:
+    - node --import tsx scripts/run-test-suite.ts --scope all --collect-only > scope.json
+    - node --import tsx scripts/check-shared-scope.ts scope.json --ci
+  artifacts:
+    when: always
+    paths:
+      - artifacts/architecture-regression/*/*.routes.json
+
+lint:
+  stage: quality
+  script:
+    - npm run data:check
+    - npm run lint
+    - npm run typecheck
+
+framework:
+  stage: test
+  script:
+    - command -v python3 >/dev/null || (apt-get update && apt-get install -y --no-install-recommends python3)
+    - npx playwright install --with-deps chromium
+    - npm run test:framework
+  artifacts:
+    when: always
+    paths:
+      - artifacts/architecture-regression/
+
+inventory:
+  stage: test
+  when: manual
+  allow_failure: false
+  script:
+    - npm run test:inventory
+    - npm run qa:inventory
+    - npm run qa:guard
+  artifacts:
+    when: always
+    paths:
+      - test-results/
+      - playwright-report/
+    reports:
+      junit: test-results/junit.xml

@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "entries": {
+    "8123e90d92c0214342d4a4846002c655e821f584cb505245a80517f6a09c5131": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "b2e266f57ec339413e72ee422fc83841a1af4e579d4583bb8b6f71b5011f4183": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "926ea2a9cc8357c22b69dec6b68c91c668ceeb6aaff379b877c1f9b8e30920f8": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "ede9fb7e6434d05a7e3c3b3b867a6c2db0a793386da84f861c4d4830d5e1d9d4": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "3d3381d08f99f5911fed46de253db72131494d8134715b20b25f5df5d0d00c91": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "98e77484808141ba3dee1933cf4a16ea447c99dd18680e40e9dd7a2cee2837bd": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "f69ee17fd6eccee3de107e8903fc78a846c7093579e909cc7322bf6592ed0638": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "cfaa8c41c597b8ae47073b4d63b141e7d55fb9d38094143763b140d170fb545b": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "edb3790c41f027106d9147d6fdb5ae912682fce423e45b368417f79379248ff6": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "26197cc2d9117c96ff21fe3d5cd18adb8d1845c2fff2685eb39473d7494f1c92": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "2602e774924ac9a8c77157f0b2d7d54b765c2f28adf63d37be16e15ddbaee43f": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "7c7ee2bebec64f84728e72e7aa473770581ce3c7a9e8fd0c2e2d37184d37c601": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "2696a0c6ac8c9615abce10678756f202f2d3427fc47a2cb7bb926f68039c411f": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "29aaf2125aa5658b80f731ddef2c3de91adf224cc4ec1c8a7e3e7164d6e6fa5c": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "af5846001d5c1bea079aa4602a3da25025381ac88dd12071430ca45baaed7015": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "cfbbec5dcd801c1754cb6f5eb195229d5209e3e1d7edb96470ddb9c5f31eac45": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "9a402817ee2ecf3df979ae0486833f1f5023e0f638b8d025ddd4171347eca53e": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "d2458829a3c24f59afab9ee694da1789c147eac38508da390f93a1b3dccf261d": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "f8a5c46bc72f7fb31ba766b3f690d89fb1d53dc2c69f8d92587a9b4a017f8332": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "50ab2b68d57c540ccf1ccaf03a74ba4dad9db2a900312a0312a4f705ee3b473f": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "7c6fd3353dec07d84f91f525a20fb264e83b1bd3c941031d6a37167a808d3a1b": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "4b4c6157d82c6656c0a2d96da0d70487f1b6e1db80e01676e1f26819b4c2dde3": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "7b77aee9b2dfa06c5a93e613d69e7bc59d98271c9e2eecb393b47e1beadbd372": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "ca8c2db01f6e3ebec8ba923135ef592164ea24303cd59e3d1166d5a95b11f51a": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "b4e09ec7e9658fa9027c467519b92aa7761f8a814a0abd701e3d3b4c951a1746": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "ba98b06cb06309dcaf7dc4eb61a710a009620d0182f17be5d13e2bc9e6cf8bba": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "846a041557c47943fd7d26bd4437f7659fc90dcce364f77a4e5172f2a576fe62": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "93fda3013ab47cc87906f797045911e9556fef233bb99beb4150747b43286874": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "c3609f9cdcb1a08f4477fe2c1be44a79faeac3e3475e1011aece61a912143a95": {
+      "leaseId": "legacy",
+      "owner": "windows-baseline",
+      "state": "used",
+      "at": "2026-10-15T00:00:00Z"
+    },
+    "54626de278caf0141f6fe278c345935d64a559b86c0f7df82671353d462062e7": {
+      "leaseId": "ee338498-ecf2-485c-8112-8968bd496b66",
+      "owner": "MacBook-Air-formacepht.local:darwin:64764",
+      "state": "used",
+      "at": "2026-10-15T06:30:31.797Z"
+    },
+    "c194d00e43fa89ba4cb64b15ca9dc6f316e0d696c281b866c846f7c9dc0cae46": {
+      "leaseId": "392a85f4-0aff-43a7-ae3b-5fa4d3d8ad61",
+      "owner": "MacBook-Air-formacepht.local:darwin:65784",
+      "state": "used",
+      "at": "2026-10-15T06:32:05.560Z"
+    }
+  }
+}

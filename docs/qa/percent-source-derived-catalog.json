@@ -1,0 +1,2735 @@
+{
+  "schemaVersion": 1,
+  "chartType": "100percent",
+  "userChartName": "100% гистограмма с накоплением",
+  "purpose": "Полный перечень специальных и переносимых правил, подтверждённых исходниками, до реализации остальных проверок.",
+  "classification": {
+    "reuse-unchanged": "пользовательское ожидание не меняется",
+    "reuse-parameterized": "сценарий общий, но тип и читаемое состояние параметризуются",
+    "new-oracle": "поток общий, но требуется отдельный ожидаемый результат",
+    "not-applicable": "правило неприменимо к этому типу диаграммы",
+    "unknown": "применимость ещё не доказана"
+  },
+  "snapshot": {
+    "specialRules": 6,
+    "inheritedRules": 95,
+    "applicableInheritedRules": 92,
+    "excludedInheritedRules": 3,
+    "inheritedObligations": 300,
+    "specialObligations": 24,
+    "totalObligations": 324,
+    "automatedObligations": 278,
+    "unknownRules": 0
+  },
+  "specialRules": [
+    {
+      "id": "PERCENT-A001",
+      "behavior": "числа трактуются как процентные пункты, а пропорциональное изменение всех чисел сохраняет относительную геометрию при автоматическом масштабе",
+      "inputClasses": [
+        "сумма меньше 100",
+        "сумма 100",
+        "пропорционально увеличенный стек"
+      ],
+      "expectedResult": "При стандартном 100%=100 видимые значения равны введённым процентным пунктам; общий множитель сохраняет относительные размеры сегментов.",
+      "expectedBasis": "accepted-chart-semantics",
+      "sourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "HundredPercentBarChartDataService"
+        }
+      ],
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "oracleIds": [
+        "percent-point-readback",
+        "scale-invariance",
+        "stable-stack-geometry"
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "PERCENT-A002",
+      "behavior": "переключение строки 100%= добавляет пользовательские totals и сохраняет их как stacksSum",
+      "inputClasses": [
+        "строка выключена",
+        "строка включена",
+        "изменён total",
+        "save/reopen/restart"
+      ],
+      "expectedResult": "Лист показывает строку 100%=; totals читаются после сохранения и повторного открытия.",
+      "expectedBasis": "user-visible-editor-contract",
+      "sourceEvidence": [
+        {
+          "file": "src/controllers/spreadsheet/chartSpreadsheetController.ts",
+          "symbol": "toggle100percent"
+        },
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ],
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "oracleIds": [
+        "compact-sheet-visible-row",
+        "cell-value-readback",
+        "serialized-stacksSum"
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "PERCENT-A003",
+      "behavior": "value axis 100% гистограммы использует процентный suffix по умолчанию",
+      "inputClasses": [
+        "вертикальная",
+        "горизонтальная",
+        "после reset",
+        "после reopen"
+      ],
+      "expectedResult": "Пользователь видит % у значений шкалы; reset возвращает percent template.",
+      "expectedBasis": "accepted-chart-semantics",
+      "sourceEvidence": [
+        {
+          "file": "src/charts/chartjs/hundredPercentChartScalesService.ts",
+          "symbol": "HundredPercentChartScalesService"
+        }
+      ],
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "visual"
+      ],
+      "oracleIds": [
+        "visible-axis-tick-text",
+        "serialized-scale-template",
+        "percent-glyph-pixels"
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "PERCENT-A004",
+      "behavior": "строка 100%= задаёт стоимость одного процентного пункта, не меняя пропорции сегментов",
+      "inputClasses": [
+        "100%=100",
+        "100%=80",
+        "пропорциональная геометрия до и после изменения"
+      ],
+      "expectedResult": "При 100%=80 каждый процентный пункт равен 0,8 единицы; относительные размеры сегментов не меняются.",
+      "expectedBasis": "user-visible-editor-contract",
+      "sourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        }
+      ],
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "oracleIds": [
+        "100-percent-row-arithmetic",
+        "visible-segment-values",
+        "stable-proportional-geometry"
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "PERCENT-A005",
+      "behavior": "по умолчанию сегменты подписаны процентами, а итог стека — абсолютным значением",
+      "inputClasses": [
+        "сегмент",
+        "итог стека",
+        "до сохранения",
+        "после повторного открытия",
+        "после перезапуска"
+      ],
+      "expectedResult": "Видимые подписи сегментов содержат %, итоговая подпись показывает абсолютное значение без %.",
+      "expectedBasis": "accepted-chart-semantics",
+      "sourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getDefaultLabelType"
+        },
+        {
+          "file": "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts",
+          "symbol": "defaultLabelTypeId"
+        }
+      ],
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual",
+        "persistence",
+        "restart"
+      ],
+      "oracleIds": [
+        "visible-segment-percent-text",
+        "visible-total-absolute-text",
+        "resolved-label-type"
+      ],
+      "status": "covered"
+    },
+    {
+      "id": "PERCENT-A006",
+      "behavior": "горизонтальная и вертикальная стрелки сравнения показывают процентное изменение",
+      "inputClasses": [
+        "горизонтальная стрелка",
+        "вертикальная стрелка",
+        "до сохранения",
+        "после повторного открытия",
+        "после перезапуска"
+      ],
+      "expectedResult": "Обе стрелки видимы, а их подписи содержат знак %.",
+      "expectedBasis": "accepted-chart-semantics",
+      "sourceEvidence": [
+        {
+          "file": "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts",
+          "symbol": "getBarDiffArrow"
+        },
+        {
+          "file": "src/menus/hundredPercentBarContextMenu.ts",
+          "symbol": "tempDiffArrowLabelId"
+        }
+      ],
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual",
+        "persistence",
+        "restart"
+      ],
+      "oracleIds": [
+        "visible-diff-arrow-content",
+        "percent-sign",
+        "rendered-label-area"
+      ],
+      "status": "covered"
+    }
+  ],
+  "inheritedRules": [
+    {
+      "sourceRuleId": "BAR-A001",
+      "family": "creation",
+      "behavior": "направление задаёт indexAxis и порядок шкалы",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий сценарий создания сохраняется, но тип диаграммы и восстановленная модель должны быть параметризованы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "100percent"
+        },
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A002",
+      "family": "creation",
+      "behavior": "параметры rounded, gradient, axes и theme переходят из диалога в модель",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий сценарий создания сохраняется, но тип диаграммы и восстановленная модель должны быть параметризованы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "100percent"
+        },
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A003",
+      "family": "creation",
+      "behavior": "отмена создания не добавляет OLE",
+      "decision": "reuse-unchanged",
+      "rationale": "Отмена создания не должна добавлять OLE независимо от выбранного типа диаграммы.",
+      "requiredCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "100percent"
+        },
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A004",
+      "family": "creation",
+      "behavior": "повторное открытие восстанавливает параметры создания",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий сценарий создания сохраняется, но тип диаграммы и восстановленная модель должны быть параметризованы.",
+      "requiredCriteria": [
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/views/svelte/chartSelectionScreen/chartVariants.ts",
+          "symbol": "100percent"
+        },
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A010",
+      "family": "data",
+      "behavior": "числовые positive, negative и zero классифицируются отдельно",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «data» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A011",
+      "family": "data",
+      "behavior": "пустые и нечисловые ячейки не образуют числовой сегмент",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «data» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A013",
+      "family": "data",
+      "behavior": "в стандартной раскладке добавление и удаление строк изменяет серии без потери связи с исходной строкой",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «data» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A014",
+      "family": "data",
+      "behavior": "в стандартной раскладке добавление и удаление столбцов изменяет категории без потери связи с исходной ячейкой",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «data» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A015",
+      "family": "data",
+      "behavior": "transpose table и transpose chart являются независимыми переходами",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «data» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A016",
+      "family": "data",
+      "behavior": "total row включается и исключается из расчёта по контексту",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «data» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A017",
+      "family": "data",
+      "behavior": "скрытые строки и столбцы исключаются из отображаемых datasets",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «data» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A020",
+      "family": "stack",
+      "behavior": "stack bottom/top вычисляются из упорядоченных частей",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «stack» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "getDefaultBarModifier"
+        },
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BarChartDataServiceBase"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A021",
+      "family": "stack",
+      "behavior": "положительные, нулевые и отрицательные части имеют определённый порядок",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «stack» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "getDefaultBarModifier"
+        },
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BarChartDataServiceBase"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A022",
+      "family": "stack",
+      "behavior": "system stack bar используется как служебная геометрия, а не пользовательская серия",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «stack» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "getDefaultBarModifier"
+        },
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BarChartDataServiceBase"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A023",
+      "family": "stack",
+      "behavior": "manual axis bounds обрезают stackData на границах шкалы",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «stack» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "getDefaultBarModifier"
+        },
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BarChartDataServiceBase"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A024",
+      "family": "stack",
+      "behavior": "сортировка сегментов сохраняет связь с исходными ячейками",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «stack» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "getDefaultBarModifier"
+        },
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BarChartDataServiceBase"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A025",
+      "family": "stack",
+      "behavior": "сортировка столбцов меняет порядок категорий, но не значения",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «stack» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getStackInfo"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "getDefaultBarModifier"
+        },
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "BarChartDataServiceBase"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A030",
+      "family": "rounding",
+      "behavior": "target None отключает применимые скруглённые углы",
+      "decision": "not-applicable",
+      "rationale": "100% гистограмма с накоплением всегда вызывает механизм скругления с целью Stack; ветвь None для этого типа недостижима.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A031",
+      "family": "rounding",
+      "behavior": "target Element скругляет каждый выбранный сегмент",
+      "decision": "not-applicable",
+      "rationale": "100% гистограмма с накоплением использует скругление внешних краёв стека, а не каждого сегмента.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A032",
+      "family": "rounding",
+      "behavior": "target Stack ограничивает углы внешними краями стека",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A033",
+      "family": "rounding",
+      "behavior": "target Edge учитывает первую/последнюю категорию и направление",
+      "decision": "not-applicable",
+      "rationale": "Цель Edge включается для диаграмм Мекко; для 100% гистограммы с накоплением используется Stack.",
+      "requiredCriteria": [],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A034",
+      "family": "rounding",
+      "behavior": "горизонтальная и вертикальная ориентации меняют маску углов",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A035",
+      "family": "rounding",
+      "behavior": "reversePixels меняет верхний и нижний применимый край",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A036",
+      "family": "rounding",
+      "behavior": "0–100% преобразуются в пиксели с учётом геометрии сегмента",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A037",
+      "family": "rounding",
+      "behavior": "при выборе всех столбцов общий максимум равен минимальному геометрическому пределу",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A038",
+      "family": "rounding",
+      "behavior": "при частичном выборе максимум равен максимальному пределу выбранных столбцов",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A039",
+      "family": "rounding",
+      "behavior": "индивидуальное скругление столбцов сохраняет разные значения",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "visual"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A040",
+      "family": "rounding",
+      "behavior": "верхний сегмент независимо влияет на доступный радиус",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A041",
+      "family": "rounding",
+      "behavior": "изменение нижних сегментов при фиксированном верхнем отличает stack и element geometry",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A042",
+      "family": "rounding",
+      "behavior": "legacy pixel value мигрирует в процент без изменения изображения",
+      "decision": "reuse-parameterized",
+      "rationale": "Общий механизм скругления используется с целью Stack; ветви Element и Edge для этого типа неприменимы.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "migration",
+        "visual",
+        "persistence"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/base/bar/barChartDataServiceBase.ts",
+          "symbol": "barChartUtils.resolveBorderRadiusTarget"
+        },
+        {
+          "file": "src/utils/chartjs/barChartUtils.ts",
+          "symbol": "BorderRadiusTarget.Stack"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A050",
+      "family": "columns",
+      "behavior": "theme/custom/transparent fill разрешаются по selection context",
+      "decision": "reuse-parameterized",
+      "rationale": "Действия оформления общие, но подтверждение выполняется на геометрии нормализованного стека.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A051",
+      "family": "columns",
+      "behavior": "gradient bounds вычисляются из index/value scales для вертикальной и горизонтальной ориентации",
+      "decision": "reuse-parameterized",
+      "rationale": "Действия оформления общие, но подтверждение выполняется на геометрии нормализованного стека.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A052",
+      "family": "columns",
+      "behavior": "diagonallyUp/diagonallyDown pattern обрабатывается как повторяемая штриховка отдельно от linear gradient",
+      "decision": "reuse-parameterized",
+      "rationale": "Действия оформления общие, но подтверждение выполняется на геометрии нормализованного стека.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A053",
+      "family": "columns",
+      "behavior": "border применяет цвет, толщину и стиль с fallback темы",
+      "decision": "reuse-parameterized",
+      "rationale": "Действия оформления общие, но подтверждение выполняется на геометрии нормализованного стека.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A054",
+      "family": "columns",
+      "behavior": "shadow разрешается по типу и selection",
+      "decision": "reuse-parameterized",
+      "rationale": "Действия оформления общие, но подтверждение выполняется на геометрии нормализованного стека.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A055",
+      "family": "columns",
+      "behavior": "условные цвета ячеек импортируются и сохраняют приоритет data pipeline после restart",
+      "decision": "reuse-parameterized",
+      "rationale": "Действия оформления общие, но подтверждение выполняется на геометрии нормализованного стека.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A056",
+      "family": "columns",
+      "behavior": "bar width меняет геометрию, не значения",
+      "decision": "reuse-parameterized",
+      "rationale": "Действия оформления общие, но подтверждение выполняется на геометрии нормализованного стека.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A060",
+      "family": "labels",
+      "behavior": "segment и total labels выбираются по положению в стеке",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «labels» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts",
+          "symbol": "defaultLabelTypeId"
+        },
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getDefaultLabelType"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A061",
+      "family": "labels",
+      "behavior": "формат number/currency/percent следует шаблону и precision",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «labels» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts",
+          "symbol": "defaultLabelTypeId"
+        },
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getDefaultLabelType"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A062",
+      "family": "labels",
+      "behavior": "multiplier, negative style, separator и postfix образуют итоговый текст",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «labels» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts",
+          "symbol": "defaultLabelTypeId"
+        },
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getDefaultLabelType"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A063",
+      "family": "labels",
+      "behavior": "ручное перемещение и reset восстанавливают вычисляемое положение",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «labels» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts",
+          "symbol": "defaultLabelTypeId"
+        },
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getDefaultLabelType"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A064",
+      "family": "labels",
+      "behavior": "коллизии подписей разрешаются без перекрытия или потери данных",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «labels» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "visual",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts",
+          "symbol": "defaultLabelTypeId"
+        },
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getDefaultLabelType"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A065",
+      "family": "labels",
+      "behavior": "скрытие и восстановление групп не удаляет исходные значения",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «labels» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts",
+          "symbol": "defaultLabelTypeId"
+        },
+        {
+          "file": "src/charts/chartjs/bar/hundredPercentBarChartDataService.ts",
+          "symbol": "getDefaultLabelType"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A070",
+      "family": "axes",
+      "behavior": "category/value visibility и opposite меняют только представление шкалы",
+      "decision": "reuse-parameterized",
+      "rationale": "Управление шкалами общее, но шкала значений имеет процентный шаблон и отдельное визуальное ожидание.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/hundredPercentChartScalesService.ts",
+          "symbol": "HundredPercentChartScalesService"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A071",
+      "family": "axes",
+      "behavior": "manual min/max/step применяются к value scale и обратимы к auto",
+      "decision": "reuse-parameterized",
+      "rationale": "Управление шкалами общее, но шкала значений имеет процентный шаблон и отдельное визуальное ожидание.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/hundredPercentChartScalesService.ts",
+          "symbol": "HundredPercentChartScalesService"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A072",
+      "family": "axes",
+      "behavior": "перенос и геометрия category labels зависят от доступного места и rotation, а ручной skip показывает детерминированное подмножество",
+      "decision": "reuse-parameterized",
+      "rationale": "Управление шкалами общее, но шкала значений имеет процентный шаблон и отдельное визуальное ожидание.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "visual"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/hundredPercentChartScalesService.ts",
+          "symbol": "HundredPercentChartScalesService"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A073",
+      "family": "axes",
+      "behavior": "horizontal/vertical grid независимы и сохраняются",
+      "decision": "reuse-parameterized",
+      "rationale": "Управление шкалами общее, но шкала значений имеет процентный шаблон и отдельное визуальное ожидание.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/hundredPercentChartScalesService.ts",
+          "symbol": "HundredPercentChartScalesService"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A074",
+      "family": "axes",
+      "behavior": "scale break создаётся только для валидного диапазона",
+      "decision": "reuse-parameterized",
+      "rationale": "Управление шкалами общее, но шкала значений имеет процентный шаблон и отдельное визуальное ожидание.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/charts/chartjs/hundredPercentChartScalesService.ts",
+          "symbol": "HundredPercentChartScalesService"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A080",
+      "family": "legend",
+      "behavior": "visibility, position, align и font сохраняются",
+      "decision": "reuse-parameterized",
+      "rationale": "Меню легенды и таблицы данных зарегистрированы, но значения и подписи проверяются на процентной модели.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "DataTableMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A081",
+      "family": "legend",
+      "behavior": "удаление и восстановление item меняет visibility, не данные",
+      "decision": "reuse-parameterized",
+      "rationale": "Меню легенды и таблицы данных зарегистрированы, но значения и подписи проверяются на процентной модели.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "DataTableMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A082",
+      "family": "legend",
+      "behavior": "external legend сохраняет зависимости от chart и series",
+      "decision": "reuse-parameterized",
+      "rationale": "Меню легенды и таблицы данных зарегистрированы, но значения и подписи проверяются на процентной модели.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "DataTableMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A083",
+      "family": "legend",
+      "behavior": "data table отражает текущие серии и форматы",
+      "decision": "reuse-parameterized",
+      "rationale": "Меню легенды и таблицы данных зарегистрированы, но значения и подписи проверяются на процентной модели.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "DataTableMenu"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A090",
+      "family": "annotations",
+      "behavior": "diff arrows разрешают горизонтальную и вертикальную геометрию",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «annotations» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/menus/hundredPercentBarContextMenu.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        },
+        {
+          "file": "src/menus/hundredPercentChartCustomAnnotationsMenus.ts",
+          "symbol": "HundredPercentChartCustomAnnotationsMenus"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A091",
+      "family": "annotations",
+      "behavior": "level/vertical/trend lines привязаны к шкалам и данным",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «annotations» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/menus/hundredPercentBarContextMenu.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        },
+        {
+          "file": "src/menus/hundredPercentChartCustomAnnotationsMenus.ts",
+          "symbol": "HundredPercentChartCustomAnnotationsMenus"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A092",
+      "family": "annotations",
+      "behavior": "gap и connector вычисляются из выбранных элементов",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «annotations» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/menus/hundredPercentBarContextMenu.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        },
+        {
+          "file": "src/menus/hundredPercentChartCustomAnnotationsMenus.ts",
+          "symbol": "HundredPercentChartCustomAnnotationsMenus"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A093",
+      "family": "annotations",
+      "behavior": "edit/move/style сохраняют идентичность аннотации",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «annotations» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/menus/hundredPercentBarContextMenu.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        },
+        {
+          "file": "src/menus/hundredPercentChartCustomAnnotationsMenus.ts",
+          "symbol": "HundredPercentChartCustomAnnotationsMenus"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A094",
+      "family": "annotations",
+      "behavior": "delete через menu/key и undo/redo восстанавливает сериализуемое состояние",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «annotations» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/menus/hundredPercentBarContextMenu.ts",
+          "symbol": "HundredPercentBarContextMenu"
+        },
+        {
+          "file": "src/menus/hundredPercentChartCustomAnnotationsMenus.ts",
+          "symbol": "HundredPercentChartCustomAnnotationsMenus"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A100",
+      "family": "links",
+      "behavior": "локальный XLSX создаёт link и импортирует выбранный range",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A101",
+      "family": "links",
+      "behavior": "открытая таблица Р-7 является отдельным входным каналом",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A147",
+      "family": "links",
+      "behavior": "открытая книга Microsoft Excel передаёт выбранный диапазон и формат ячеек",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A102",
+      "family": "links",
+      "behavior": "update сравнивает hash значений и форматов",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A103",
+      "family": "links",
+      "behavior": "смена пути сохраняет диапазон либо откатывается при ошибке",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "negative"
+      ],
+      "knownFailureCriteria": [
+        "persistence"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A104",
+      "family": "links",
+      "behavior": "missing file/sheet/corrupted source получают приоритетный status и допускают recovery",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A105",
+      "family": "links",
+      "behavior": "break удаляет зависимость, restore создаёт новую проверяемую связь",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "persistence"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A106",
+      "family": "links",
+      "behavior": "числовые форматы Excel видны в редакторе данных после restart",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart",
+        "negative"
+      ],
+      "knownFailureCriteria": [
+        "restart"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A107",
+      "family": "links",
+      "behavior": "формула показывается результатом в ячейке и выражением в formula bar",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "runtime",
+        "persistence"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A108",
+      "family": "links",
+      "behavior": "поддерживаемая импортированная формула сохраняется как формула",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [
+        "runtime",
+        "persistence"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A109",
+      "family": "links",
+      "behavior": "неподдерживаемая импортированная формула заменяется вычисленным значением",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A110",
+      "family": "links",
+      "behavior": "ручная неизвестная формула отображает #NAME? до сохранения",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A111",
+      "family": "links",
+      "behavior": "пустой выбранный диапазон сохраняется и допускает восстановление непустого",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "negative"
+      ],
+      "knownFailureCriteria": [
+        "runtime"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A112",
+      "family": "links",
+      "behavior": "при вводе поддерживаемой функции видна подсказка с описанием и аргументами",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime"
+      ],
+      "knownFailureCriteria": [
+        "runtime"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A113",
+      "family": "links",
+      "behavior": "ручная неизвестная формула сохраняет исходное выражение после reopen и restart",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "negative",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "negative",
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A114",
+      "family": "links",
+      "behavior": "integer Excel format #,##0 сохраняется после reopen и restart",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [
+        "restart"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A115",
+      "family": "links",
+      "behavior": "импорт процента применяет утверждённый контракт точности raw value",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A116",
+      "family": "links",
+      "behavior": "изменение фона ячейки входит в hash и инициирует update привязки",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [
+        "runtime"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A117",
+      "family": "links",
+      "behavior": "decimal Excel format #,##0.00 сохраняется после reopen и restart",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "persistence",
+        "restart"
+      ],
+      "knownFailureCriteria": [
+        "restart"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A120",
+      "family": "workflow",
+      "behavior": "save сериализует модель, reopen выполняет restore/resolve",
+      "decision": "reuse-parameterized",
+      "rationale": "Жизненный цикл общий, но чтение сохранённого состояния должно подтверждать тип 100percent и его специальные поля.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/base/chartJSChartDataBase.ts",
+          "symbol": "useTotalDataRow"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A121",
+      "family": "workflow",
+      "behavior": "close without save не переносит неподтверждённое изменение",
+      "decision": "reuse-parameterized",
+      "rationale": "Жизненный цикл общий, но чтение сохранённого состояния должно подтверждать тип 100percent и его специальные поля.",
+      "requiredCriteria": [
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "negative",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/base/chartJSChartDataBase.ts",
+          "symbol": "useTotalDataRow"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A122",
+      "family": "workflow",
+      "behavior": "undo/redo восстанавливает наблюдаемое состояние и таблицу",
+      "decision": "reuse-parameterized",
+      "rationale": "Жизненный цикл общий, но чтение сохранённого состояния должно подтверждать тип 100percent и его специальные поля.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/base/chartJSChartDataBase.ts",
+          "symbol": "useTotalDataRow"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A123",
+      "family": "workflow",
+      "behavior": "аварийное завершение процесса не выдаёт неподтверждённое состояние за сохранённое",
+      "decision": "reuse-parameterized",
+      "rationale": "Жизненный цикл общий, но чтение сохранённого состояния должно подтверждать тип 100percent и его специальные поля.",
+      "requiredCriteria": [
+        "runtime",
+        "restart",
+        "negative",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "restart",
+        "negative",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/base/chartJSChartDataBase.ts",
+          "symbol": "useTotalDataRow"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A124",
+      "family": "workflow",
+      "behavior": "legacy rounding мигрирует без visual drift",
+      "decision": "reuse-parameterized",
+      "rationale": "Жизненный цикл общий, но чтение сохранённого состояния должно подтверждать тип 100percent и его специальные поля.",
+      "requiredCriteria": [
+        "migration",
+        "runtime",
+        "persistence",
+        "visual"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/base/chartJSChartDataBase.ts",
+          "symbol": "useTotalDataRow"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A130",
+      "family": "license",
+      "behavior": "FREE экспорт содержит watermark",
+      "decision": "reuse-parameterized",
+      "rationale": "Ролевая логика общая, но изображение и сохранённая диаграмма требуют отдельного эталона этого типа.",
+      "requiredCriteria": [
+        "runtime",
+        "role",
+        "visual",
+        "persistence"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "role",
+        "visual",
+        "persistence"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A131",
+      "family": "license",
+      "behavior": "BUSINESS нормализуется в ENTERPRISE",
+      "decision": "reuse-parameterized",
+      "rationale": "Ролевая логика общая, но изображение и сохранённая диаграмма требуют отдельного эталона этого типа.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A132",
+      "family": "license",
+      "behavior": "ENTERPRISE экспорт не содержит FREE watermark",
+      "decision": "reuse-parameterized",
+      "rationale": "Ролевая логика общая, но изображение и сохранённая диаграмма требуют отдельного эталона этого типа.",
+      "requiredCriteria": [
+        "runtime",
+        "role",
+        "visual",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A133",
+      "family": "license",
+      "behavior": "деактивация переводит ENTERPRISE в FREE в открытой и новой сессии",
+      "decision": "reuse-parameterized",
+      "rationale": "Ролевая логика общая, но изображение и сохранённая диаграмма требуют отдельного эталона этого типа.",
+      "requiredCriteria": [
+        "runtime",
+        "role",
+        "visual",
+        "restart",
+        "negative"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A134",
+      "family": "license",
+      "behavior": "истёкшая лицензия запрещает ENTERPRISE состояние",
+      "decision": "reuse-parameterized",
+      "rationale": "Ролевая логика общая, но изображение и сохранённая диаграмма требуют отдельного эталона этого типа.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "role",
+        "negative",
+        "restart"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A135",
+      "family": "license",
+      "behavior": "успешно активированная однодневная ENTERPRISE-лицензия сохраняется после полного перезапуска Р-7 до истечения срока",
+      "decision": "reuse-parameterized",
+      "rationale": "Ролевая логика общая, но изображение и сохранённая диаграмма требуют отдельного эталона этого типа.",
+      "requiredCriteria": [
+        "runtime",
+        "persistence",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A136",
+      "family": "license",
+      "behavior": "отклонённый невалидный ключ не создаёт частичное ENTERPRISE-состояние и после полного перезапуска сохраняет FREE",
+      "decision": "reuse-parameterized",
+      "rationale": "Ролевая логика общая, но изображение и сохранённая диаграмма требуют отдельного эталона этого типа.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "negative",
+        "persistence",
+        "restart",
+        "role"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A140",
+      "family": "visual",
+      "behavior": "каноническая FREE диаграмма совпадает с утверждённым pixel baseline",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «visual» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "visual",
+        "restart"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A141",
+      "family": "visual",
+      "behavior": "negative/zero/long labels не обрезаются и не перекрываются",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «visual» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "negative",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "visual",
+        "negative",
+        "restart"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A142",
+      "family": "visual",
+      "behavior": "axes/legend/table composition стабильна после restart",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «visual» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "restart"
+      ],
+      "automatedCriteria": [
+        "runtime",
+        "visual",
+        "restart"
+      ],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A143",
+      "family": "visual",
+      "behavior": "каноническая ENTERPRISE диаграмма совпадает с утверждённым pixel baseline без FREE watermark",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «visual» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A144",
+      "family": "visual",
+      "behavior": "ENTERPRISE negative/zero/long labels сохраняют пользовательскую геометрию после restart",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «visual» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "negative",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A145",
+      "family": "visual",
+      "behavior": "ENTERPRISE axes/legend/table composition стабильна после restart",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «visual» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "runtime",
+        "visual",
+        "restart",
+        "role"
+      ],
+      "automatedCriteria": [],
+      "knownFailureCriteria": [],
+      "percentSourceEvidence": [
+        {
+          "file": "src/controllers/chart/bar/hundredPercentBarChartController.ts",
+          "symbol": "HundredPercentBarChartController"
+        }
+      ]
+    },
+    {
+      "sourceRuleId": "BAR-A146",
+      "family": "links",
+      "behavior": "после ручного ввода поддерживаемой формулы ячейка перерисовывается вычисленным результатом",
+      "decision": "new-oracle",
+      "rationale": "Общий пользовательский поток можно переиспользовать, но семейство «links» меняет данные, подписи или геометрию; требуется отдельный ожидаемый результат.",
+      "requiredCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart",
+        "visual"
+      ],
+      "automatedCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart",
+        "visual"
+      ],
+      "knownFailureCriteria": [
+        "decision",
+        "runtime",
+        "persistence",
+        "restart",
+        "visual"
+      ],
+      "percentSourceEvidence": [
+        {
+          "file": "src/chartsData/adapters/hundredPercentChartSpreadsheetAdapter.ts",
+          "symbol": "HundredPercentChartSpreadsheetAdapter"
+        }
+      ]
+    }
+  ]
+}

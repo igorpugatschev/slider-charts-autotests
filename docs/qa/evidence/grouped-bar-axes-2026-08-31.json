@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "automationCommitBeforeChange": "8be6af776fabbca99c4c53a8b10df9ea48a31bef",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "command": "npm run test:r7:grouped-bar:axes",
+  "result": "PASS",
+  "rules": {
+    "BAR-A070": {
+      "result": "PASS",
+      "userOracle": "Обе шкалы независимо скрываются и восстанавливаются; шкала категорий переносится на противоположную сторону без изменения данных.",
+      "transition": "создание → скрытие/восстановление → перенос → сохранение → закрытие Р-7 → новый запуск → повторное открытие",
+      "manifest": "artifacts/groupedBar-axis-visibility-1788155885757.json",
+      "presentation": "artifacts/groupedBar-axis-visibility-1788155885757.pptx",
+      "presentationSha256": "5A87C1B280E94FFE7C35A5BB14BBD68CB6CF1044A1961BA6D1C9568E5A7A1A19"
+    },
+    "BAR-A071": {
+      "result": "PASS",
+      "userOracle": "Ручные границы и шаг создают ожидаемые деления; сброс возвращает автоматический диапазон; исходные данные не меняются.",
+      "transition": "автоматически → 0..100 с шагом 20 → -25..125 с шагом 25 → автоматически → сохранение → новый запуск",
+      "manifest": "artifacts/groupedBar-scale-range-1788155954891.json",
+      "presentation": "artifacts/groupedBar-scale-range-1788155954891.pptx",
+      "presentationSha256": "A0E18F87333370A566106CDC6EA2BE62EAD34918E26111C1ECA0651AB339AA34"
+    },
+    "BAR-A073": {
+      "result": "PASS",
+      "userOracle": "Отключение разных направлений сетки даёт два различимых рисунка диаграммы до сохранения и после нового запуска.",
+      "supportingReadback": "Сохранённая модель независимо подтверждает противоположные значения видимости сеток категорий и значений.",
+      "manifest": "artifacts/groupedBar-grid-1788156116615.json",
+      "presentation": "artifacts/groupedBar-grid-1788156116615.pptx",
+      "presentationSha256": "533860992FE02E51507E5EEBFE0813C4CE7887632FBEF677300288583856C642"
+    }
+  },
+  "testInfrastructureFindings": [
+    "После создания диаграммы стартовые демонстрационные данные могут завершить загрузку позже первого вызова записи; тест ограниченно повторяет запись до подтверждения в компактном листе.",
+    "Побайтовое сравнение изображений между разными процессами Р-7 нестабильно; сохранение подтверждается моделью, а видимый результат сравнивается между двумя состояниями внутри одного процесса."
+  ],
+  "processCleanup": "PASS"
+}

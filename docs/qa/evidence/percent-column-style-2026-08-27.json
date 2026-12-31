@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-08-27T12:26:00+07:00",
+  "chartType": "100percent",
+  "chartName": "100% гистограмма с накоплением",
+  "status": "PASS",
+  "rules": {
+    "BAR-A053": ["decision", "runtime", "persistence"],
+    "BAR-A054": ["decision", "runtime", "persistence"],
+    "BAR-A056": ["decision", "runtime", "persistence"]
+  },
+  "testDesign": {
+    "primaryLayer": "Windows E2E",
+    "model": "переходы состояний для каждого свойства на отдельном слайде",
+    "sequence": [
+      "исходное значение",
+      "значение A",
+      "значение B",
+      "сброс",
+      "отмена",
+      "повтор",
+      "сохраняемое значение",
+      "полный перезапуск Р-7",
+      "повторное открытие"
+    ],
+    "independentOracles": [
+      "видимое изменение изображения",
+      "неизменность данных при изменении ширины",
+      "сохранённая OLE-модель",
+      "восстановленное состояние после нового запуска"
+    ]
+  },
+  "confirmedBehavior": [
+    "обводка применяет два разных стиля, отключение и пользовательский цвет",
+    "тень переключается между мягкой, обычной и отключённой",
+    "ширина 0.3 и 0.8 меняет изображение, но не значения компактного листа",
+    "ненулевые итоговые состояния трёх свойств сохраняются после полного перезапуска"
+  ],
+  "runtimeArtifacts": [
+    {
+      "path": "artifacts/100percent-column-style-reuse-1787808209575.json",
+      "sha256": "D5B556927468364ACB5CB16C241E43BE6AE22FB53C8AE87315ADC2A52123293B"
+    },
+    {
+      "path": "artifacts/100percent-column-style-reuse-1787808209575.pptx",
+      "sha256": "B7576D263D9C7E11234B9AE0D0CBE2751FAD80121B9D3237C0EF09E9CE965DBC"
+    }
+  ],
+  "research": {
+    "sourceFlow": "HundredPercentBarContextMenu -> BarContextMenu -> setSegmentOptions -> dataset options -> Chart.js",
+    "socraticode": "TOOL_UNAVAILABLE: два поиска не ответили за 15 секунд до и после перезапуска Qdrant",
+    "fallbackReason": "точечное чтение связанных исходников и актуального каталога"
+  }
+}

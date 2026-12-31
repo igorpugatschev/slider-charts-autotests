@@ -1,0 +1,91 @@
+{
+  "chartType": "100percent",
+  "chartName": "100% гистограмма с накоплением",
+  "role": "ROLE_INDEPENDENT",
+  "result": "PASS_WITH_EXPECTED_FAILURE",
+  "sourceRules": ["BAR-A036", "BAR-A037", "BAR-A038"],
+  "oracles": [
+    "Радиус рассчитывается независимо от внутренних полей продукта по фактической ширине и высоте применимого сегмента.",
+    "Для всех столбцов общий предел равен наименьшему общему геометрическому пределу.",
+    "Для части столбцов опорный предел равен наибольшему пределу выбранных столбцов, а каждый столбец ограничен собственной геометрией.",
+    "После сохранения и повторного открытия выбранные столбцы сохраняют одинаковое пользовательское значение шкалы при двух последовательных открытиях."
+  ],
+  "percentScale": {
+    "values": [0, 1, 20, 39, 40, 41, 50, 60, 70, 80, 90, 99, 100],
+    "observedRadii": [
+      0,
+      0.1953644859813084,
+      3.907289719626168,
+      7.619214953271028,
+      7.814579439252336,
+      8.009943925233644,
+      9.76822429906542,
+      11.721869158878503,
+      13.675514018691588,
+      15.629158878504672,
+      17.582803738317754,
+      19.34108411214953,
+      19.53644859813084
+    ],
+    "violations": [],
+    "reopenedControl": { "min": 0, "max": 100, "value": 100 }
+  },
+  "selection": {
+    "availableColumnLimits": {
+      "0:": 39.367231638418076,
+      "1:": 96.0948459777832,
+      "2:": 94.2313559322034,
+      "3:": 96.0948459777832
+    },
+    "scenarios": [
+      {
+        "name": "все столбцы",
+        "selected": ["0:", "1:", "2:", "3:"],
+        "appliedPercent": 100,
+        "firstReopenPercent": 100,
+        "secondReopenPercent": 100,
+        "result": "PASS"
+      },
+      {
+        "name": "один столбец",
+        "selected": ["3:"],
+        "appliedPercent": 100,
+        "firstReopenPercent": 16.1,
+        "secondReopenPercent": 16.1,
+        "result": "EXPECTED_FAILURE_AFTER_RESTART"
+      },
+      {
+        "name": "часть столбцов",
+        "selected": ["2:", "3:"],
+        "appliedPercent": 100,
+        "firstReopenPercent": 16.1,
+        "secondReopenPercent": 16.1,
+        "result": "EXPECTED_FAILURE_AFTER_RESTART"
+      }
+    ],
+    "persistenceDefect": "BUG-R7-BAR-019: после перезапуска все столбцы получают общий ненулевой радиус"
+  },
+  "commands": [
+    "SLIDER_ROUNDING_TYPES=100percent SLIDER_ROUNDING_PHASE=current SLIDER_ROUNDING_MATRIX=default npm run test:r7:rounding",
+    "SLIDER_ROUNDING_TYPES=100percent npm run test:r7:rounding-selection"
+  ],
+  "runtimeArtifacts": [
+    {
+      "path": "artifacts/bar-rounded-default-1787804562980.json",
+      "sha256": "7AE3175026E58E6F99FE885115189AF7879D74C83CFCC50F31BF0F10E45C015E"
+    },
+    {
+      "path": "artifacts/bar-rounded-default-1787804562980.pptx",
+      "sha256": "5F67C03B5DCFDBBCB5DFC47F2833C279C38DE0164569D21B57BC330697888ED6"
+    },
+    {
+      "path": "artifacts/100percent-rounded-selection-1787804645281.json",
+      "sha256": "18B189F099E5388531359CA2CEF9FAE686F6B38A8D930621442A7313B794DD80"
+    },
+    {
+      "path": "artifacts/100percent-rounded-selection-1787804645281.pptx",
+      "sha256": "CC3E4BB9AB76991507C70221FADB4B851F76F648ACDBB42B8B2D159143E10E40"
+    }
+  ],
+  "processCleanup": "PASS"
+}

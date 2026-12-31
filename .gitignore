@@ -1,0 +1,21 @@
+node_modules/
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+coverage/
+artifacts/
+.reports/
+.local/
+.env
+.env.*
+!.env.example
+*.log
+
+# Локальный bytecode технических Python helpers
+__pycache__/
+*.pyc
+.metrics/
+
+# Инструменты и кэши устанавливаются проектным bootstrap по lock
+tools/quality/

@@ -1,0 +1,17 @@
+{
+  "правило": "BAR-A106",
+  "диаграмма": "100% гистограмма с накоплением",
+  "команда": "npm run test:r7:percent:xlsx-format-matrix",
+  "классов": 12,
+  "прошло_полностью": 10,
+  "ожидаемое_падение": [
+    "#,##0 после полного перезапуска",
+    "#,##0.00 после полного перезапуска"
+  ],
+  "дефект": "BUG-R7-BAR-026",
+  "manifest": "artifacts/100percent-xlsx-format-matrix-1787831680146.json",
+  "manifest_sha256": "55211375BCD22BC0891BBFF4E9CABCD9150401A6B38D7752D4DD6C108DDDB916",
+  "presentation": "artifacts/100percent-xlsx-format-matrix-1787831680146.pptx",
+  "presentation_sha256": "BB7F5EB390962D899FE9F9C83253B8549AA2A6D2F6182741CB61C2F14B5EBB4C",
+  "socraticode": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

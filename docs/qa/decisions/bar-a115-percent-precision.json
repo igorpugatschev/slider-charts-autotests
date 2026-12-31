@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "ruleId": "BAR-A115",
+  "status": "approved",
+  "contract": "preserve-source-raw-value",
+  "expectedRawValue": 0.12345,
+  "approvedByRole": "accepted-product-contract",
+  "approvedAt": "2026-08-24T09:00:00.000Z",
+  "evidence": "Подтверждённая модель компактного Excel-подобного листа SliderDiagram; Microsoft Excel number formats change display, not the underlying value; SheetJS XLSX cell.v is raw value, cell.z format, cell.w derived formatted text.",
+  "sourceInput": {
+    "rawValue": 0.12345,
+    "display": "12.35%",
+    "format": "0.00%"
+  },
+  "sourceCharacterization": "xlsxToCellObject пересчитывает raw value из display value для процентного формата",
+  "runtimeObservations": [
+    "display и format сохраняются",
+    "raw value после импорта не совпадает с исходным XLSX"
+  ],
+  "currentBuildObservation": {
+    "pluginTreeSha256": "F2E9D8127CF9024E8EA5623B984672D824FC7763A0C8384095A73892E814F663",
+    "actualRawValue": 0.125,
+    "display": "12,35%",
+    "format": "0.00%",
+    "phases": ["import", "ole-reopen", "process-restart"],
+    "runtimeManifest": "artifacts/bar-xlsx-format-matrix-1787562046121.json",
+    "runtimeManifestSha256": "09E21DCD2A896C328887BA3F348488796B3E7DD9312CEAFEA2C24FD138FF408E",
+    "presentationSha256": "E13F3D7F3ABC52B9067F5A14D71C1B1D3D0329686256327C7675200EE232AC2F"
+  },
+  "decisionRequired": [
+    {
+      "contract": "preserve-source-raw-value",
+      "expectedRawValue": 0.12345
+    },
+    {
+      "contract": "quantize-to-displayed-value",
+      "expectedRawValue": 0.1235
+    }
+  ],
+  "verdict": "Исходный raw value XLSX должен сохраняться независимо от отображаемой точности. Текущее 0.125 является дефектом."
+}

@@ -1,0 +1,19 @@
+{
+  "правило": "BAR-A107",
+  "диаграмма": "100% гистограмма с накоплением",
+  "команда": "npm run test:r7:percent:formulas",
+  "результат": "ожидаемое падение по BUG-R7-BAR-024",
+  "подтверждено": [
+    "=10+5-7 вычисляется в 8",
+    "=СУММ(10,5; 9,5) вычисляется в 20",
+    "строка формул сохраняет исходные выражения после OLE reopen и перезапуска"
+  ],
+  "дефект": "видимая ячейка показывает прежнее значение вместо результата",
+  "повторно_проверено": "2026-08-28",
+  "критерии": ["decision", "runtime", "persistence", "restart", "visual"],
+  "manifest": "artifacts/100percent-formulas-1787897764438.json",
+  "manifest_sha256": "E6256B977D17ABDD7FFDD637A09A54AF5DA5D1A7CFD992E1D232139DADFB0667",
+  "presentation": "artifacts/100percent-formulas-1787897764438.pptx",
+  "presentation_sha256": "D9F488A63319F10427230633C021926DF4E38D04B7D0D3E8B599E9BE4793568E",
+  "socraticode": "green; linked search выполнен"
+}

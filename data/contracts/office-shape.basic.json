@@ -1,0 +1,12 @@
+{
+  "ShapeName": "Slider Diagram 1",
+  "ParentIndex": 1,
+  "Width": 300,
+  "Height": 200,
+  "Left": 10,
+  "Top": 20,
+  "Background": "#ffffff",
+  "Theme": {
+    "accent1": "#1f77b4"
+  }
+}

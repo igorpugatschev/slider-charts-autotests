@@ -1,0 +1,32 @@
+{
+  "rule_id": "BAR-A116",
+  "chart_type": "100% гистограмма с накоплением",
+  "input_classes": ["без изменений", "изменён только цвет", "изменено значение"],
+  "hashes": {
+    "initial": "42f43287d2eefb1814f29af84fb2fee4d77c4db80f517fec77b245da6e4d00b1",
+    "color_only": "1c00edca7f6955e225f06636b4ed20cbf050177cce20b56d276e50cb21e43ea0",
+    "value_change": "21945b4b91b4b883a01ff010c790be70060ab33b9dc2d4fbc55c5f6f2d333bf7",
+    "after_restart": "21945b4b91b4b883a01ff010c790be70060ab33b9dc2d4fbc55c5f6f2d333bf7"
+  },
+  "criteria": {
+    "выбор_ветви": "PASS",
+    "немедленное_обновление": "EXPECTED_FAILURE",
+    "сохранение": "PASS",
+    "полный_перезапуск": "PASS"
+  },
+  "failures": [
+    "новый цвет не появляется в открытом редакторе",
+    "новое значение не появляется в открытом редакторе",
+    "новый фон не появляется вместе с новым значением"
+  ],
+  "bug": "BUG-R7-BAR-022",
+  "manifest": {
+    "path": "artifacts/100percent-xlsx-color-hash-1787834948913.json",
+    "sha256": "D4822EE09CDB7AF4FE5920164F90D81056FC48422CE11FA9A1F9743D1DB8988D"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-xlsx-color-hash-1787834948913.pptx",
+    "sha256": "0D9810CD95C2E7C3C13DE88544CC250AA11616AB481BD6F3214118623447B5FD"
+  },
+  "fallback_reason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

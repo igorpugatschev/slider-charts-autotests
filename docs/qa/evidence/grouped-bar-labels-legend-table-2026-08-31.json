@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "automationCommitBeforeChange": "9c021029bfce6e6ea3e344a3abd36bf05fdc4da0",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "presentationSha256": "6E69AF0CEA598125B8FDAF951AE117EEA39CABA13B35EABE31D8C23564433D90",
+  "command": "npm run test:r7:grouped-bar:labels-legend-table",
+  "result": "EXPECTED_FAILURE",
+  "rules": {
+    "BAR-A061": {
+      "result": "EXPECTED_FAILURE",
+      "input": [25.12, 40, 74.88, 60],
+      "expectedVisibleLabels": ["25,12", "40,00", "74,88", "60,00"],
+      "actualVisibleLabelsBeforeRestart": ["25", "40", "60", "75"],
+      "actualVisibleLabelsAfterRestart": ["25", "40", "60", "75"],
+      "defect": "BUG-R7-GROUPED-002"
+    },
+    "BAR-A080": {
+      "result": "PASS",
+      "legendItems": ["План", "Факт"],
+      "position": "bottom",
+      "align": "end",
+      "font": "Arial 16 bold italic"
+    },
+    "BAR-A081": {
+      "result": "PASS",
+      "transition": "visible -> hidden -> restored -> save -> restart -> restored",
+      "sourceDataUnchanged": true
+    },
+    "BAR-A083": {
+      "result": "PASS",
+      "sourceFormat": "#,##0.00",
+      "visibleExample": "1 234,57",
+      "preservedAfterRestart": true
+    }
+  },
+  "processCleanup": "PASS"
+}

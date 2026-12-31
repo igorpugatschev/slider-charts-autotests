@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "notices": [
+    {
+      "id": "R7_REGISTRATION_WARNING",
+      "platforms": ["windows", "linux"],
+      "title": "Р7-Офис",
+      "message": "Приложение не зарегистрировано. Вы не можете дальше использовать приложение.",
+      "button": "OK",
+      "action": "acknowledge-and-continue",
+      "comparison": "trim-and-collapse-whitespace; case-sensitive",
+      "basis": "Прямое указание пользователя и снимок предупреждения 29.10.2026; применимо к Р-7 Windows и Linux. Проверка PID, владельца окна и кнопки выполняется адаптером ОС."
+    }
+  ]
+}

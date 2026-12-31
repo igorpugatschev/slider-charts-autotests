@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "rules": {
+    "BAR-A106": {
+      "result": "EXPECTED_FAILURE",
+      "passedCriteria": ["decision", "runtime", "negative"],
+      "failedCriteria": ["persistence", "restart"],
+      "bug": "BUG-R7-BAR-026",
+      "actual": "После повторного открытия теряются integer, decimal-2 и percent-2; остальные классы матрицы сохраняются."
+    },
+    "BAR-A108": {
+      "result": "EXPECTED_FAILURE",
+      "failedCriteria": ["decision", "runtime", "persistence"],
+      "bug": "BUG-R7-BAR-027",
+      "actual": "Результаты 8, 15 и 15 видны, но строка формул содержит числа вместо исходных выражений до и после нового запуска."
+    }
+  },
+  "artifacts": {
+    "formatsManifest": "artifacts/groupedBar-xlsx-format-matrix-1788174938968.json",
+    "formatsPresentation": "artifacts/groupedBar-xlsx-format-matrix-1788174938968.pptx",
+    "formatsPresentationSha256": "A29578A9D9B79CB04268B00315648998FB6765DA8181893F7AF4EFF46A0352A6",
+    "formulasManifest": "artifacts/groupedBar-xlsx-formulas-1788174896430.json",
+    "formulasPresentation": "artifacts/groupedBar-xlsx-formulas-1788174896430.pptx",
+    "formulasPresentationSha256": "12F2754039BE871B4BA51A711A4ED0C3631D4ECD71A734FC5A44C2B93FCCB3F3"
+  },
+  "processCleanup": "PASS"
+}

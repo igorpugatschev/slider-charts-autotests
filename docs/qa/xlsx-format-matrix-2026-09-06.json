@@ -1,0 +1,655 @@
+{
+  "date": "2026-09-06",
+  "package_version": "11.0.1",
+  "package_sha256": "5EA4DEF028783017D927AA5FF7F4EE28877D4B639E709A7243D1E7BA4A789A45",
+  "product_verdict": null,
+  "classification": "Технические расхождения требуют пользовательского подтверждения",
+  "test": "tests/r7-desktop/bar-xlsx-number-format-matrix.spec.ts",
+  "test_sha256": "27d9a4cc1b2a879c3ee99a7e0f89aa06eb17c69f09605907c330fff5ac237f51",
+  "driver_sha256": "f4426ba3e220f50b06f19df3d2f739c068f70279e448d766d4f6bcd280c19d2d",
+  "artifact": "artifacts/bar-xlsx-format-matrix-1788689891667.json",
+  "artifact_sha256": "b57cc73e1a28c7c5de34c879742c9809f3ffe6d80bdaea4595f5d7a5282c37ea",
+  "presentation": "artifacts/bar-xlsx-format-matrix-1788689891667.pptx",
+  "presentation_sha256": "fd71364e84a36edf624510840c7eeab52d03760edf6ef5166c355621147019c3",
+  "import_route": "product-preview-and-merge-buttons",
+  "file_dialog_automated": false,
+  "selection": "API листа",
+  "cases": [
+    {
+      "id": "bar.xlsx.number-format.general",
+      "slide": 1,
+      "sheet": "General",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1234,567",
+            "format": "General",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1234,567",
+            "format": "General",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1234,567",
+            "format": "General",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.integer",
+      "slide": 2,
+      "sheet": "Integer",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1 235",
+            "format": "#,##0",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1 235",
+            "format": "#,##0",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1 235",
+            "format": "#,##0",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.decimal-2",
+      "slide": 3,
+      "sheet": "Decimal2",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1 234,57",
+            "format": "#,##0.00",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1 234,57",
+            "format": "#,##0.00",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.567,
+            "display": "1 234,57",
+            "format": "#,##0.00",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.percent-2",
+      "slide": 4,
+      "sheet": "Percent2",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 0.12345,
+            "display": "12,35%",
+            "format": "0.00%",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 0.12345,
+            "display": "12,35%",
+            "format": "0.00%",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 0.12345,
+            "display": "12,35%",
+            "format": "0.00%",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.currency",
+      "slide": 5,
+      "sheet": "Currency",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.5,
+            "display": "$1 234,50",
+            "format": "\"$\"#,##0.00",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.5,
+            "display": "$1 234,50",
+            "format": "\"$\"#,##0.00",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234.5,
+            "display": "$1 234,50",
+            "format": "\"$\"#,##0.00",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.negative",
+      "slide": 6,
+      "sheet": "Negative",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": false,
+          "value": true,
+          "display": true,
+          "format": false,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": -1234.5,
+            "display": "-1 234,50",
+            "format": "#,##0.00",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": false,
+          "value": true,
+          "display": true,
+          "format": false,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": -1234.5,
+            "display": "-1 234,50",
+            "format": "#,##0.00",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": false,
+          "value": true,
+          "display": true,
+          "format": false,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": -1234.5,
+            "display": "-1 234,50",
+            "format": "#,##0.00",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.date",
+      "slide": 7,
+      "sheet": "Date",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 46247,
+            "display": "2026-08-13",
+            "format": "yyyy-mm-dd",
+            "type": "d"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 46247,
+            "display": "2026-08-13",
+            "format": "yyyy-mm-dd",
+            "type": "d"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 46247,
+            "display": "2026-08-13",
+            "format": "yyyy-mm-dd",
+            "type": "d"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.time",
+      "slide": 8,
+      "sheet": "Time",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": false,
+          "value": false,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1.524259270834591,
+            "display": "12:34:56",
+            "format": "hh:mm:ss",
+            "type": "d"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": false,
+          "value": false,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1.524259270834591,
+            "display": "12:34:56",
+            "format": "hh:mm:ss",
+            "type": "d"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": false,
+          "value": false,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1.524259270834591,
+            "display": "12:34:56",
+            "format": "hh:mm:ss",
+            "type": "d"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.scientific",
+      "slide": 9,
+      "sheet": "Scientific",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234567,
+            "display": "1,23E+06",
+            "format": "0.00E+00",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234567,
+            "display": "1,23E+06",
+            "format": "0.00E+00",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 1234567,
+            "display": "1,23E+06",
+            "format": "0.00E+00",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.custom-unit",
+      "slide": 10,
+      "sheet": "Custom",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 42.25,
+            "display": "42,3 ед.",
+            "format": "0.0 \"ед.\"",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 42.25,
+            "display": "42,3 ед.",
+            "format": "0.0 \"ед.\"",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 42.25,
+            "display": "42,3 ед.",
+            "format": "0.0 \"ед.\"",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.zero-hidden",
+      "slide": 11,
+      "sheet": "ZeroBlank",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 0,
+            "display": "",
+            "format": "0.00;-0.00;;@",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 0,
+            "display": "",
+            "format": "0.00;-0.00;;@",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 2,
+            "value": 0,
+            "display": "",
+            "format": "0.00;-0.00;;@",
+            "type": "n"
+          }
+        }
+      }
+    },
+    {
+      "id": "bar.xlsx.number-format.blank-cell",
+      "slide": 12,
+      "sheet": "Blank",
+      "range": "A1:D4",
+      "stages": {
+        "editorAfterImport": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 3,
+            "value": 7,
+            "display": "7",
+            "format": "General",
+            "type": "n"
+          }
+        },
+        "editorAfterOleReopen": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 3,
+            "value": 7,
+            "display": "7",
+            "format": "General",
+            "type": "n"
+          }
+        },
+        "reopenedAfterProcessRestart": {
+          "matched": true,
+          "value": true,
+          "display": true,
+          "format": true,
+          "type": true,
+          "sample": {
+            "row": 2,
+            "column": 3,
+            "value": 7,
+            "display": "7",
+            "format": "General",
+            "type": "n"
+          }
+        }
+      }
+    }
+  ]
+}

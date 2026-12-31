@@ -1,0 +1,7 @@
+scripts/linux/verify-29150-redos.sh text eol=lf
+data/** text=auto eol=lf
+data/**/*.xlsx binary
+data/**/*.pptx binary
+data/**/*.eot binary
+data/**/*.zip binary
+data/**/*.png binary

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "concurrency": 2,
+  "jobs": [
+    {
+      "id": "framework-unit",
+      "command": "$node",
+      "args": [
+        "--import",
+        "tsx",
+        "scripts/run-test-suite.ts",
+        "--suite",
+        "framework",
+        "--layer",
+        "unit",
+        "--workers",
+        "1"
+      ],
+      "dependsOn": [],
+      "resources": [],
+      "report": "result.json",
+      "reportKind": "architecture",
+      "native": false
+    },
+    {
+      "id": "framework-static-contract",
+      "command": "$node",
+      "args": [
+        "--import",
+        "tsx",
+        "scripts/run-test-suite.ts",
+        "--suite",
+        "framework",
+        "--layer",
+        "static-contract",
+        "--workers",
+        "1"
+      ],
+      "dependsOn": [],
+      "resources": [],
+      "report": "result.json",
+      "reportKind": "architecture",
+      "native": false
+    },
+    {
+      "id": "framework-component-integration",
+      "command": "$node",
+      "args": [
+        "--import",
+        "tsx",
+        "scripts/run-test-suite.ts",
+        "--suite",
+        "framework",
+        "--layer",
+        "component-integration",
+        "--workers",
+        "1"
+      ],
+      "dependsOn": [],
+      "resources": [],
+      "report": "result.json",
+      "reportKind": "architecture",
+      "native": false
+    }
+  ]
+}

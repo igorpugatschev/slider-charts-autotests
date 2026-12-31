@@ -1,0 +1,38 @@
+{
+  "rules": ["BAR-A114", "BAR-A115", "BAR-A117"],
+  "chart_type": "100% гистограмма с накоплением",
+  "results": {
+    "BAR-A114": {
+      "format": "#,##0",
+      "after_ole_reopen": "PASS",
+      "after_process_restart": "EXPECTED_FAILURE: General",
+      "bug": "BUG-R7-BAR-026"
+    },
+    "BAR-A115": {
+      "source_raw_value": 0.12345,
+      "actual_raw_value": 0.125,
+      "display": "12,35%",
+      "format": "0.00%",
+      "after_import": "EXPECTED_FAILURE",
+      "after_ole_reopen": "EXPECTED_FAILURE",
+      "after_process_restart": "EXPECTED_FAILURE",
+      "bug": "BUG-R7-BAR-011"
+    },
+    "BAR-A117": {
+      "format": "#,##0.00",
+      "after_ole_reopen": "PASS",
+      "after_process_restart": "EXPECTED_FAILURE: General",
+      "bug": "BUG-R7-BAR-026"
+    }
+  },
+  "manifest": {
+    "path": "artifacts/100percent-xlsx-format-matrix-1787831680146.json",
+    "sha256": "55211375BCD22BC0891BBFF4E9CABCD9150401A6B38D7752D4DD6C108DDDB916"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-xlsx-format-matrix-1787831680146.pptx",
+    "sha256": "BB7F5EB390962D899FE9F9C83253B8549AA2A6D2F6182741CB61C2F14B5EBB4C"
+  },
+  "oracle": "docs/qa/decisions/bar-a115-percent-precision.json",
+  "fallback_reason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

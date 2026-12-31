@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "automationCommitBeforeEvidence": "b3305c57a7d6055ab4460021a1353ad12b491217",
+  "command": "SLIDER_ROUNDING_TYPES=groupedBar npm run test:r7:rounding-selection",
+  "result": "EXPECTED_FAILURE",
+  "rule": "BAR-A038",
+  "runtime": "PASS: общий, одиночный и частичный выбор дают ожидаемую геометрию; пределы зависят от размеров выбранных столбцов.",
+  "persistence": "EXPECTED_FAILURE: после сохранения и повторного открытия индивидуальный выбор заменяется общим скруглением всех 12 столбцов.",
+  "userOracle": "Выбранные столбцы сохраняют собственные проценты скругления; невыбранные столбцы остаются квадратными, а каждый радиус ограничен собственной геометрией.",
+  "bug": "docs/bugs/BUG-R7-BAR-019-individual-rounding-lost-after-restart.md",
+  "runtimeManifest": "artifacts/groupedBar-rounded-selection-1788160659228.json",
+  "presentation": "artifacts/groupedBar-rounded-selection-1788160659228.pptx",
+  "presentationSha256": "2E969BEA08FA2C5FB7560553E5BF8D4F4C5B365A58DD9A5C881B15F6C4880E48",
+  "processCleanup": "PASS"
+}

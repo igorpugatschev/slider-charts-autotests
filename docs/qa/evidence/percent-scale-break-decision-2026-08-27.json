@@ -1,0 +1,40 @@
+{
+  "дата": "2026-08-27",
+  "диаграмма": "100% гистограмма с накоплением",
+  "правило": "BAR-A074",
+  "проверенные_стороны": [
+    "выбор ветви алгоритма",
+    "работа в приложении",
+    "ошибочный вход",
+    "сохранение и повторный запуск"
+  ],
+  "результат": "PASS",
+  "проверено": [
+    "разрыв разрешён внутри достаточно длинной части шкалы",
+    "видимая длина части шкалы больше трёх размеров шрифта",
+    "разрыв отображается и хранится в модели",
+    "значение за пределами шкалы отвергается",
+    "недопустимый разрыв отсутствует в модели и на диаграмме",
+    "допустимый разрыв восстановлен после полного перезапуска Р-7"
+  ],
+  "runtime_manifest": {
+    "path": "artifacts/100percent-scale-break-decision-1787817919701.json",
+    "sha256": "A1F9C4CA1325A1BD11B562C6705DF93807FB5329901C5B8AA83CD3815287C38C"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-scale-break-decision-1787817919701.pptx",
+    "sha256": "7E61D06DBA51298C2493C35C91F019A00C4F89078692DB28D2CEF6169DAA53F6"
+  },
+  "oracle": "Разрыв можно добавить только в достаточно длинную неразорванную часть шкалы; значение вне шкалы не должно появляться ни в модели, ни на изображении.",
+  "source_research": {
+    "socraticode": "PASS через штатный одноразовый клиент",
+    "index": "slider-charts-core: green, 3176 фрагментов",
+    "evidence": [
+      "slider-charts-core/src/chartjs/scales/customLinearScale.js:isPossibleBreakPosition",
+      "slider-charts-core/src/menus/options/annotations/scaleBreak/createScaleBreakOption.ts:createScaleBreakOption",
+      "slider-charts-core/src/controllers/annotations/scaleBreaksController.ts:scaleBreaksController"
+    ]
+  },
+  "следующее_условие": null,
+  "дефекты": []
+}

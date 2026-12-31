@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-08-31",
+  "chartType": "groupedBar",
+  "userChartName": "Гистограмма с группировкой",
+  "sourceCommit": "efcc782178fbb90de094c9acf5e1edd657532248",
+  "rules": {
+    "BAR-A103": {
+      "result": "EXPECTED_FAILURE",
+      "passedCriteria": ["decision", "runtime", "negative"],
+      "failedCriteria": ["persistence"],
+      "bug": "BUG-R7-BAR-025",
+      "userOracle": "Успешная смена файла сохраняет новый путь при неизменных листе и диапазоне; ошибочная смена не должна заменять последнюю рабочую связь."
+    },
+    "BAR-A104": {
+      "result": "PASS",
+      "verifiedTransitions": [
+        "рабочий источник -> отсутствующий лист -> рабочий источник",
+        "рабочий источник -> повреждённый файл -> рабочий источник",
+        "рабочий источник -> отсутствующий файл -> новый запуск -> восстановленный файл"
+      ],
+      "userOracle": "Ошибка источника не уничтожает последнюю рабочую модель, а восстановление корректного источника возвращает обновляемую связь и данные."
+    },
+    "BAR-A105": {
+      "result": "EXPECTED_FAILURE",
+      "passedCriteria": ["decision", "runtime"],
+      "failedCriteria": ["persistence"],
+      "bug": "BUG-R7-BAR-025",
+      "userOracle": "Разрыв удаляет зависимость без удаления данных; повторный импорт создаёт новую связь, которая должна сохраняться после нового запуска."
+    }
+  },
+  "sourceEvidence": [
+    "src/r7-specific/plugins/data-links-manager/plugin.ts#changeLinksPath",
+    "src/utils/chartDataUtils.ts#updateChartDataFromLink",
+    "src/controllers/dataLinks/chartDataLinksController.ts#ChartDataLinksController",
+    "src/chartsData/base/chartDataBase.ts#ChartDataBase"
+  ],
+  "artifacts": {
+    "pathManifest": "artifacts/groupedBar-link-path-1788172729421.json",
+    "pathPresentation": "artifacts/groupedBar-link-path-1788172729421.pptx",
+    "pathPresentationSha256": "CFAE1479901BBC01EEFA82C5EA792B96A7E7EA13CECC6A44BA1F985F904607EC",
+    "breakRestoreManifest": "artifacts/groupedBar-link-break-restore-1788172682769.json",
+    "breakRestorePresentation": "artifacts/groupedBar-link-break-restore-1788172682769.pptx",
+    "breakRestorePresentationSha256": "414D853A6552164AAA434E22CBE5C07F8FF55883B3D3CE15A6FA72D175849D49",
+    "sourceRecoveryManifest": "artifacts/groupedBar-xlsx-number-formats-1788171118315.json",
+    "sourceRecoveryPresentation": "artifacts/groupedBar-xlsx-number-formats-1788171118315.pptx",
+    "sourceRecoveryPresentationSha256": "B7A1AF436EC46F7E4486C8DBE510777F5A75304139775311E558C8DA66B1F16D"
+  },
+  "processCleanup": "PASS"
+}

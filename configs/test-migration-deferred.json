@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "baseCommit": "a50d378",
+  "reason": "Все261исходных TSspec перенесены; 28mixed/dynamic завершены с совместимыми legacy entrypoints и точной проверкой ID.",
+  "files": []
+}

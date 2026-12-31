@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-08-27T12:12:00+07:00",
+  "chartType": "100percent",
+  "chartName": "100% гистограмма с накоплением",
+  "status": "PASS",
+  "rules": {
+    "BAR-A050": ["decision", "runtime", "persistence"],
+    "BAR-A051": ["decision", "runtime", "visual"],
+    "BAR-A052": ["decision", "runtime", "visual"]
+  },
+  "confirmedBehavior": [
+    "тема, пользовательский цвет и прозрачность применяются и восстанавливаются после полного перезапуска Р-7",
+    "направление градиента подтверждено независимым измерением цвета пикселей для вертикальной и горизонтальной диаграммы",
+    "оба направления штриховки подтверждены повторяемостью и переходами цвета пикселей",
+    "модель заливки до сохранения и после повторного открытия совпадает"
+  ],
+  "runtimeArtifacts": [
+    {
+      "path": "artifacts/100percent-fill-persistence-1787807101768.json",
+      "sha256": "0DE5A17B7FF2E8CE8E692F032CC04137138D796A6B9836B65B61F3EE0BD90CCF"
+    },
+    {
+      "path": "artifacts/100percent-fill-persistence-1787807101768.pptx",
+      "sha256": "9642B3386D0186189E4E06D904EEC338A7DBCFA963C76E0444AA3CCC6BF8B6BB"
+    },
+    {
+      "path": "artifacts/100percent-fill-pixel-oracle-1787807298522.json",
+      "sha256": "2E570142F18E96290AB19C68B23B8474E3AD091BC3F63FD22C42FD77FB5A01BC"
+    },
+    {
+      "path": "artifacts/100percent-fill-pixel-oracle-1787807298522.pptx",
+      "sha256": "252B9CD9791E500E2C79773468730128EEA66B146A974FBBBE3330F974FEFECD"
+    }
+  ],
+  "research": {
+    "socraticode": "TOOL_UNAVAILABLE: Qdrant и Ollama перезапущены, health green, но поиск MCP не ответил за 15 секунд",
+    "fallback": "точечное чтение ранее найденных исходников и действующих автотестов"
+  }
+}

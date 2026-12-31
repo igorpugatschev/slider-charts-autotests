@@ -1,0 +1,24 @@
+{
+  "ruleId": "BAR-A094",
+  "chartType": "100% гистограмма с накоплением",
+  "chartTypeId": "100percent",
+  "criteria": ["decision", "runtime", "persistence"],
+  "status": "PASS",
+  "test": "tests/r7-desktop/percent-annotation-delete-history.spec.ts",
+  "command": "npm run test:r7:percent:annotation-delete",
+  "runtimeEvidence": "artifacts/100percent-annotation-delete-1787823660380.json",
+  "presentation": "artifacts/100percent-annotation-delete-1787823660380.pptx",
+  "sha256": {
+    "runtimeEvidence": "5CEBEC1C46FD07C98BD47CD54EAC5E9B23666321D6ED18862E052EBA8E34E123",
+    "presentation": "C174D08ED1EEF4BF03AB2CC0EEEAF4158CC4929B030E39EF1C36B5FA1CFB020F"
+  },
+  "sourceEvidence": [
+    "slider-charts-core/src/chartsData/base/chartJSChartDataBase.ts:removeAnnotation",
+    "slider-charts-core/src/menus/customAnnotationsMenus.ts:deleteItems",
+    "slider-charts-core/src/menus/options/hotkeys/deleteItemsHotkeyOption.ts:DeleteItemsHotkeyOption",
+    "slider-charts-core/src/services/history/HistoryService.ts:undo",
+    "slider-charts-core/src/services/history/HistoryService.ts:redo"
+  ],
+  "oracle": "После удаления устойчивый идентификатор отсутствует; отмена восстанавливает тот же объект, повтор снова удаляет его. Итоговое состояние сохраняется после полного перезапуска Р-7.",
+  "fallbackReason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

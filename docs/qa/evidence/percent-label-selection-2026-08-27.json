@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-08-27",
+  "chart_type_id": "100percent",
+  "chart_type_name": "100% гистограмма с накоплением",
+  "rule_id": "BAR-A060",
+  "status": "PASS",
+  "automated_criteria": ["decision", "runtime", "persistence"],
+  "reused_test": "tests/r7-desktop/percent-core-runtime.spec.ts",
+  "reused_oracle": "assertDefaultPercentAndTotalLabels",
+  "user_observable_result": [
+    "видимые подписи сегментов содержат знак %",
+    "видимая итоговая подпись показывает абсолютное значение без %",
+    "результат сохраняется после закрытия редактора диаграммы",
+    "результат восстанавливается после полного перезапуска Р-7"
+  ],
+  "source_evidence": [
+    "src/services/label/labelFormatService.ts#LabelFormatService.getFormatted",
+    "src/services/label/labelTypeFormatService.ts#LabelTypeFormatService.format",
+    "src/utils/chartjs/chartUtils.ts#resolveDatasetPointLabel",
+    "src/controllers/chart/base/hundredPercentBarChartControllerBase.ts#getDefaultValuesStyle"
+  ],
+  "runtime_evidence": "docs/qa/evidence/percent-core-runtime-2026-08-27.json",
+  "socraticode": {
+    "health": "green",
+    "search": "TOOL_UNAVAILABLE",
+    "reason": "семантический поиск дважды превысил 15 секунд, включая повтор после перезапуска socraticode-qdrant; точные символы подтверждены чтением исходников"
+  },
+  "note": "Правило сопоставлено с существующим специальным сценарием процентной диаграммы; дублирующий GUI-тест не создавался."
+}

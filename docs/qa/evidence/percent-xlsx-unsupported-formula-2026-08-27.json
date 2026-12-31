@@ -1,0 +1,27 @@
+{
+  "rule_id": "BAR-A109",
+  "chart_type": "100% гистограмма с накоплением",
+  "expected_behavior": "Неподдерживаемая формула XLSX заменяется вычисленным числом без выражения в строке формул",
+  "input": {
+    "address": "E2",
+    "source_formula": "=ACOT(1)",
+    "expected_value": 0.7853981633974483
+  },
+  "phases": ["после импорта", "после повторного открытия диаграммы", "после полного перезапуска Р-7"],
+  "criteria": {
+    "выбор_ветви": "PASS",
+    "работа_в_приложении": "PASS",
+    "ошибочный_класс": "PASS",
+    "сохранение": "PASS"
+  },
+  "actual": "Во всех фазах строка формул содержит число без знака =, значение совпадает с вычисленным результатом",
+  "manifest": {
+    "path": "artifacts/100percent-xlsx-formulas-1787833658257.json",
+    "sha256": "8785BAB99553E789BBDCA27ABCCCBEC11BF8E6ED0A1F91B53350DE371FE2207C"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-xlsx-formulas-1787833658257.pptx",
+    "sha256": "BAAF1747CCA053F9A210C3066346A9310A0234521D7E27BC535A1F8E4949279E"
+  },
+  "fallback_reason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}

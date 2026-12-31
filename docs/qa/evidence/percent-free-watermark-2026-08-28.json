@@ -1,0 +1,21 @@
+{
+  "ruleId": "BAR-A130",
+  "chartType": "100percent",
+  "status": "PASS",
+  "passedCriteria": ["runtime", "role", "visual", "persistence"],
+  "remainingCriteria": [],
+  "role": "FREE",
+  "expectedResult": "FREE добавляет водяной знак в пользовательский PNG-экспорт и сохраняет процентную диаграмму",
+  "actualResult": "до сохранения и после повторного открытия роль FREE; экспорт с водяным знаком отличается от контрольного экспорта той же диаграммы на 40634 пикселя (6.478635204081633%); область изменения охватывает canvas; в PPTX сохранён один OLE типа 100percent",
+  "visualOracle": "Сначала создаётся контрольный PNG той же диаграммы без наложения, затем реальный FREE-экспорт. Сравниваются пиксели, контрольные суммы и область отличий; исходная настройка экспорта восстанавливается в finally.",
+  "runtimeEvidence": {
+    "manifest": "artifacts/percent-free-watermark-1787899374977.json",
+    "manifestSha256": "363F576E62155C2A56576EAAE7992AD3E29CCF9D70B5D35CF1D1AE779F1AC948",
+    "presentation": "artifacts/percent-free-watermark-1787899374977.pptx",
+    "presentationSha256": "3475E8C43E6EC170D999588BF91D7818010A2A55898AF8D74D0CF261BBCC1854",
+    "beforeSavePngSha256": "5C0EF4C412713ACEDBFD5074CC9176746B5B70DE90A0E914AE778E21654CA259",
+    "afterReopenPngSha256": "5C0EF4C412713ACEDBFD5074CC9176746B5B70DE90A0E914AE778E21654CA259"
+  },
+  "activationAttempted": false,
+  "processCleanup": "PASS"
+}

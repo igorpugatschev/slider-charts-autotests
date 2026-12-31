@@ -1,0 +1,262 @@
+{
+  "platform": "Windows",
+  "date": "2026-12-21",
+  "builds": {
+    "98872": "Office 16.0.20625.20254 / Slider Diagram 12.1.0",
+    "98874": "Р‑7 2026.3.1.3906 / Slider Diagram 12.1.2"
+  },
+  "cases": ["L-29052-01", "L-29052-02", "L-29052-04"],
+  "sevenHost": "PowerPoint 98872",
+  "order": ["скрытие", "открытие", "возврат", "изменение B", "второе открытие", "отдельный контроль"],
+  "runs": [
+    {
+      "host": "Excel",
+      "type": "bar",
+      "pkg": 98872,
+      "files": ["Excel-bar-hidden-1797849080416.json", "Excel-bar-restore-1797849115722.json", "Excel-bar-verify-1797849141256.json", "Excel-bar-control-1797849162049.json"],
+      "before": ["B", "E", "L20", "L80"],
+      "hiddenLabels": ["A", "B", "C", "D"],
+      "afterIds": ["B/L20", "B/L20", "B/L20", "B/L20", "B/L20", "B/L20"],
+      "bottomPx": [75.33333, 75.33429, 77.44881, 77.44881, 77.44881, 75.33333],
+      "afterLabels": ["A", "B", "C", "D", "E"],
+      "afterValues": [
+        [10, 23, 30, 40, 100],
+        [5, 15, 25, 35, 90]
+      ]
+    },
+    {
+      "host": "Excel",
+      "type": "line",
+      "pkg": 98872,
+      "files": ["Excel-line-hidden-1797849193405.json", "Excel-line-restore-1797849228124.json", "Excel-line-verify-1797849253673.json", "Excel-line-control-1797849274507.json"],
+      "before": ["B", "E", "L20", "L80"],
+      "hiddenLabels": ["A", "B", "C", "D"],
+      "afterIds": ["B/L20", "B/L20", "B/L20", "B/L20", "B/L20", "B/L20"],
+      "bottomPx": [74.33333, 74.33429, 74.33429, 74.33429, 74.33429, 74.33333],
+      "afterLabels": ["A", "B", "C", "D", "E"],
+      "afterValues": [
+        [10, 23, 30, 40, 100],
+        [5, 15, 25, 35, 90]
+      ]
+    },
+    {
+      "host": "PowerPoint",
+      "type": "bar",
+      "pkg": 98872,
+      "files": ["PowerPoint-bar-hidden-1797849304610.json", "PowerPoint-bar-restore-1797849336674.json", "PowerPoint-bar-verify-1797849360997.json", "PowerPoint-bar-control-1797849379871.json"],
+      "before": ["B", "E", "L20", "L80"],
+      "hiddenLabels": ["A", "B", "C", "D"],
+      "afterIds": ["B/L20", "B/L20", "B/L20", "B/L20", "B/L20", "B/L20"],
+      "bottomPx": [75.33333, 75.33429, 77.44881, 77.44881, 77.44881, 75.33333],
+      "afterLabels": ["A", "B", "C", "D", "E"],
+      "afterValues": [
+        [10, 23, 30, 40, 100],
+        [5, 15, 25, 35, 90]
+      ]
+    },
+    {
+      "host": "PowerPoint",
+      "type": "line",
+      "pkg": 98872,
+      "files": ["PowerPoint-line-hidden-1797849408996.json", "PowerPoint-line-restore-1797849442508.json", "PowerPoint-line-verify-1797849465923.json", "PowerPoint-line-control-1797849485434.json"],
+      "before": ["B", "E", "L20", "L80"],
+      "hiddenLabels": ["A", "B", "C", "D"],
+      "afterIds": ["B/L20", "B/L20", "B/L20", "B/L20", "B/L20", "B/L20"],
+      "bottomPx": [74.33333, 74.33429, 74.33429, 74.33429, 74.33429, 74.33333],
+      "afterLabels": ["A", "B", "C", "D", "E"],
+      "afterValues": [
+        [10, 23, 30, 40, 100],
+        [5, 15, 25, 35, 90]
+      ]
+    },
+    {
+      "host": "Р‑7 Таблицы",
+      "type": "bar",
+      "pkg": 98874,
+      "files": ["sheet-bar-hidden-1797848742033.json", "sheet-bar-restore-1797848817272.json", "sheet-bar-verify-1797848863569.json", "sheet-bar-control-1797848900941.json"],
+      "before": ["B", "E", "L20", "L80"],
+      "hiddenLabels": ["A", "B", "C", "D"],
+      "afterIds": ["B/L20", "B/L20", "B/L20", "B/L20", "B/L20", "B/L20"],
+      "bottomPx": [45.33333, 45.33398, 49.05491, 49.05491, 49.05492, 45.33333],
+      "afterLabels": ["A", "B", "C", "D", "E"],
+      "afterValues": [
+        [10, 23, 30, 40, 100],
+        [5, 15, 25, 35, 90]
+      ]
+    },
+    {
+      "host": "Р‑7 Таблицы",
+      "type": "line",
+      "pkg": 98874,
+      "files": ["sheet-line-hidden-1797849726063.json", "sheet-line-restore-1797849798774.json", "sheet-line-verify-1797849843026.json", "sheet-line-control-1797849878096.json"],
+      "before": ["B", "E", "L20", "L80"],
+      "hiddenLabels": ["A", "B", "C", "D"],
+      "afterIds": ["B/L20", "B/L20", "B/L20", "B/L20", "B/L20", "B/L20"],
+      "bottomPx": [44.33333, 44.33398, 44.33398, 44.33398, 44.33398, 44.33333],
+      "afterLabels": ["A", "B", "C", "D", "E"],
+      "afterValues": [
+        [10, 23, 30, 40, 100],
+        [5, 15, 25, 35, 90]
+      ]
+    },
+    {
+      "host": "Р‑7 Презентации",
+      "type": "bar",
+      "pkg": 98874,
+      "files": ["slides-bar-hidden-1797849502625.json", "slides-bar-restore-1797851142598.json", "slides-bar-verify-1797851188200.json", "slides-bar-control-1797851220656.json"],
+      "before": ["B", "E", "L20", "L80"],
+      "hiddenLabels": ["A", "B", "C", "D"],
+      "afterIds": ["B/L20", "B/L20", "B/L20", "B/L20", "B/L20", "B/L20"],
+      "bottomPx": [45.33333, 45.33398, 49.05491, 49.05491, 49.05492, 45.33333],
+      "afterLabels": ["A", "B", "C", "D", "E"],
+      "afterValues": [
+        [10, 23, 30, 40, 100],
+        [5, 15, 25, 35, 90]
+      ]
+    },
+    {
+      "host": "Р‑7 Презентации",
+      "type": "line",
+      "pkg": 98874,
+      "files": ["slides-line-hidden-1797849616624.json", "slides-line-restore-1797851288543.json", "slides-line-verify-1797851333877.json", "slides-line-control-1797851365913.json"],
+      "before": ["B", "E", "L20", "L80"],
+      "hiddenLabels": ["A", "B", "C", "D"],
+      "afterIds": ["B/L20", "B/L20", "B/L20", "B/L20", "B/L20", "B/L20"],
+      "bottomPx": [44.33333, 44.33398, 44.33398, 44.33398, 44.33398, 44.33333],
+      "afterLabels": ["A", "B", "C", "D", "E"],
+      "afterValues": [
+        [10, 23, 30, 40, 100],
+        [5, 15, 25, 35, 90]
+      ]
+    }
+  ],
+  "seven": [
+    {
+      "name": "PowerPoint-bar-expand-1797849040580.json",
+      "steps": [
+        {
+          "key": "initial",
+          "lines": [
+            ["L111", 111]
+          ],
+          "yMax": 417,
+          "visible": 5,
+          "s1": [87, 74, 72, 69, 81]
+        },
+        {
+          "key": "add4",
+          "lines": [
+            ["L111", 111]
+          ],
+          "yMax": 417,
+          "visible": 6,
+          "s1": [87, 74, 72, 69, 81, 4]
+        },
+        {
+          "key": "add600",
+          "lines": [
+            ["L111", 111]
+          ],
+          "yMax": 417,
+          "visible": 6,
+          "s1": [87, 74, 72, 69, 81, 4, 600]
+        }
+      ]
+    },
+    {
+      "name": "PowerPoint-bar-expand-1797850094557.json",
+      "steps": [
+        {
+          "key": "initial",
+          "lines": [
+            ["L111", 111]
+          ],
+          "yMax": 417,
+          "visible": 5,
+          "s1": [87, 74, 72, 69, 81]
+        },
+        {
+          "key": "add4",
+          "lines": [
+            ["L111", 111]
+          ],
+          "yMax": 417,
+          "visible": 6,
+          "s1": [87, 74, 72, 69, 81, 4]
+        },
+        {
+          "key": "add600",
+          "lines": [
+            ["L111", 111]
+          ],
+          "yMax": 417,
+          "visible": 6,
+          "s1": [87, 74, 72, 69, 81, 4, 600]
+        },
+        {
+          "key": "showH",
+          "lines": [
+            ["L111", 111]
+          ],
+          "yMax": 600,
+          "visible": 7,
+          "s1": [87, 74, 72, 69, 81, 4, 600]
+        }
+      ]
+    },
+    {
+      "name": "PowerPoint-bar-seven-1797849013866.json",
+      "steps": [
+        {
+          "key": "initial",
+          "lines": [],
+          "yMax": 450,
+          "visible": 7,
+          "s1": [87, 74, 72, 69, 82, 79, 81]
+        },
+        {
+          "key": "before",
+          "lines": [
+            ["V55", 5.5],
+            ["L111", 111],
+            ["L433", 433]
+          ],
+          "yMax": 450,
+          "visible": 7,
+          "s1": [87, 74, 72, 69, 82, 79, 81]
+        },
+        {
+          "key": "column7",
+          "lines": [
+            ["V55", 5.5],
+            ["L111", 111],
+            ["L433", 433]
+          ],
+          "yMax": 450,
+          "visible": 6,
+          "s1": [87, 74, 72, 69, 82, 79, 81]
+        },
+        {
+          "key": "column6",
+          "lines": [
+            ["V55", 5.5],
+            ["L111", 111],
+            ["L433", 433]
+          ],
+          "yMax": 450,
+          "visible": 6,
+          "s1": [87, 74, 72, 69, 82, 81]
+        },
+        {
+          "key": "column5",
+          "lines": [
+            ["L111", 111]
+          ],
+          "yMax": 417,
+          "visible": 5,
+          "s1": [87, 74, 72, 69, 81]
+        }
+      ]
+    }
+  ]
+}

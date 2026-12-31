@@ -1,0 +1,8 @@
+{
+  "scenario": "P-28670-03",
+  "report": "docs/bugs/28670-mac-closed-pivot.md",
+  "cases": [
+    {"input": "data/pivot-tables/excel/03_percent.xlsx", "sheet": "ValuesColumns", "cell": "D8", "edit": "Raw!D2", "before": 10, "expected": 37},
+    {"input": "data/load/dense.py", "book": "FB10500_1000.xlsx", "sheet": "ValuesRows", "cell": "D8", "edit": "Raw!D2", "prepare": 17, "expected": 27, "control": "Raw!C1:E9"}
+  ]
+}

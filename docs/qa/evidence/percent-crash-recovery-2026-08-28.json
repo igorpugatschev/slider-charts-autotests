@@ -1,0 +1,23 @@
+{
+  "ruleId": "BAR-A123",
+  "chartType": "100percent",
+  "status": "PASS",
+  "passedCriteria": ["runtime", "restart", "negative", "persistence"],
+  "sourceEvidence": [
+    "src/chartsData/base/chartJSChartDataBase.ts#useTotalDataRow",
+    "src/r7/slider/slider-diagram-driver.ts#savePresentation",
+    "tests/r7-desktop/bar-crash-recovery.spec.ts"
+  ],
+  "independentOracle": {
+    "beforeClose": "несохранённое значение 999 видно в компактном листе",
+    "durableState": "сериализованная OLE-модель до и после закрытия процессов совпадает",
+    "afterRestart": "компактный лист восстанавливает сохранённое значение 12 и служебную строку 100%="
+  },
+  "runtimeEvidence": {
+    "manifest": "artifacts/percent-crash-recovery-1787896934069.json",
+    "manifestSha256": "F736F8FD3414ADB99DCD5253B9E2A9737745CFD316E203FB9863DF54DB380AAB",
+    "presentation": "artifacts/percent-crash-recovery-1787896934069.pptx",
+    "presentationSha256": "5948BDE5EEC6410EC4252134A1B80612943DCD350B7061B8938405C3961A13BD"
+  },
+  "processCleanup": "PASS"
+}

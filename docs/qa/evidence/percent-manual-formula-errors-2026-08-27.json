@@ -1,0 +1,35 @@
+{
+  "rules": ["BAR-A110", "BAR-A112", "BAR-A113"],
+  "chart_type": "100% гистограмма с накоплением",
+  "cases": [
+    {
+      "rule": "BAR-A110",
+      "input": "=НЕСУЩЕСТВУЕТ(1)",
+      "expected": "До сохранения результат #NAME?, исходное выражение видно в строке формул",
+      "actual": "PASS"
+    },
+    {
+      "rule": "BAR-A112",
+      "input": "посимвольный ввод =СУММ(10,5; 9,5)",
+      "expected": "Видимая подсказка с функцией и аргументами",
+      "actual": "EXPECTED_FAILURE: подсказка отсутствует",
+      "bug": "BUG-R7-BAR-014"
+    },
+    {
+      "rule": "BAR-A113",
+      "input": "=НЕСУЩЕСТВУЕТ(1), сохранение, повторное открытие и полный перезапуск",
+      "expected": "Строка формул сохраняет исходное выражение, ячейка показывает #NAME?",
+      "actual": "EXPECTED_FAILURE: после сохранения строка формул содержит только #NAME?",
+      "bug": "BUG-R7-BAR-015"
+    }
+  ],
+  "manifest": {
+    "path": "artifacts/100percent-formulas-1787832908217.json",
+    "sha256": "E6256B977D17ABDD7FFDD637A09A54AF5DA5D1A7CFD992E1D232139DADFB0667"
+  },
+  "presentation": {
+    "path": "artifacts/100percent-formulas-1787832908217.pptx",
+    "sha256": "3E8F8AA9E233556EBB796F666AF4457FE89DAEE0498B83ACD24D4323880969AE"
+  },
+  "fallback_reason": "SEARCH_TIMEOUT_AFTER_RESTART"
+}
